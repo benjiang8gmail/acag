@@ -1,5 +1,20 @@
 # Progress
 
+## 2 Dec 2026: dashboard links to the Azure "Auditor-General in Hansard" page — which is currently 404
+
+### Done
+
+- **Added a link to the claude.ai dashboard** ("Hansard Watch Live Data"): a callout under the header pointing to `https://icy-island-082b48510.5.azurestaticapps.net/hansards`, the sentiment version of the Auditor-General in Hansard page that covers the eight state and territory parliaments (including Victoria, South Australia, Western Australia and Tasmania). Nothing else on the dashboard changed.
+
+### Found while checking the link
+
+- **That address returns 404 today.** The Static Web App `icy-island-082b48510` now serves a different site: a personal app hub (chess, Market Predictor, Metropolis 3000, Legacy of Ages, Calm Pocket, Hearthside, Full Lean), last modified 2 Dec 2026 09:03 UTC, deployed from the `benjiang8gmail/myfirstwebapp` repository (pushed 09:03:18 UTC).
+- **This repository's `main` deploys to the same Static Web App.** `.github/workflows/azure-static-web-apps-icy-island-082b48510.yml` uploads the repo root on every push to `main`; its last run (28 Nov, `d9e9403`) reported "Deployment Complete" with `index.html`, `hansards.html` and `Hansard_impact.html`. The hub's deploy has since replaced them.
+- **Each deploy replaces the whole site,** so the two sources overwrite each other: the next push to this repo's `main` will replace the hub with the Hansard pages, and the hub's next deploy will remove them again. Nothing was pushed to `main` here.
+- The link works as soon as `/hansards` exists on the site — for example `hansards.html` added to the hub as `hansards/index.html` (the hub's other apps are folders like `calm/`), or the Hansard pages moved to a Static Web App of their own.
+
+---
+
 ## 1 Nov 2026: Tasmania — not an outage; downloads import under their own names
 
 ### Done
