@@ -1,0 +1,15 @@
+{
+ "note": "An independent AI reviewer re-read all 143 contributions first labelled as impacts. It agreed with 117, refined the wording or label of 24, and judged 2 not to be impacts. A second reviewer re-read 140 contributions labelled as having no impact, most chosen because their wording suggested one. It agreed with 132 and found 8 possible impacts, of which 4 were accepted. Every difference was settled against the extract. Five more were then removed: two quoted a minister answering the member whose record it was, one credited a royal commission's recommendations to the Auditor General, and two were Queensland committees considering a report as routine business. That leaves 140 contributions with an impact label.",
+ "reviewerA": {
+  "checked": 143,
+  "agree": 117,
+  "change": 24,
+  "none": 2
+ },
+ "reviewerB": {
+  "checked": 140,
+  "agree": 132,
+  "impact": 8,
+  "accepted": 4
+ }
+}

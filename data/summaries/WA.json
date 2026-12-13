@@ -1,6 +1,6 @@
 {
  "jur": "WA",
- "overview": "Prominent themes were section 82 notices on withheld information, the status of 2022 Auditor General amendment legislation, and the office's independence and funding. Members repeatedly cited Management of Housing Maintenance Information, the Progress of the Infant, Child and Adolescent Mental Health System Transformation Program audit and WA's progress on the National Principles for Child Safe Organisations, alongside Public Accounts Committee reviews, the Rail Freight, Westport and State Development bills, and Estimates Division 12.",
+ "overview": "Prominent themes were section 82 notices on withheld information, the status of 2022 Auditor General amendment legislation, and the office's independence and funding. Members repeatedly cited Management of Housing Maintenance Information, the Progress of the Infant, Child and Adolescent Mental Health System Transformation Program audit, WA's progress on the National Principles for Child Safe Organisations and, in November 2026, Managing Fraud and Corruption Risks in Main Roads' Alliance Projects, alongside Public Accounts Committee reviews, the Rail Freight, Westport and State Development bills, and Estimates Division 12.",
  "issues": [
   {
    "label": "Section 82 notices on withheld information",
@@ -26,7 +26,14 @@
     "WA-0132",
     "WA-0138",
     "WA-0155",
-    "WA-0162"
+    "WA-0162",
+    "WA-0165",
+    "WA-0166",
+    "WA-0167",
+    "WA-0168",
+    "WA-0175",
+    "WA-0185",
+    "WA-0188"
    ]
   },
   {
@@ -46,7 +53,10 @@
     "WA-0114",
     "WA-0116",
     "WA-0117",
-    "WA-0161"
+    "WA-0161",
+    "WA-0191",
+    "WA-0199",
+    "WA-0200"
    ]
   },
   {
@@ -64,7 +74,9 @@
     "WA-0059",
     "WA-0066",
     "WA-0067",
-    "WA-0068"
+    "WA-0068",
+    "WA-0181",
+    "WA-0182"
    ]
   },
   {
@@ -81,7 +93,9 @@
     "WA-0140",
     "WA-0142",
     "WA-0148",
-    "WA-0149"
+    "WA-0149",
+    "WA-0177",
+    "WA-0184"
    ]
   },
   {
@@ -106,7 +120,6 @@
    "note": "The Public Accounts Committee considered 23 Auditor-General reports and followed up nine, including the Perth Parking Levy; estimates committee consultation also featured.",
    "ids": [
     "WA-0002",
-    "WA-0003",
     "WA-0004",
     "WA-0013",
     "WA-0014",
@@ -122,7 +135,8 @@
     "WA-0107",
     "WA-0108",
     "WA-0137",
-    "WA-0159"
+    "WA-0159",
+    "WA-0003"
    ]
   }
  ],
@@ -237,6 +251,22 @@
     "WA-0163"
    ],
    "gist": "Motion on the gender diversity service model of care that turned to government transparency. Members cited the Auditor-General on transparency and on about half of section 82 decisions being not reasonable; a government member said the office's funding has more than doubled."
+  },
+  {
+   "ids": [
+    "WA-0172",
+    "WA-0173",
+    "WA-0174"
+   ],
+   "gist": "Statements and questions on a 12 November security incident on Landgate's SLIP. Hon Neil Thomson claimed a minister's answer misrepresented the Auditor General's September report; Hon Philip Scott asked what had changed since that report; Hon Jackie Jarvis said the audit findings did not relate to the incident."
+  },
+  {
+   "ids": [
+    "WA-0198",
+    "WA-0199",
+    "WA-0200"
+   ],
+   "gist": "Debate on the Rail Freight System (Acquisition and Reorganisation) Bill 2026. Hon Julie Freeman cited the Auditor General's debt estimate and 2013 lease report; Hon Jackie Jarvis said Auditor General scrutiny continues and explained a consultation clause; Hon Steve Martin asked whether that clause related to the 2013 report."
   }
  ],
  "items": {
@@ -1221,6 +1251,222 @@
   "WA-0164": {
    "summary": "Asked for the latest assessed dollar value and length of road in the Main Roads maintenance backlog, using the Auditor-General's 2009 and 2016 definition (about $800 million), after an earlier answer gave only a $22 million carryover.",
    "kind": "Cites audit findings",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "WA-0165": {
+   "summary": "Asked whether the Deputy Premier would table the report and, if not, comply with section 82 of the Financial Management Act 2006 so the Auditor General can report on whether the decision is reasonable and appropriate.",
+   "kind": "Seeks audit or referral",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "WA-0166": {
+   "summary": "Asked whether the minister would table preliminary written briefings and, if not, comply with section 82 of the Financial Management Act 2006 so the Auditor General can report on whether the decision is reasonable and appropriate.",
+   "kind": "Seeks audit or referral",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "WA-0167": {
+   "summary": "Asked whether the minister would table written briefings from Landgate of 12 and 13 November 2026 and, if not, comply with section 82 of the Financial Management Act 2006 so the Auditor General can report on the decision.",
+   "kind": "Seeks audit or referral",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "WA-0168": {
+   "summary": "Quoted the Procedure Policy, which says a minister who decides not to provide information should advise each House and the Auditor General, as required by section 82 of the Financial Management Act 2006.",
+   "kind": "Passing reference",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "WA-0169": {
+   "summary": "Asked what actions the minister and the Department of Water and Environmental Regulation are taking to address the findings of the 2025 Auditor General's report released on 11 June 2025, in questions on bottled water extraction.",
+   "kind": "Cites audit findings",
+   "sector": "Energy and environment",
+   "ag": "Home"
+  },
+  "WA-0170": {
+   "summary": "Asked when the minister was first briefed on security vulnerabilities in Landgate's shared land information platform, including those the Auditor General identified, and whether assurances were given that the Auditor General's recommendations had been fully implemented.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "WA-0171": {
+   "summary": "Said, in a minister's answer, that the Auditor General's report Contaminated Sites—Application Systems assessed the Department of Water and Environmental Regulation's application system, and that its findings relate to user access management for restricted contaminated sites datasets housed on SLIP.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "WA-0172": {
+   "summary": "Claimed the minister's earlier answer wrongly gave the impression the Auditor General's assessment concerned a different system from the breached one. Said the September report raised serious concerns about weak security on SLIP, citing a heading about protecting access to DWER's restricted dataset.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "WA-0173": {
+   "summary": "Asked, among questions on the SLIP security incident, whether security and authentication measures for accessing SLIP have changed since the release of the Auditor General's report in September.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "WA-0174": {
+   "summary": "Said the Auditor General report concerned user access management for DWER's restricted contaminated sites datasets, while the 12 November incident involved a third-party identity management system vulnerability. Said these were separate matters and the audit findings did not relate to that vulnerability.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "WA-0175": {
+   "summary": "Asked whether the Attorney General would table the report and, if not, comply with section 82 of the Financial Management Act 2006 before the house rises so the Auditor General can assess whether withholding it remains reasonable and appropriate.",
+   "kind": "Seeks audit or referral",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "WA-0176": {
+   "summary": "Cited the Auditor General's October 2023 report Management of the Road Trauma Trust Account and its recommendations, asking whether the Road Safety Commission has assessed if reforms addressed the deficiencies identified, and what percentage of completed projects have been evaluated.",
+   "kind": "Cites audit findings",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "WA-0177": {
+   "summary": "Said Auditor General reports in June 2024, March 2025 and November 2025 found the Department of Communities could not show its early intervention strategy worked, had a flawed case management system (Assist), and took a fragmented approach to child safe principles, arguing the government's response fell short.",
+   "kind": "Cites audit findings",
+   "sector": "Community and social services",
+   "ag": "Home"
+  },
+  "WA-0178": {
+   "summary": "Referred to the Auditor General's March 2025 report, quoting its media statement heading that the child protection information system was \"not fit for purpose\", and said the systems had been failing for years, asking the minister to address this.",
+   "kind": "Cites audit findings",
+   "sector": "Community and social services",
+   "ag": "Home"
+  },
+  "WA-0179": {
+   "summary": "Asked the minister to identify the companies involved, citing the Auditor General's report Managing Fraud and Corruption Risks in Main Roads' Alliance Projects, which the member said found a contractor was directly involved in a decision giving more than $30 million in contracts to a linked company.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "WA-0180": {
+   "summary": "Said, in a minister's answer, that the Auditor General's first forensic audit of this type found no evidence of fraud, corruption or exploitation after two years, and told the opposition member to refer any issues to an agency.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "WA-0181": {
+   "summary": "Asked how the minister responds to a vote of no confidence and whether the government will replace the commissioner, citing the Auditor General's view that the Mental Health Commission has no credible plan to deliver the mental health transformation program.",
+   "kind": "Cites audit findings",
+   "sector": "Health",
+   "ag": "Home"
+  },
+  "WA-0182": {
+   "summary": "Said the Mental Health Commission has accepted and is progressing actions on the Office of the Auditor General's report recommendations, many complex and ongoing, and that for recommendation 13 the model of care has been developed and new initiatives have started.",
+   "kind": "Cites audit findings",
+   "sector": "Health",
+   "ag": "Home"
+  },
+  "WA-0183": {
+   "summary": "Said, in presenting a select committee report, that winning elections does not make the role of the Auditor General disappear or make cost blowouts cost less, in remarks about the Burswood project and planning frameworks.",
+   "kind": "Passing reference",
+   "sector": "Housing and planning",
+   "ag": "Home"
+  },
+  "WA-0184": {
+   "summary": "Cited the Auditor General's report WA's Progress to Implement the National Principles for Child Safe Organisations, saying the Auditor General expressed disappointment at slow progress and noted WA still lacked legislation mandating compliance, in debate on a child sexual abuse actions bill.",
+   "kind": "Cites audit findings",
+   "sector": "Community and social services",
+   "ag": "Home"
+  },
+  "WA-0185": {
+   "summary": "Asked whether the minister is aware that section 82 of the Financial Management Act 2006 requires written notice of a decision not to provide information to both houses and the Auditor General within 14 days, and asked the minister to table the briefing note.",
+   "kind": "Passing reference",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "WA-0186": {
+   "summary": "Asked the minister to identify a site, citing the Auditor General's Assessment of Contaminated Sites performance audit report, which the member said identifies an oil spill in March 2013 near homes, recreational areas and the Swan River.",
+   "kind": "Cites audit findings",
+   "sector": "Energy and environment",
+   "ag": "Home"
+  },
+  "WA-0187": {
+   "summary": "Said, in answer to a question, that the case study site in the Auditor General's report is part of the Maylands Amateur Boat Building Yard premises, lots 568 and 569, Hardey Road, classified as \"possibly contaminated—investigation required\".",
+   "kind": "Cites audit findings",
+   "sector": "Energy and environment",
+   "ag": "Home"
+  },
+  "WA-0188": {
+   "summary": "Asked whether the minister would comply with section 82 of the Financial Management Act 2006 on or before 26 November 2026, so the Auditor General can assess whether the decision not to provide information to Parliament is reasonable and appropriate.",
+   "kind": "Seeks audit or referral",
+   "sector": "Community and social services",
+   "ag": "Home"
+  },
+  "WA-0189": {
+   "summary": "Pointed to the Auditor General's report on fraud and corruption risks within Main Roads Western Australia as one example in an argument about union activity and big-build projects, during detailed consideration of the Equal Opportunity Bill 2026.",
+   "kind": "Passing reference",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "WA-0190": {
+   "summary": "Cited the Auditor General's report tabled on 11 November 2026, quoting its finding that Main Roads \"did not appropriately manage fraud and corruption risks\" on $2.4 billion of projects, and asked whether the minister acknowledges the report says its purpose was not to identify actual instances.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "WA-0191": {
+   "summary": "Argued that the Auditor General's single non-renewable term of tenure is a better model for independence than a commissioner reapplying after five years, in support of an amendment to the Police Amendment (Compensation Scheme) Bill 2025.",
+   "kind": "Office, powers or funding",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "WA-0192": {
+   "summary": "Said the Auditor General has highlighted serious concerns, particularly cost blowouts on IT projects, while citing Fremantle Traffic Bridge and Bunbury Outer Ring Road cost increases to question government accountability in a debate on business costs.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "WA-0193": {
+   "summary": "Cited the report Managing Fraud and Corruption Risks in Main Roads' Alliance Projects, describing its findings as scathing, quoting page 3 that key controls were absent or poorly implemented, and claimed the Deputy Premier wrongly called it glowing.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "WA-0194": {
+   "summary": "Asked how many sites are classified as contaminated in listed local government areas, citing the Auditor General's Assessment of Contaminated Sites report of 30 September, which the member said identified significant shortcomings in the Department of Water and Environmental Regulation's management.",
+   "kind": "Cites audit findings",
+   "sector": "Energy and environment",
+   "ag": "Home"
+  },
+  "WA-0195": {
+   "summary": "Referred to what the member called a damning Auditor General's report exposing serious fraud and corruption risks across $2.4 billion of Main Roads projects, before raising allegations about a union official diverting $3.3 million.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "WA-0196": {
+   "summary": "Said, in answer to a question, that the Auditor General's report, a first two-year forensic audit, did not find evidence sufficient to conclude fraud or exploitation occurred, and said Main Roads' analytics system identified 60,000 potential issues.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "WA-0197": {
+   "summary": "Said the Auditor General had stated that things promised in an earlier lease agreement were not put in the lease, and gave this as a reason to oppose the Rail Freight System bill and its private negotiations.",
+   "kind": "Cites audit findings",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "WA-0198": {
+   "summary": "Said the Auditor General estimated the rail freight system's debt at around $1 billion, and cited the 2013 report Management of the Rail Freight Network Lease: Twelve Years Down the Track as finding many original lease objectives had been achieved.",
+   "kind": "Cites audit findings",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "WA-0199": {
+   "summary": "Said the Auditor General examined the lease arrangements in 2013, that independent scrutiny by the Auditor General continues, and that a bill provision would let the Auditor General respond to a request for consultation, for example on the Public Transport Authority's past accounts.",
+   "kind": "Office, powers or funding",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "WA-0200": {
+   "summary": "Asked whether a clause of the Rail Freight System bill relates to information from the 2013 Auditor General's report.",
+   "kind": "Passing reference",
    "sector": "Transport and roads",
    "ag": "Home"
   }

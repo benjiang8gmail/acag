@@ -3,7 +3,7 @@
 // XML fragment then supplies the speaker and exact text. PDF and XML counts are reconciled at the end.
 const fs = require('fs');
 const path = require('path');
-const { WINDOW, CACHE, get, pool, save, download, pdfPages, stripTags, clean, excerpt, countMentions, hasMention, MENTION, decodeEntities, sleep } = require('./common');
+const { WINDOW, CACHE, get, pool, save, download, pdfPages, stripTags, clean, excerpt, countMentions, countAG, hasMention, MENTION, decodeEntities, sleep } = require('./common');
 
 const API = 'https://api.parliament.nsw.gov.au/api/hansard/search';
 const SITE = 'https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-full-details';
@@ -198,6 +198,7 @@ function alignTopics(lines, details) {
         speaker: name,
         electorate: f.electorates[name] || null,
         mentions: countMentions(text),
+        ag: countAG(text),
         passage: clean(excerpt(text).replace(/\(\s+/g, '(').replace(/\s+\)/g, ')').replace(/\s+([,.:;])/g, '$1')),
         url: `${SITE}?id=${ctx.d.toc}&section=${id}`,
         pdf: `${API}/daily/pdf/${ctx.d.pdf}`,

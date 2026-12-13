@@ -1,0 +1,819 @@
+[
+ {
+  "date": "2026-11-20",
+  "chamber": "Senate committee",
+  "debate": "Inquiry into Social Housing",
+  "ids": [
+   "CTH-0192",
+   "CTH-0193",
+   "CTH-0194"
+  ]
+ },
+ {
+  "date": "2026-11-12",
+  "chamber": "Senate committee",
+  "debate": "Major and Local Community Infrastructure Program",
+  "ids": [
+   "CTH-0196",
+   "CTH-0197",
+   "CTH-0198",
+   "CTH-0199",
+   "CTH-0200",
+   "CTH-0201",
+   "CTH-0202",
+   "CTH-0203"
+  ]
+ },
+ {
+  "date": "2026-11-10",
+  "chamber": "Senate committee",
+  "debate": "Inquiry into Social Housing",
+  "ids": [
+   "CTH-0204",
+   "CTH-0205",
+   "CTH-0206"
+  ]
+ },
+ {
+  "date": "2026-11-09",
+  "chamber": "Senate committee",
+  "debate": "Inquiry into Social Housing",
+  "ids": [
+   "CTH-0207",
+   "CTH-0208",
+   "CTH-0209",
+   "CTH-0210"
+  ]
+ },
+ {
+  "date": "2026-10-28",
+  "chamber": "Senate estimates",
+  "debate": "Housing Australia",
+  "ids": [
+   "CTH-0224",
+   "CTH-0225",
+   "CTH-0226"
+  ]
+ },
+ {
+  "date": "2026-10-27",
+  "chamber": "Senate estimates",
+  "debate": "Department of Agriculture, Fisheries and Forestry",
+  "ids": [
+   "CTH-0229",
+   "CTH-0230",
+   "CTH-0231",
+   "CTH-0232",
+   "CTH-0233",
+   "CTH-0234"
+  ]
+ },
+ {
+  "date": "2026-10-27",
+  "chamber": "Senate estimates",
+  "debate": "Department of Finance",
+  "ids": [
+   "CTH-0235",
+   "CTH-0236",
+   "CTH-0237"
+  ]
+ },
+ {
+  "date": "2026-10-27",
+  "chamber": "Senate estimates",
+  "debate": "Department of the Prime Minister and Cabinet",
+  "ids": [
+   "CTH-0238",
+   "CTH-0239",
+   "CTH-0240",
+   "CTH-0241"
+  ]
+ },
+ {
+  "date": "2026-10-27",
+  "chamber": "Senate estimates",
+  "debate": "Services Australia",
+  "ids": [
+   "CTH-0245",
+   "CTH-0246",
+   "CTH-0247",
+   "CTH-0248"
+  ]
+ },
+ {
+  "date": "2026-10-26",
+  "chamber": "Senate estimates",
+  "debate": "Australian National Audit Office",
+  "ids": [
+   "CTH-0251",
+   "CTH-0252",
+   "CTH-0253",
+   "CTH-0254",
+   "CTH-0255",
+   "CTH-0256",
+   "CTH-0257",
+   "CTH-0258"
+  ]
+ },
+ {
+  "date": "2026-10-26",
+  "chamber": "Senate estimates",
+  "debate": "Department of Climate Change, Energy, the Environment and Water",
+  "ids": [
+   "CTH-0259",
+   "CTH-0260",
+   "CTH-0261",
+   "CTH-0262"
+  ]
+ },
+ {
+  "date": "2026-10-26",
+  "chamber": "Senate estimates",
+  "debate": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+  "ids": [
+   "CTH-0263",
+   "CTH-0264",
+   "CTH-0265",
+   "CTH-0266"
+  ]
+ },
+ {
+  "date": "2026-10-26",
+  "chamber": "Senate estimates",
+  "debate": "Parliamentary Service Commissioner",
+  "ids": [
+   "CTH-0269",
+   "CTH-0270",
+   "CTH-0271",
+   "CTH-0272",
+   "CTH-0273"
+  ]
+ },
+ {
+  "date": "2026-10-22",
+  "chamber": "Senate committee",
+  "debate": "Inquiry into Social Housing",
+  "ids": [
+   "CTH-0276",
+   "CTH-0277",
+   "CTH-0278",
+   "CTH-0279",
+   "CTH-0280",
+   "CTH-0281",
+   "CTH-0282",
+   "CTH-0283",
+   "CTH-0284"
+  ]
+ },
+ {
+  "date": "2026-10-22",
+  "chamber": "Senate committee",
+  "debate": "Major and Local Community Infrastructure Program",
+  "ids": [
+   "CTH-0285",
+   "CTH-0286",
+   "CTH-0287",
+   "CTH-0288",
+   "CTH-0289"
+  ]
+ },
+ {
+  "date": "2026-10-14",
+  "chamber": "Senate",
+  "debate": "Major and Local Community Infrastructure Program",
+  "ids": [
+   "CTH-0023",
+   "CTH-0024",
+   "CTH-0025"
+  ]
+ },
+ {
+  "date": "2026-09-18",
+  "chamber": "Joint committee",
+  "debate": "Inquiry into the annual report of the Department of Veterans’ Affairs 2024-25",
+  "ids": [
+   "CTH-0298",
+   "CTH-0299",
+   "CTH-0300",
+   "CTH-0301",
+   "CTH-0302",
+   "CTH-0303",
+   "CTH-0304",
+   "CTH-0305"
+  ]
+ },
+ {
+  "date": "2026-09-11",
+  "chamber": "Joint committee",
+  "debate": "Joint Standing Committee on the National Disability Insurance Scheme",
+  "ids": [
+   "CTH-0309",
+   "CTH-0310",
+   "CTH-0311",
+   "CTH-0312",
+   "CTH-0313"
+  ]
+ },
+ {
+  "date": "2026-08-28",
+  "chamber": "House committee",
+  "debate": "Inquiry into Local Government Funding and Fiscal Sustainability",
+  "ids": [
+   "CTH-0315",
+   "CTH-0316",
+   "CTH-0317",
+   "CTH-0318"
+  ]
+ },
+ {
+  "date": "2026-08-27",
+  "chamber": "House committee",
+  "debate": "Inquiry into Local Government Funding and Fiscal Sustainability",
+  "ids": [
+   "CTH-0319",
+   "CTH-0320",
+   "CTH-0321",
+   "CTH-0322"
+  ]
+ },
+ {
+  "date": "2026-08-17",
+  "chamber": "Senate",
+  "debate": "National Disability Insurance Scheme Amendment (Securing the NDIS for Future Generations) Bill 2026",
+  "ids": [
+   "CTH-0058",
+   "CTH-0059",
+   "CTH-0060"
+  ]
+ },
+ {
+  "date": "2026-07-29",
+  "chamber": "Joint committee",
+  "debate": "Inquiry into the management of client privacy in the Australian public sector",
+  "ids": [
+   "CTH-0332",
+   "CTH-0333",
+   "CTH-0334",
+   "CTH-0335",
+   "CTH-0336",
+   "CTH-0337",
+   "CTH-0338",
+   "CTH-0339"
+  ]
+ },
+ {
+  "date": "2026-07-28",
+  "chamber": "Joint committee",
+  "debate": "Inquiry into the administration of the Age Pension",
+  "ids": [
+   "CTH-0342",
+   "CTH-0343",
+   "CTH-0344",
+   "CTH-0345",
+   "CTH-0346",
+   "CTH-0347",
+   "CTH-0348",
+   "CTH-0349",
+   "CTH-0350",
+   "CTH-0351"
+  ]
+ },
+ {
+  "date": "2026-07-20",
+  "chamber": "Joint committee",
+  "debate": "Inquiry into Defence’s Procurement of Infantry Fighting Vehicles (Land 400 Phase 3)",
+  "ids": [
+   "CTH-0352",
+   "CTH-0353",
+   "CTH-0354",
+   "CTH-0355",
+   "CTH-0356",
+   "CTH-0357",
+   "CTH-0358"
+  ]
+ },
+ {
+  "date": "2026-06-12",
+  "chamber": "House committee",
+  "debate": "Inquiry into Local Government Funding and Fiscal Sustainability",
+  "ids": [
+   "CTH-0368",
+   "CTH-0369",
+   "CTH-0370",
+   "CTH-0371",
+   "CTH-0372"
+  ]
+ },
+ {
+  "date": "2026-06-10",
+  "chamber": "House committee",
+  "debate": "Inquiry into Local Government Funding and Fiscal Sustainability",
+  "ids": [
+   "CTH-0374",
+   "CTH-0375",
+   "CTH-0376"
+  ]
+ },
+ {
+  "date": "2026-06-05",
+  "chamber": "Senate estimates",
+  "debate": "Australian National University",
+  "ids": [
+   "CTH-0377",
+   "CTH-0378",
+   "CTH-0379"
+  ]
+ },
+ {
+  "date": "2026-06-04",
+  "chamber": "Senate estimates",
+  "debate": "Department of Education",
+  "ids": [
+   "CTH-0383",
+   "CTH-0384",
+   "CTH-0385",
+   "CTH-0386"
+  ]
+ },
+ {
+  "date": "2026-06-03",
+  "chamber": "Senate estimates",
+  "debate": "Department of Defence",
+  "ids": [
+   "CTH-0391",
+   "CTH-0392",
+   "CTH-0393",
+   "CTH-0394",
+   "CTH-0395",
+   "CTH-0396",
+   "CTH-0397",
+   "CTH-0398",
+   "CTH-0399"
+  ]
+ },
+ {
+  "date": "2026-06-02",
+  "chamber": "Senate estimates",
+  "debate": "Department of Defence",
+  "ids": [
+   "CTH-0404",
+   "CTH-0405",
+   "CTH-0406"
+  ]
+ },
+ {
+  "date": "2026-06-02",
+  "chamber": "Senate estimates",
+  "debate": "Office of the Inspector-General of Aged Care",
+  "ids": [
+   "CTH-0407",
+   "CTH-0408",
+   "CTH-0409"
+  ]
+ },
+ {
+  "date": "2026-05-28",
+  "chamber": "Senate estimates",
+  "debate": "ASC Pty Ltd",
+  "ids": [
+   "CTH-0410",
+   "CTH-0411",
+   "CTH-0412"
+  ]
+ },
+ {
+  "date": "2026-05-28",
+  "chamber": "Senate estimates",
+  "debate": "Services Australia",
+  "ids": [
+   "CTH-0413",
+   "CTH-0414",
+   "CTH-0415",
+   "CTH-0416",
+   "CTH-0417",
+   "CTH-0418"
+  ]
+ },
+ {
+  "date": "2026-05-27",
+  "chamber": "House of Representatives",
+  "debate": "National Disability Insurance Scheme Amendment (Securing the NDIS for Future Generations) Bill 2026",
+  "ids": [
+   "CTH-0094",
+   "CTH-0095",
+   "CTH-0096",
+   "CTH-0097",
+   "CTH-0098",
+   "CTH-0099",
+   "CTH-0100"
+  ]
+ },
+ {
+  "date": "2026-05-26",
+  "chamber": "Senate estimates",
+  "debate": "Australian National Audit Office",
+  "ids": [
+   "CTH-0427",
+   "CTH-0429",
+   "CTH-0430",
+   "CTH-0431",
+   "CTH-0432",
+   "CTH-0433",
+   "CTH-0434",
+   "CTH-0435"
+  ]
+ },
+ {
+  "date": "2026-05-26",
+  "chamber": "House of Representatives",
+  "debate": "National Disability Insurance Scheme Amendment (Securing the NDIS for Future Generations) Bill 2026",
+  "ids": [
+   "CTH-0102",
+   "CTH-0103",
+   "CTH-0104"
+  ]
+ },
+ {
+  "date": "2026-05-26",
+  "chamber": "Senate estimates",
+  "debate": "National Indigenous Australians Agency",
+  "ids": [
+   "CTH-0421",
+   "CTH-0422",
+   "CTH-0423",
+   "CTH-0424"
+  ]
+ },
+ {
+  "date": "2026-05-25",
+  "chamber": "Senate estimates",
+  "debate": "Attorney-General's Department",
+  "ids": [
+   "CTH-0438",
+   "CTH-0439",
+   "CTH-0440",
+   "CTH-0441",
+   "CTH-0442",
+   "CTH-0443"
+  ]
+ },
+ {
+  "date": "2026-05-25",
+  "chamber": "Senate estimates",
+  "debate": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+  "ids": [
+   "CTH-0445",
+   "CTH-0446",
+   "CTH-0447",
+   "CTH-0448",
+   "CTH-0449"
+  ]
+ },
+ {
+  "date": "2026-05-25",
+  "chamber": "Senate estimates",
+  "debate": "Department of the Prime Minister and Cabinet",
+  "ids": [
+   "CTH-0450",
+   "CTH-0451",
+   "CTH-0452"
+  ]
+ },
+ {
+  "date": "2026-05-21",
+  "chamber": "Joint committee",
+  "debate": "Integrity of the National Disability Insurance Scheme",
+  "ids": [
+   "CTH-0453",
+   "CTH-0454",
+   "CTH-0455"
+  ]
+ },
+ {
+  "date": "2026-05-15",
+  "chamber": "Joint committee",
+  "debate": "Inquiry into the administration of the National Disability Insurance Scheme",
+  "ids": [
+   "CTH-0458",
+   "CTH-0459",
+   "CTH-0460"
+  ]
+ },
+ {
+  "date": "2026-05-08",
+  "chamber": "House committee",
+  "debate": "Inquiry into Local Government Funding and Fiscal Sustainability",
+  "ids": [
+   "CTH-0461",
+   "CTH-0462",
+   "CTH-0463"
+  ]
+ },
+ {
+  "date": "2026-05-07",
+  "chamber": "House committee",
+  "debate": "Inquiry into Local Government Funding and Fiscal Sustainability",
+  "ids": [
+   "CTH-0465",
+   "CTH-0466",
+   "CTH-0467",
+   "CTH-0468"
+  ]
+ },
+ {
+  "date": "2026-04-30",
+  "chamber": "House committee",
+  "debate": "Inquiry into Local Government Funding and Fiscal Sustainability",
+  "ids": [
+   "CTH-0474",
+   "CTH-0475",
+   "CTH-0476"
+  ]
+ },
+ {
+  "date": "2026-04-29",
+  "chamber": "Joint committee",
+  "debate": "Inquiry into Commonwealth Financial Statements 2023-24 and 2024-25",
+  "ids": [
+   "CTH-0477",
+   "CTH-0478",
+   "CTH-0479",
+   "CTH-0480",
+   "CTH-0481",
+   "CTH-0482",
+   "CTH-0483",
+   "CTH-0484",
+   "CTH-0485",
+   "CTH-0486"
+  ]
+ },
+ {
+  "date": "2026-04-28",
+  "chamber": "House committee",
+  "debate": "Inquiry into Local Government Funding and Fiscal Sustainability",
+  "ids": [
+   "CTH-0487",
+   "CTH-0488",
+   "CTH-0489"
+  ]
+ },
+ {
+  "date": "2026-04-23",
+  "chamber": "Joint committee",
+  "debate": "Inquiry into the 2023-24 and 2024-25 Major Projects Report",
+  "ids": [
+   "CTH-0490",
+   "CTH-0491",
+   "CTH-0492",
+   "CTH-0493",
+   "CTH-0494",
+   "CTH-0495"
+  ]
+ },
+ {
+  "date": "2026-04-23",
+  "chamber": "Joint committee",
+  "debate": "Inquiry into the administration of the National Disability Insurance Scheme",
+  "ids": [
+   "CTH-0496",
+   "CTH-0497",
+   "CTH-0498",
+   "CTH-0499",
+   "CTH-0500",
+   "CTH-0501",
+   "CTH-0502"
+  ]
+ },
+ {
+  "date": "2026-04-08",
+  "chamber": "Joint committee",
+  "debate": "Inquiry into the operation of the National Redress Scheme",
+  "ids": [
+   "CTH-0505",
+   "CTH-0506",
+   "CTH-0507",
+   "CTH-0508"
+  ]
+ },
+ {
+  "date": "2026-04-01",
+  "chamber": "House of Representatives",
+  "debate": "National Disability Insurance Scheme Amendment (Integrity and Safeguarding) Bill 2026",
+  "ids": [
+   "CTH-0118",
+   "CTH-0119",
+   "CTH-0120"
+  ]
+ },
+ {
+  "date": "2026-03-31",
+  "chamber": "House of Representatives",
+  "debate": "National Disability Insurance Scheme Amendment (Integrity and Safeguarding) Bill 2025",
+  "ids": [
+   "CTH-0122",
+   "CTH-0123",
+   "CTH-0124"
+  ]
+ },
+ {
+  "date": "2026-03-31",
+  "chamber": "Senate",
+  "debate": "National Disability Insurance Scheme Amendment (Integrity and Safeguarding) Bill 2025",
+  "ids": [
+   "CTH-0125",
+   "CTH-0126",
+   "CTH-0127",
+   "CTH-0128"
+  ]
+ },
+ {
+  "date": "2026-03-23",
+  "chamber": "Federation Chamber",
+  "debate": "Suicide Prevention",
+  "ids": [
+   "CTH-0141",
+   "CTH-0142",
+   "CTH-0143",
+   "CTH-0144"
+  ]
+ },
+ {
+  "date": "2026-02-12",
+  "chamber": "Senate estimates",
+  "debate": "Department of Social Services",
+  "ids": [
+   "CTH-0523",
+   "CTH-0524",
+   "CTH-0525"
+  ]
+ },
+ {
+  "date": "2026-02-12",
+  "chamber": "Senate estimates",
+  "debate": "Housing Australia",
+  "ids": [
+   "CTH-0526",
+   "CTH-0527",
+   "CTH-0528"
+  ]
+ },
+ {
+  "date": "2026-02-12",
+  "chamber": "Senate estimates",
+  "debate": "NDIS Quality and Safeguards Commission",
+  "ids": [
+   "CTH-0529",
+   "CTH-0530",
+   "CTH-0531"
+  ]
+ },
+ {
+  "date": "2026-02-11",
+  "chamber": "Senate estimates",
+  "debate": "Department of Defence",
+  "ids": [
+   "CTH-0534",
+   "CTH-0535",
+   "CTH-0536",
+   "CTH-0537",
+   "CTH-0538"
+  ]
+ },
+ {
+  "date": "2026-02-11",
+  "chamber": "Senate estimates",
+  "debate": "Department of Employment and Workplace Relations",
+  "ids": [
+   "CTH-0539",
+   "CTH-0540",
+   "CTH-0541"
+  ]
+ },
+ {
+  "date": "2026-02-09",
+  "chamber": "Senate estimates",
+  "debate": "Australian National Audit Office",
+  "ids": [
+   "CTH-0550",
+   "CTH-0551",
+   "CTH-0552",
+   "CTH-0553"
+  ]
+ },
+ {
+  "date": "2026-02-09",
+  "chamber": "Senate estimates",
+  "debate": "Department of Climate Change, Energy, the Environment and Water",
+  "ids": [
+   "CTH-0554",
+   "CTH-0555",
+   "CTH-0556"
+  ]
+ },
+ {
+  "date": "2025-12-12",
+  "chamber": "Joint committee",
+  "debate": "Inquiry into the effectiveness of Australia's National Anti-Doping Scheme",
+  "ids": [
+   "CTH-0565",
+   "CTH-0566",
+   "CTH-0567",
+   "CTH-0568",
+   "CTH-0569"
+  ]
+ },
+ {
+  "date": "2025-12-10",
+  "chamber": "Senate committee",
+  "debate": "Quality and safety of Australia's early childhood education and care system",
+  "ids": [
+   "CTH-0570",
+   "CTH-0571",
+   "CTH-0572",
+   "CTH-0573",
+   "CTH-0574",
+   "CTH-0575",
+   "CTH-0576"
+  ]
+ },
+ {
+  "date": "2025-12-04",
+  "chamber": "Senate estimates",
+  "debate": "Department of Social Services",
+  "ids": [
+   "CTH-0578",
+   "CTH-0579",
+   "CTH-0580"
+  ]
+ },
+ {
+  "date": "2025-12-04",
+  "chamber": "Senate estimates",
+  "debate": "Tourism Australia",
+  "ids": [
+   "CTH-0586",
+   "CTH-0587",
+   "CTH-0588"
+  ]
+ },
+ {
+  "date": "2025-12-02",
+  "chamber": "Senate estimates",
+  "debate": "Department of Agriculture, Fisheries and Forestry",
+  "ids": [
+   "CTH-0595",
+   "CTH-0596",
+   "CTH-0597"
+  ]
+ },
+ {
+  "date": "2025-12-01",
+  "chamber": "Senate estimates",
+  "debate": "Australian National Audit Office",
+  "ids": [
+   "CTH-0607",
+   "CTH-0608",
+   "CTH-0609"
+  ]
+ },
+ {
+  "date": "2025-11-27",
+  "chamber": "Senate",
+  "debate": "Environment Protection Reform Bill 2025, National Environmental Protection Agency Bill 2025, Environment Information Australia Bill 2025, Environment Protection and Biodiversity Conservation (Customs Charges Imposition) Bill 2025, Environment Protection and Biodiversity Conservation (Excise Charges Imposition) Bill 2025, Environment Protection and Biodiversity Conservation (General Charges Imposition) Bill 2025, Environment Protection and Biodiversity Conservation (Restoration Charge Imposition) Bill 2025",
+  "ids": [
+   "CTH-0172",
+   "CTH-0173",
+   "CTH-0174"
+  ]
+ },
+ {
+  "date": "2025-11-07",
+  "chamber": "Joint committee",
+  "debate": "Inquiry into the 2023-24 Major Projects Report",
+  "ids": [
+   "CTH-0620",
+   "CTH-0621",
+   "CTH-0622",
+   "CTH-0623",
+   "CTH-0624",
+   "CTH-0625",
+   "CTH-0626",
+   "CTH-0627",
+   "CTH-0628",
+   "CTH-0629",
+   "CTH-0630",
+   "CTH-0631",
+   "CTH-0632"
+  ]
+ },
+ {
+  "date": "2025-11-04",
+  "chamber": "Senate",
+  "debate": "Housing",
+  "ids": [
+   "CTH-0186",
+   "CTH-0187",
+   "CTH-0188"
+  ]
+ }
+]

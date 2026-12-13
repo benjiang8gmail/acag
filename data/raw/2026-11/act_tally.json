@@ -1,0 +1,53 @@
+{
+ "missing": [],
+ "tally": [
+  {
+   "date": "2026-10-20",
+   "url": "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/tP261020.pdf",
+   "total": 7,
+   "records": 7,
+   "marks": 57,
+   "entries": 51
+  },
+  {
+   "date": "2026-10-21",
+   "url": "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/tP261021.pdf",
+   "total": 0,
+   "records": 0,
+   "marks": 53,
+   "entries": 51
+  },
+  {
+   "date": "2026-10-22",
+   "url": "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/tP261022.pdf",
+   "total": 4,
+   "records": 4,
+   "marks": 74,
+   "entries": 70
+  },
+  {
+   "date": "2026-10-27",
+   "url": "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/tP261027.pdf",
+   "total": 2,
+   "records": 2,
+   "marks": 54,
+   "entries": 48
+  },
+  {
+   "date": "2026-10-28",
+   "url": "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/tP261028.pdf",
+   "total": 2,
+   "records": 2,
+   "marks": 40,
+   "entries": 37
+  },
+  {
+   "date": "2026-10-29",
+   "url": "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/tP261029.pdf",
+   "total": 15,
+   "records": 15,
+   "marks": 70,
+   "entries": 64
+  }
+ ]
+}

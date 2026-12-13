@@ -1,0 +1,33 @@
+{
+  "reviewed": 30,
+  "findings": [
+    {
+      "id": "CTH-0208",
+      "field": "summary",
+      "severity": "minor",
+      "problem": "The speaker says 'together with my colleagues from RMIT, we actually went straight to the Auditor-General', so the speaker went too; the summary says only RMIT colleagues went.",
+      "fix": "Said the witness and RMIT colleagues went straight to the Auditor-General with the HAFF review and provided evidence, met the ANAO the same day as presenting to Treasury, and called the procurement model faulty."
+    },
+    {
+      "id": "CTH-0210",
+      "field": "ag",
+      "severity": "label",
+      "problem": "The extract says 'In Victoria it's about 3 per cent. The Auditor-General here has found that we would need another 22,000 homes by 2036 just to hold that', so 'here' points to Victoria's Auditor-General, not an unclear one.",
+      "fix": "Another jurisdiction"
+    },
+    {
+      "id": "CTH-0214",
+      "field": "summary",
+      "severity": "meaning",
+      "problem": "Tim Watts is the Member for Gellibrand questioning witnesses on the committee ('As you say'), not a witness; the summary calls the speaker 'the witness'.",
+      "fix": "Said that, having sat on the JCPAA in previous parliaments, the member saw a procession of ANAO reports on cyber-resilience and PSPF compliance, and that what is on paper is often difficult to implement in practice."
+    },
+    {
+      "id": "CTH-0217",
+      "field": "summary",
+      "severity": "meaning",
+      "problem": "The extract does not say the Valdez report was provided at 7 am: 'it' was provided then, and the senator goes on to say the government is refusing to provide a copy of the report to the committee.",
+      "fix": "Said the Audit Office was given the Valdez report and included multiple references to it in the Collins class submarines life-of-type extension audit report in 2025-26, and asked why the government refused the committee a copy after at least six months."
+    }
+  ]
+}

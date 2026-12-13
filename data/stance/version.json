@@ -1,0 +1,12 @@
+{
+ "version": "2.1",
+ "date": "2026-11-13",
+ "title": "Sentiment about the Auditor-General and office",
+ "changes": [
+  "This page adds a stance for every contribution: does it attack, support, or stay neutral towards the Auditor-General or audit office itself? It uses the same 1,063 contributions as version 2.0.",
+  "Red marks an attack, such as disputing a finding. Blue marks support, such as defending the office’s independence or objecting to a cut to its funding. Citing a finding to make a case about the government is neutral, so most contributions are neutral.",
+  "Filter by stance, by what about the office is at issue (findings, independence, powers, funding or conduct) and by jurisdiction.",
+  "A second AI reader labelled 272 contributions without seeing the first labels, including every attack and support: 92% agreement (kappa 0.84). Every difference was decided against the extract. The 791 neutral records the second reader didn’t see were then checked again, and 21 were changed to attack or support.",
+  "Labels are AI-generated from each Hansard extract, following the rulebook in scanner/STANCE.md. They record what members said about the office, not whether they were right."
+ ]
+}

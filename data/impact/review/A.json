@@ -1,0 +1,483 @@
+{
+  "NSW-0011": {
+    "verdict": "agree"
+  },
+  "NSW-0013": {
+    "verdict": "agree"
+  },
+  "NSW-0015": {
+    "verdict": "agree"
+  },
+  "NSW-0017": {
+    "verdict": "agree"
+  },
+  "NSW-0034": {
+    "verdict": "agree"
+  },
+  "NSW-0044": {
+    "verdict": "change",
+    "what": "The member called for papers on the Regional Roads Fund, saying it needs further investigation after the Auditor-General’s report lifted the hood on it.",
+    "reason": "The member says the program needs further investigation, not the report."
+  },
+  "NSW-0047": {
+    "verdict": "change",
+    "work": "",
+    "reason": "The extract says only “the Auditor-General’s report” on “this particular funding program”; “Regional Roads Fund” comes from the debate title."
+  },
+  "NSW-0123": {
+    "verdict": "change",
+    "work": "",
+    "reason": "The extract says only “the Audit Office investigation report into this facility”; the title comes from the debate title."
+  },
+  "NSW-0124": {
+    "verdict": "agree"
+  },
+  "NSW-0069": {
+    "verdict": "agree"
+  },
+  "NSW-0080": {
+    "verdict": "agree"
+  },
+  "NSW-0083": {
+    "verdict": "agree"
+  },
+  "NSW-0086": {
+    "verdict": "agree"
+  },
+  "NSW-0132": {
+    "verdict": "agree"
+  },
+  "NSW-0094": {
+    "verdict": "agree"
+  },
+  "NSW-0133": {
+    "verdict": "agree"
+  },
+  "NSW-0137": {
+    "verdict": "agree"
+  },
+  "VIC-0002": {
+    "verdict": "change",
+    "what": "A Greens amendment to the IBAC Amendment Bill seeks to implement one recommendation of the joint IBAC, Auditor-General and Ombudsman budget transparency paper.",
+    "reason": "The extract says the amendment “seeks to implement” the recommendation; “implements” overstates it."
+  },
+  "VIC-0015": {
+    "verdict": "agree"
+  },
+  "VIC-0024": {
+    "verdict": "none",
+    "reason": "Says only that there is no update on the record and asks for a new audit; it doesn’t say the eight recommendations haven’t been acted on."
+  },
+  "VIC-0262": {
+    "verdict": "agree"
+  },
+  "VIC-0263": {
+    "verdict": "none",
+    "reason": "The Premier cites VAGO’s oversight finding to defend the in-house policy, a minister citing a finding; the extract doesn’t credit the policy to VAGO (VIC-0262 does)."
+  },
+  "VIC-0046": {
+    "verdict": "change",
+    "work": "",
+    "reason": "The extract says only “the VAGO report”; “Delivering the Suburban Rail Loop” isn’t in it."
+  },
+  "VIC-0049": {
+    "verdict": "change",
+    "work": "",
+    "reason": "The extract mentions a 171-page Auditor-General report but doesn’t name it."
+  },
+  "VIC-0050": {
+    "verdict": "agree"
+  },
+  "VIC-0054": {
+    "verdict": "agree"
+  },
+  "VIC-0073": {
+    "verdict": "agree"
+  },
+  "VIC-0086": {
+    "verdict": "agree"
+  },
+  "VIC-0092": {
+    "verdict": "agree"
+  },
+  "VIC-0108": {
+    "verdict": "agree"
+  },
+  "VIC-0109": {
+    "verdict": "agree"
+  },
+  "VIC-0110": {
+    "verdict": "agree"
+  },
+  "VIC-0119": {
+    "verdict": "agree"
+  },
+  "VIC-0123": {
+    "verdict": "agree"
+  },
+  "VIC-0142": {
+    "verdict": "change",
+    "work": "",
+    "reason": "The extract says “two Auditor-General reports” without naming them."
+  },
+  "VIC-0156": {
+    "verdict": "agree"
+  },
+  "VIC-0165": {
+    "verdict": "agree"
+  },
+  "VIC-0184": {
+    "verdict": "agree"
+  },
+  "VIC-0217": {
+    "verdict": "agree"
+  },
+  "VIC-0222": {
+    "verdict": "agree"
+  },
+  "VIC-0267": {
+    "verdict": "agree"
+  },
+  "VIC-0227": {
+    "verdict": "agree"
+  },
+  "VIC-0228": {
+    "verdict": "agree"
+  },
+  "VIC-0229": {
+    "verdict": "agree"
+  },
+  "VIC-0232": {
+    "verdict": "change",
+    "what": "Mr Ettershank said one function of a new committee in the planning amendments is the ongoing performance and continuous improvement framework VAGO recommended.",
+    "reason": "The extract doesn’t say the bill itself creates the committee; it describes a new committee in the amendments under debate."
+  },
+  "VIC-0239": {
+    "verdict": "agree"
+  },
+  "VIC-0252": {
+    "verdict": "agree"
+  },
+  "VIC-0253": {
+    "verdict": "agree"
+  },
+  "VIC-0254": {
+    "verdict": "agree"
+  },
+  "QLD-0001": {
+    "verdict": "agree"
+  },
+  "QLD-0002": {
+    "verdict": "change",
+    "work": "",
+    "reason": "The extract says only “this report”; the title and number come from outside it."
+  },
+  "QLD-0003": {
+    "verdict": "agree"
+  },
+  "QLD-0004": {
+    "verdict": "agree"
+  },
+  "QLD-0006": {
+    "verdict": "agree"
+  },
+  "QLD-0084": {
+    "verdict": "agree"
+  },
+  "QLD-0014": {
+    "verdict": "agree"
+  },
+  "QLD-0015": {
+    "verdict": "agree"
+  },
+  "QLD-0016": {
+    "verdict": "change",
+    "work": "",
+    "reason": "The extract names only the QAO’s status report and “the Auditor-General’s recommendations”; “Growing ecotourism in Queensland” isn’t in it."
+  },
+  "QLD-0018": {
+    "verdict": "agree"
+  },
+  "QLD-0031": {
+    "verdict": "agree"
+  },
+  "QLD-0032": {
+    "verdict": "agree"
+  },
+  "QLD-0091": {
+    "verdict": "agree"
+  },
+  "QLD-0035": {
+    "verdict": "agree"
+  },
+  "QLD-0038": {
+    "verdict": "agree"
+  },
+  "QLD-0040": {
+    "verdict": "agree"
+  },
+  "QLD-0042": {
+    "verdict": "agree"
+  },
+  "QLD-0044": {
+    "verdict": "change",
+    "work": "Auditor-General’s Report 12: 2022-23—Growing ecotourism in Queensland",
+    "reason": "The implemented recommendations are Report 12’s, which the extract names; the status report only records their implementation."
+  },
+  "QLD-0045": {
+    "verdict": "agree"
+  },
+  "WA-0002": {
+    "verdict": "change",
+    "work": "",
+    "reason": "That title is the committee’s own report, not the audit office’s work; the Auditor General reports it covers aren’t named."
+  },
+  "WA-0004": {
+    "verdict": "agree"
+  },
+  "WA-0011": {
+    "verdict": "agree"
+  },
+  "WA-0026": {
+    "verdict": "agree"
+  },
+  "WA-0057": {
+    "verdict": "change",
+    "work": "",
+    "reason": "The extract mentions only the Auditor General’s recommendations; the report title comes from outside it."
+  },
+  "WA-0059": {
+    "verdict": "change",
+    "work": "",
+    "reason": "The extract calls it only “the Auditor General’s report”, her feedback on the infant, child and adolescent report; the title comes from outside it."
+  },
+  "WA-0060": {
+    "verdict": "change",
+    "work": "",
+    "reason": "That title is the committee’s own report, not the audit office’s work; the Auditor General reports it covers aren’t named."
+  },
+  "WA-0067": {
+    "verdict": "change",
+    "what": "The minister said the Mental Health Commission has accepted the Auditor General’s recommendations in full.",
+    "reason": "The promise to implement covers the taskforce’s 32 recommendations; for the Auditor General’s, the extract says only that they are accepted in full."
+  },
+  "WA-0071": {
+    "verdict": "agree"
+  },
+  "WA-0073": {
+    "verdict": "agree"
+  },
+  "WA-0077": {
+    "verdict": "agree"
+  },
+  "WA-0088": {
+    "verdict": "agree"
+  },
+  "WA-0089": {
+    "verdict": "agree"
+  },
+  "WA-0090": {
+    "verdict": "agree"
+  },
+  "WA-0099": {
+    "verdict": "agree"
+  },
+  "WA-0100": {
+    "verdict": "agree"
+  },
+  "WA-0105": {
+    "verdict": "agree"
+  },
+  "WA-0106": {
+    "verdict": "agree"
+  },
+  "WA-0107": {
+    "verdict": "agree"
+  },
+  "WA-0108": {
+    "verdict": "agree"
+  },
+  "WA-0111": {
+    "verdict": "agree"
+  },
+  "WA-0137": {
+    "verdict": "agree"
+  },
+  "WA-0140": {
+    "verdict": "change",
+    "work": "",
+    "reason": "The extract doesn’t name the report. Also, the 400 recommendations look like the Royal Commission’s; the member attributes them to the Auditor General, so notyet stands on the extract."
+  },
+  "WA-0159": {
+    "verdict": "change",
+    "work": "",
+    "reason": "That title is the committee’s own report, not the audit office’s work; the Auditor General reports it covers aren’t named."
+  },
+  "WA-0162": {
+    "verdict": "agree"
+  },
+  "SA-0004": {
+    "verdict": "agree"
+  },
+  "SA-0005": {
+    "verdict": "agree"
+  },
+  "SA-0006": {
+    "verdict": "agree"
+  },
+  "SA-0016": {
+    "verdict": "agree"
+  },
+  "SA-0018": {
+    "verdict": "agree"
+  },
+  "SA-0020": {
+    "verdict": "change",
+    "what": "Ms Centofanti moved a motion for documents on North Adelaide Golf Course contracts because of the Auditor-General’s findings.",
+    "reason": "The extract doesn’t call her Leader of the Opposition."
+  },
+  "SA-0038": {
+    "verdict": "agree"
+  },
+  "SA-0040": {
+    "verdict": "change",
+    "what": "The member said the Ombudsman and Auditor-General reports showed serious mismanagement, giving reasons for placing Coober Pedy council into administration.",
+    "reason": "“Ms Ngo” is wrong: the Hon. T.T. Ngo is Tung Ngo, a man, and the extract gives no honorific."
+  },
+  "SA-0049": {
+    "verdict": "agree"
+  },
+  "SA-0064": {
+    "verdict": "agree"
+  },
+  "SA-0065": {
+    "verdict": "agree"
+  },
+  "SA-0119": {
+    "verdict": "agree"
+  },
+  "SA-0127": {
+    "verdict": "agree"
+  },
+  "SA-0129": {
+    "verdict": "change",
+    "t": "notyet",
+    "what": "Mr Whetstone said CFS PPC cleaning compliance remains low after Auditor-General findings in 2023 and 2024, and some contract requirements still lack evidence.",
+    "quote": "the Auditor-General found PPC cleaning rates were low for the SA CFS, potentially increasing staff and volunteers to exposure of carcinogens. The SA CFS planned measures to address this in both years but compliance remains low.",
+    "reason": "The minister’s “components … rolled out as a result of the last report” names no specific change and doesn’t say it was the Auditor-General’s report; Mr Whetstone says the findings remain unfixed."
+  },
+  "TAS-0008": {
+    "verdict": "agree"
+  },
+  "TAS-0024": {
+    "verdict": "agree"
+  },
+  "TAS-0025": {
+    "verdict": "agree"
+  },
+  "TAS-0026": {
+    "verdict": "agree"
+  },
+  "TAS-0027": {
+    "verdict": "agree"
+  },
+  "TAS-0028": {
+    "verdict": "agree"
+  },
+  "TAS-0032": {
+    "verdict": "change",
+    "work": "",
+    "reason": "The extract says only “the Auditor-General’s original report”; the title comes from the debate title."
+  },
+  "TAS-0033": {
+    "verdict": "agree"
+  },
+  "TAS-0043": {
+    "verdict": "change",
+    "work": "",
+    "reason": "The extract says only “the audit report”; the title and number come from the debate title."
+  },
+  "TAS-0044": {
+    "verdict": "agree"
+  },
+  "TAS-0045": {
+    "verdict": "agree"
+  },
+  "TAS-0046": {
+    "verdict": "agree"
+  },
+  "TAS-0048": {
+    "verdict": "agree"
+  },
+  "TAS-0049": {
+    "verdict": "agree"
+  },
+  "TAS-0052": {
+    "verdict": "agree"
+  },
+  "TAS-0058": {
+    "verdict": "change",
+    "t": "accepted",
+    "reason": "The gateway assessments are only said to be consistent with an Auditor-General recommendation, which is following a recommendation, not a specific change credited to the office."
+  },
+  "TAS-0072": {
+    "verdict": "agree"
+  },
+  "TAS-0076": {
+    "verdict": "agree"
+  },
+  "TAS-0077": {
+    "verdict": "agree"
+  },
+  "TAS-0090": {
+    "verdict": "agree"
+  },
+  "TAS-0094": {
+    "verdict": "agree"
+  },
+  "TAS-0096": {
+    "verdict": "agree"
+  },
+  "TAS-0098": {
+    "verdict": "agree"
+  },
+  "TAS-0107": {
+    "verdict": "agree"
+  },
+  "TAS-0112": {
+    "verdict": "agree"
+  },
+  "TAS-0113": {
+    "verdict": "agree"
+  },
+  "TAS-0118": {
+    "verdict": "agree"
+  },
+  "TAS-0121": {
+    "verdict": "agree"
+  },
+  "ACT-0071": {
+    "verdict": "agree"
+  },
+  "ACT-0001": {
+    "verdict": "agree"
+  },
+  "ACT-0003": {
+    "verdict": "agree"
+  },
+  "ACT-0008": {
+    "verdict": "agree"
+  },
+  "ACT-0026": {
+    "verdict": "agree"
+  },
+  "ACT-0028": {
+    "verdict": "agree"
+  },
+  "ACT-0030": {
+    "verdict": "agree"
+  },
+  "ACT-0051": {
+    "verdict": "agree"
+  }
+}

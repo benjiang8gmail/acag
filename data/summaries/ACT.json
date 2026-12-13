@@ -554,6 +554,78 @@
    "kind": "Seeks audit or referral",
    "sector": "Housing and planning",
    "ag": "Home"
+  },
+  "ACT-0068": {
+   "summary": "Listed the Auditor-General among parties to be written to as part of an inquiry by the Administration and Procedure committee, with submissions closing on 16 December 2026.",
+   "kind": "Passing reference",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "ACT-0069": {
+   "summary": "Said it is clear the Auditor-General found shortcomings in strategic asset management, but stressed this is not a reflection on any individuals involved.",
+   "kind": "Cites audit findings",
+   "sector": "Community and social services",
+   "ag": "Home"
+  },
+  "ACT-0070": {
+   "summary": "Asked about the Auditor-General's report on management of community facilities, noting it refers to the Strategic Asset Management Plan 2018-23 and an asset management plan for 1 Moore Street identifying structural asbestos.",
+   "kind": "Cites audit findings",
+   "sector": "Community and social services",
+   "ag": "Home"
+  },
+  "ACT-0071": {
+   "summary": "Said Infrastructure Canberra welcomed and sought the audit, which makes 10 recommendations and 52 key findings that the government takes seriously, adding that the response is already underway and the audit is an opportunity to strengthen management.",
+   "kind": "Cites audit findings",
+   "sector": "Community and social services",
+   "ag": "Home"
+  },
+  "ACT-0072": {
+   "summary": "Said the Auditor-General's report on Management of community facilities paints a damning picture, finding ineffective planning and no asset management planning, and asked a question of the Minister.",
+   "kind": "Cites audit findings",
+   "sector": "Community and social services",
+   "ag": "Home"
+  },
+  "ACT-0073": {
+   "summary": "Said the Auditor-General is independent, that a referral of procurement concerns is under consideration, and that anyone may refer matters to the Auditor-General or Integrity Commission rather than spend tens of millions reviewing unquestioned projects.",
+   "kind": "Seeks audit or referral",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "ACT-0074": {
+   "summary": "Said the Auditor-General's recent report flagged major overall improvements in ACT road conditions, after crediting a major budget initiative delivered by Minister Steele, in response to a question about a pothole.",
+   "kind": "Cites audit findings",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "ACT-0075": {
+   "summary": "Said issues in procurement can be brought to directorate audit committees, the Auditor-General as an independent entity over the whole ACT public sector, or the Integrity Commission.",
+   "kind": "Passing reference",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "ACT-0076": {
+   "summary": "Cited the 2018 Auditor-General's report on the Community Contribution Scheme, which found lacking objectives and guidance, too much flexibility for clubs and poor monitoring, to support a motion for review and reform.",
+   "kind": "Cites audit findings",
+   "sector": "Community and social services",
+   "ag": "Home"
+  },
+  "ACT-0077": {
+   "summary": "Cited the ACT Audit Office's 2023 report on students with a disability, which raised concerns that the Education Directorate could not report the number of learning support assistants, during a motion of censure.",
+   "kind": "Cites audit findings",
+   "sector": "Education and training",
+   "ag": "Home"
+  },
+  "ACT-0078": {
+   "summary": "Noted the committee received the recommended appropriation for the ACT Audit Office on 28 May 2026, alongside those for other Assembly officers, as part of the funding consultation process.",
+   "kind": "Office, powers or funding",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "ACT-0079": {
+   "summary": "Said the ACT Audit Office is conducting a performance audit into planning for sport and recreation infrastructure, and that the motion pre-empts and could duplicate the work of the committee and the Audit Office.",
+   "kind": "Passing reference",
+   "sector": "Other",
+   "ag": "Home"
   }
  }
 }

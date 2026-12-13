@@ -1,0 +1,26 @@
+{
+  "reviewed": 30,
+  "findings": [
+    {
+      "id": "CTH-0497",
+      "field": "summary",
+      "severity": "overstated",
+      "problem": "The Auditor-General described 'the primary risks identified by the ANAO' as the scheme's scale, growth and reform agenda outpacing the maturity of its arrangements; the summary turns an identified risk into something the audits found.",
+      "fix": "Said the primary risks the ANAO identified for the NDIS are that the scheme's scale and growth, with its reform agenda, outpace the maturity of arrangements to manage sustainability, integrity and delivery performance, and described Report No.48, tabled in June 2025, on claims management."
+    },
+    {
+      "id": "CTH-0503",
+      "field": "summary",
+      "severity": "overstated",
+      "problem": "The extract says the report found deficiencies 'including some concerns that' royalties were not accurately calculated and deductions claimed were not legitimate; the summary drops 'concerns that' and presents both as established findings.",
+      "fix": "Directed the inquiry to the 2016-17 Auditor-General report Collection of North West Shelf royalty revenue, saying it found deficiencies in administration, including concerns that royalties payable were not accurately calculated and that deductions claimed were not legitimate."
+    },
+    {
+      "id": "CTH-0510",
+      "field": "stance",
+      "severity": "label",
+      "problem": "The member says the ANAO 'quite sensibly recommended' an implementation plan, criticises Health for pushing back, and presses for the ANAO's findings to be 'used and taken forward'; praise of the office's work plus a push to implement it is support, not neutral.",
+      "fix": { "s": "support", "about": "findings", "why": "Calls the ANAO's implementation plan recommendation sensible and presses Health to take it forward" }
+    }
+  ]
+}

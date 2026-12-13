@@ -1,6 +1,6 @@
 <title>Auditor-General in Hansard</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Every mention of an Auditor-General in the Hansard of Australia's six states and two territories, summarised and linked to the original record.">
+<meta name="description" content="Every mention of an Auditor-General in the Hansard of the Commonwealth Parliament and Australia's six states and two territories, summarised and linked to the original record.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
@@ -149,7 +149,7 @@ tfoot th { color: var(--ink); }
 .sheet-num { text-align: right; flex: none; }
 .sheet-num b { display: block; font-size: 24px; line-height: 1.05; font-weight: 700; }
 .sheet-num span { font-size: 12px; color: var(--ink-3); }
-.spark { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2px; align-items: end; height: 26px; }
+.spark { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 2px; align-items: end; height: 26px; }
 .spark i { display: block; background: var(--accent); border-radius: 2px 2px 0 0; min-height: 1px; opacity: .85; }
 .spark-axis { display: flex; justify-content: space-between; font-size: 11px; color: var(--ink-3); margin-top: 1px; }
 .issues { display: grid; gap: 4px; padding: 0; margin: 0; list-style: none; }
@@ -172,6 +172,7 @@ tfoot th { color: var(--ink); }
 .date { color: var(--ink-2); font-weight: 500; font-variant-numeric: tabular-nums; }
 .chamber::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 5px; background: var(--lower); }
 .chamber.upper::before { background: var(--upper); border-radius: 50%; }
+.chamber.joint::before { background: linear-gradient(90deg, var(--lower) 50%, var(--upper) 50%); }
 .debate h3 { font-size: 16px; font-weight: 600; line-height: 1.3; margin-top: 3px; overflow-wrap: anywhere; }
 .proc { font-size: 13px; color: var(--ink-3); }
 .gist { margin-top: 6px; padding: 7px 10px; background: var(--surface-2); border-radius: 5px; font-size: 14px; }
@@ -234,7 +235,7 @@ footer { padding-block: 22px 32px; font-size: 12.5px; color: var(--ink-3); }
 <!--BODY-->
 <header class="mast">
   <div class="wrap">
-    <div class="eyebrow">Australian state and territory parliaments</div>
+    <div class="eyebrow">Australian Commonwealth, state and territory parliaments</div>
     <h1>Auditor-General in Hansard</h1>
     <p id="lede"></p>
     <nav class="jump" aria-label="Sections">
@@ -269,18 +270,18 @@ footer { padding-block: 22px 32px; font-size: 12.5px; color: var(--ink-3); }
   <div class="status" id="status" aria-live="polite"></div>
 
   <section id="figures" aria-labelledby="h-fig">
-    <div class="section-head"><h2 id="h-fig">Overview</h2><p id="fig-note" hidden>This section always shows the full 12 months. Your dates apply to everything below it.</p></div>
+    <div class="section-head"><h2 id="h-fig">Overview</h2><p id="fig-note" hidden>This section always shows the whole period. Your dates apply to everything below it.</p></div>
     <div class="figures">
       <div class="panel hero">
         <div><div class="hero-num" id="k-mentions"></div><div class="hero-label" id="k-mentions-l"></div></div>
         <div class="tiles">
-          <div><div class="tile-v" id="k-turns"></div><div class="tile-l">Member contributions</div></div>
+          <div><div class="tile-v" id="k-turns"></div><div class="tile-l">Contributions</div></div>
           <div><div class="tile-v" id="k-debates"></div><div class="tile-l">Debates</div></div>
-          <div><div class="tile-v" id="k-days"></div><div class="tile-l">Sitting days with a mention</div></div>
+          <div><div class="tile-v" id="k-days"></div><div class="tile-l">Days with a mention</div></div>
         </div>
       </div>
       <div class="panel national">
-        <h3>The year in brief <span class="ai-tag">AI summary</span></h3>
+        <h3>In brief <span class="ai-tag">AI summary</span></h3>
         <div id="national"></div>
       </div>
     </div>
@@ -299,7 +300,7 @@ footer { padding-block: 22px 32px; font-size: 12.5px; color: var(--ink-3); }
   </section>
 
   <section id="states" aria-labelledby="h-states">
-    <div class="section-head"><h2 id="h-states">By jurisdiction</h2><p>Select an issue to filter the record to the contributions behind it. Numbers follow your filters; the written summaries cover the full 12 months.</p></div>
+    <div class="section-head"><h2 id="h-states">By jurisdiction</h2><p>Select an issue to filter the record to the contributions behind it. Numbers follow your filters; the written summaries cover the whole period.</p></div>
     <div class="sheets" id="sheets"></div>
   </section>
 
@@ -338,7 +339,7 @@ footer { padding-block: 22px 32px; font-size: 12.5px; color: var(--ink-3); }
   const JMAP = Object.fromEntries(JUR.map((j) => [j.code, j]));
   const MONTHS = DATA.months;
   const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  const MENTION = /\bauditors?[\s ]*[-‐‑‒–—]?[\s ]*generals?\b/gi;
+  const MENTION = /\bauditors?[\s ]*[-‐‑‒–—]?[\s ]*generals?\b|\b(?<!internal[\s\u00a0]+)audit[\s\u00a0]+office\b|\b(?:VAGO|QAO|ANAO)\b/gi;
   // "Office, powers or funding" is hidden for now. Set this to true to bring back its label, chart row and filter.
   const SHOW_OFFICE = false;
   const OFFICE_KIND = 'Office, powers or funding';
@@ -349,7 +350,9 @@ footer { padding-block: 22px 32px; font-size: 12.5px; color: var(--ink-3); }
   const nice = (d) => { const [y, m, day] = d.split('-'); return `${Number(day)} ${MON[Number(m) - 1]} ${y}`; };
   const monthLabel = (m) => { const [y, mo] = m.split('-'); return `${MON[Number(mo) - 1]} ${y}`; };
   const debateKey = (r) => `${r.j}|${r.d}|${r.c}|${r.t}`;
-  const isUpper = (c) => /council/i.test(c || '');
+  const isUpper = (c) => /council|senate/i.test(c || '');
+  // Commonwealth joint committees sit with members of both houses, so they are neither.
+  const houseOf = (c) => (/^joint committee$/i.test(c || '') ? 'joint' : isUpper(c) ? 'upper' : 'lower');
 
   function h(tag, props, ...kids) {
     const e = document.createElement(tag);
@@ -381,7 +384,7 @@ footer { padding-block: 22px 32px; font-size: 12.5px; color: var(--ink-3); }
       if (state.kind && !skip.kind && r.k !== state.kind) return false;
       if (state.sector && !skip.sector && r.sec !== state.sector) return false;
       if (state.ag && r.ag !== state.ag) return false;
-      if (state.house && (state.house === 'upper') !== isUpper(r.c)) return false;
+      if (state.house && houseOf(r.c) !== state.house) return false;
       if (!skip.dates && state.from && r.d < state.from) return false;
       if (!skip.dates && state.to && r.d > state.to) return false;
       if (state.issue && !state.issue.ids.has(r.id)) return false;
@@ -397,11 +400,11 @@ footer { padding-block: 22px 32px; font-size: 12.5px; color: var(--ink-3); }
     render();
   }
 
-  /* Dates: "Last 30 days" counts back from the end of the data, because the page is a snapshot. The Overview keeps the full 12 months. */
+  /* Dates: "Last 30 days" counts back from the end of the data, because the page is a snapshot. The Overview keeps the whole period. */
   const PERIODS = [
     { label: 'Last 30 days', short: '30 days', days: 30 },
     { label: 'Last 90 days', short: '90 days', days: 90 },
-    { label: 'Last 12 months', short: '12 months', days: 0 },
+    { label: `All ${DATA.months.length} months`, short: `${DATA.months.length} months`, days: 0 },
   ];
   const addDays = (iso, n) => { const [y, m, d] = iso.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10); };
   const periodFrom = (days) => (days ? addDays(DATA.window.to, 1 - days) : '');
@@ -638,7 +641,7 @@ footer { padding-block: 22px 32px; font-size: 12.5px; color: var(--ink-3); }
           h('div', { class: 'debate-meta' },
             h('span', { class: 'jur', title: JMAP[r.j].name, text: r.j }),
             h('span', { class: 'date', text: nice(r.d) }),
-            h('span', { class: `chamber ${isUpper(r.c) ? 'upper' : ''}`, text: r.c }),
+            h('span', { class: `chamber ${houseOf(r.c) === 'lower' ? '' : houseOf(r.c)}`, text: r.c }),
             d.turns.length > 1 ? h('span', { text: `${plural(d.mentions, 'mention')} by ${d.turns.length} speakers` }) : null),
           h('h3', { text: r.t }),
           r.p ? h('div', { class: 'proc', text: r.p }) : null,
@@ -662,7 +665,7 @@ footer { padding-block: 22px 32px; font-size: 12.5px; color: var(--ink-3); }
     if (state.kind) bits.push(state.kind);
     if (state.sector) bits.push(state.sector);
     if (state.ag) bits.push(`${state.ag} Auditor-General`);
-    if (state.house) bits.push(state.house === 'upper' ? 'Upper houses' : 'Lower or single houses');
+    if (state.house) bits.push({ upper: 'Upper houses', lower: 'Lower or single houses', joint: 'Joint committees' }[state.house]);
     if (state.from || state.to) bits.push(activePeriod() ? activePeriod().label : rangeText());
     if (state.q) bits.push(`“${state.q}”`);
     const s = $('status');
@@ -707,7 +710,7 @@ footer { padding-block: 22px 32px; font-size: 12.5px; color: var(--ink-3); }
   }
   fillSelect('f-kind', 'All mention types', KINDS);
   fillSelect('f-sector', 'All policy areas', DATA.sectors);
-  fillSelect('f-house', 'All houses', [['lower', 'Lower or single houses'], ['upper', 'Upper houses']]);
+  fillSelect('f-house', 'All houses', [['lower', 'Lower or single houses'], ['upper', 'Upper houses'], ['joint', 'Joint committees']]);
   $('f-from').min = $('f-to').min = DATA.window.from;
   $('f-from').max = $('f-to').max = DATA.window.to;
 
@@ -756,7 +759,8 @@ footer { padding-block: 22px 32px; font-size: 12.5px; color: var(--ink-3); }
   });
 
   $('lede').textContent = DATA.lede;
-  const OFFICE_SENTENCE = /About one in eight concerned the office itself:[^.]*\.\s*/;
+  // The national summary's sentence about the office itself (data/summaries/national.json), whatever share it gives.
+  const OFFICE_SENTENCE = /About one in \w+ concerned the office itself:[^.]*\.\s*/;
   $('national').replaceChildren(...DATA.national.map((p) => h('p', { text: SHOW_OFFICE ? p : p.replace(OFFICE_SENTENCE, '') })));
   $('method-sub').textContent = DATA.methodSub;
   $('method-table').replaceChildren(
@@ -771,7 +775,7 @@ footer { padding-block: 22px 32px; font-size: 12.5px; color: var(--ink-3); }
   $('foot').textContent = DATA.footer;
   renderScale();
 
-  // Every load starts on All jurisdictions and the last 12 months. Filters aren't kept in the address, and an old "#NSW" is cleared.
+  // Every load starts on All jurisdictions and the whole period. Filters aren't kept in the address, and an old "#NSW" is cleared.
   if (JMAP[(location.hash || '').slice(1).toUpperCase()]) { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { /* Some viewers block URL changes; the filters are unaffected. */ } }
   render();
   $('status').hidden = !hasFilters();

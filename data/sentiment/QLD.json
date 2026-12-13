@@ -395,6 +395,151 @@
    "s": "neutral",
    "who": "",
    "what": ""
+  },
+  "QLD-0081": {
+   "s": "attack",
+   "who": "opposition",
+   "what": "Audit Office says Labor let prisons overcrowd: prisoners up 54%, cell capacity only 15%"
+  },
+  "QLD-0082": {
+   "s": "attack",
+   "who": "government",
+   "what": "Rehabilitation wait of 16 months exceeds the bill's 12-month mandatory sentence"
+  },
+  "QLD-0083": {
+   "s": "attack",
+   "who": "government",
+   "what": "Government must guarantee safety and rehabilitation despite over 1,000 prisoners on waitlists"
+  },
+  "QLD-0084": {
+   "s": "praise",
+   "who": "opposition",
+   "what": "Credits former Labor government’s strangulation referral, prompted by Audit Office finding on convictions"
+  },
+  "QLD-0085": {
+   "s": "attack",
+   "who": "government",
+   "what": "Unclear whether bill was modelled despite Audit Office forecast of prisoner growth, member says"
+  },
+  "QLD-0086": {
+   "s": "attack",
+   "who": "government",
+   "what": "Bill adds prisoners to overcrowded centres without a plan to increase staffing"
+  },
+  "QLD-0087": {
+   "s": "attack",
+   "who": "government",
+   "what": "Government deferred $137.55 million youth crime prevention while prisoners wait for rehabilitation"
+  },
+  "QLD-0088": {
+   "s": "attack",
+   "who": "government",
+   "what": "Mandatory sentences do not deliver rehabilitation; wait of 16 months exceeds 12-month minimum"
+  },
+  "QLD-0089": {
+   "s": "attack",
+   "who": "government",
+   "what": "Bill worsens capacity pressures as prisoner numbers already forecast to grow 14 to 46 per cent"
+  },
+  "QLD-0090": {
+   "s": "attack",
+   "who": "government",
+   "what": "Games cost risk raised by Queensland Audit Office is not being adequately managed"
+  },
+  "QLD-0091": {
+   "s": "praise",
+   "who": "government",
+   "what": "Destination 2045 and 45 by 45 respond directly to issues in the audit report"
+  },
+  "QLD-0092": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "QLD-0093": {
+   "s": "attack",
+   "who": "opposition",
+   "what": "Labor delayed ecotourism and mismanaged Minjerribah Futures, which blew out from $20 million to $39.4 million"
+  },
+  "QLD-0094": {
+   "s": "attack",
+   "who": "opposition",
+   "what": "Labor's youth crime crisis: serious repeat offenders up 64 per cent, per Queensland Audit Office"
+  },
+  "QLD-0095": {
+   "s": "attack",
+   "who": "government",
+   "what": "Member says detaining then releasing offenders is not the formula for safer communities"
+  },
+  "QLD-0096": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "QLD-0097": {
+   "s": "attack",
+   "who": "government",
+   "what": "Police statistics distrusted as victim numbers claimed to be artificially reduced"
+  },
+  "QLD-0098": {
+   "s": "attack",
+   "who": "opposition",
+   "what": "Mocks Labor's selective amnesia, citing Audit Office report on mental health underspending"
+  },
+  "QLD-0099": {
+   "s": "attack",
+   "who": "opposition",
+   "what": "Previous government failed to deliver clear tourism strategies, as highlighted by Audit Office"
+  },
+  "QLD-0100": {
+   "s": "attack",
+   "who": "government",
+   "what": "Government missed consultants cap by around $1 billion, per Queensland Audit Office"
+  },
+  "QLD-0101": {
+   "s": "attack",
+   "who": "government",
+   "what": "Consultants cap blown by $1 billion, so election costings collapsed within a year"
+  },
+  "QLD-0102": {
+   "s": "attack",
+   "who": "opposition",
+   "what": "Labor's decade of decline: serious repeat offenders up 64 per cent, per 2024 Audit Office report"
+  },
+  "QLD-0103": {
+   "s": "attack",
+   "who": "government",
+   "what": "Consultants cap exceeded by $1 billion, undermining claim election costings were balanced"
+  },
+  "QLD-0104": {
+   "s": "attack",
+   "who": "government",
+   "what": "Government overran contractor and consultant cap by $1 billion, as Queensland Audit Office revealed"
+  },
+  "QLD-0105": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "QLD-0106": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "QLD-0107": {
+   "s": "attack",
+   "who": "government",
+   "what": "Premier accused of fudging victim figures; police minister's role in changed statistics questioned"
+  },
+  "QLD-0108": {
+   "s": "attack",
+   "who": "government",
+   "what": "Premier accused of fudging victim of crime figures; government cannot be trusted with data"
+  },
+  "QLD-0109": {
+   "s": "attack",
+   "who": "government",
+   "what": "Only 0.62 per cent of gambling tax goes to harm minimisation, and programs fall short"
   }
  },
  "themes": {

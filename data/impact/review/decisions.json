@@ -1,0 +1,66 @@
+{
+ "note": "Final labels for records a reviewer disputed, after checking each against its extract.",
+ "items": {
+  "VIC-0115": {
+   "t": "notyet",
+   "what": "The member said the Auditor-General's update on progress with 2021 digital service recommendations was damning.",
+   "work": "",
+   "quote": "the Victorian Auditor-General has just tabled a report updating progress on the Victorian government’s progress in implementing the recommendations from a 2021 report, and it is damning stuff",
+   "by": "review B, settled"
+  },
+  "NSW-0096": {
+   "t": "scrutiny",
+   "what": "The Greens supported an order for papers on agency cybersecurity, taking their guidance from the Auditor-General's findings.",
+   "work": "Cyber security insights 2025",
+   "quote": "We take our guidance from the Auditor-General's comments. We need the information because planned or in‑progress cyber-uplift programs and budget constraints were the most common reasons provided for not achieving minimum requirements.",
+   "by": "review B, settled"
+  },
+  "SA-0026": {
+   "t": "notyet",
+   "what": "The member said the department still hasn't fixed road maintenance contract management the Auditor-General has criticised for 4½ years.",
+   "work": "",
+   "quote": "Auditor-General over the last 4½ years has consistently referred to that contract as saying it has not been managed correctly by the department. It is had 4½ years to sort this stuff out, but the government has chosen not to.",
+   "by": "review B, settled"
+  },
+  "VIC-0148": {
+   "t": "scrutiny",
+   "what": "A Public Accounts and Estimates Committee report following up two Auditor-General reports on local government fraud and corruption control was tabled.",
+   "work": "",
+   "quote": "Public Accounts and Estimates Committee’s Report on the Inquiry into fraud and corruption control in local government: a follow up of two Auditor-General reports",
+   "by": "review B, settled"
+  },
+  "SA-0005": {
+   "t": "none",
+   "by": "settled",
+   "why": "The quote is the minister answering Mr Telfer; the minister's own record SA-0004 carries the same impact."
+  },
+  "WA-0089": {
+   "t": "none",
+   "by": "settled",
+   "why": "The quote is the minister answering the member; WA-0090 in the same debate carries the same impact."
+  },
+  "WA-0140": {
+   "t": "none",
+   "by": "settled",
+   "why": "The 400 recommendations, 310 for WA, are the child abuse Royal Commission's, not the Auditor General's."
+  },
+  "QLD-0001": {
+   "t": "none",
+   "by": "settled",
+   "why": "Routine committee consideration of an Auditor-General report under standing order 194B."
+  },
+  "QLD-0042": {
+   "t": "none",
+   "by": "settled",
+   "why": "Routine committee consideration of an Auditor-General report under standing order 194B."
+  },
+  "TAS-0098": {
+   "t": "accepted",
+   "what": "The Premier said the four recommendations of the Wilkinsons Point report have been accepted, answering a question from Ms Haddad.",
+   "work": "",
+   "quote": "The four recommendations of the report have been accepted, and the department has acknowledged that it must do better",
+   "by": "settled",
+   "why": "The answer is the Premier's, so the sentence names him."
+  }
+ }
+}

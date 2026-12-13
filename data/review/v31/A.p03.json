@@ -1,0 +1,19 @@
+{
+  "reviewed": 30,
+  "findings": [
+    {
+      "id": "CTH-0254",
+      "field": "kind",
+      "severity": "label",
+      "problem": "Besides the report's finding, the ANAO officer explains section 19 reports and the ANAO's annual audit work program and how topics are selected; SUMMARIES.md makes an ANAO witness on the work program Office, powers or funding, which comes before Cites audit findings in the order.",
+      "fix": "Office, powers or funding"
+    },
+    {
+      "id": "CTH-0263",
+      "field": "summary",
+      "severity": "meaning",
+      "problem": "'There is an interesting ANAO report that supports that' sits between two '…' breaks, so 'that' is something said in skipped text; the summary joins it to the reminder about respect, implying the ANAO report supports senators treating each other with respect.",
+      "fix": "Reminded senators to treat each other with respect, separately remarked that an interesting ANAO report supports a point raised, released Infrastructure Australia, and called for order so that questions and answers could be heard."
+    }
+  ]
+}

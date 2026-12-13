@@ -1,0 +1,52 @@
+{
+  "reviewed": 30,
+  "findings": [
+    {
+      "id": "CTH-0433",
+      "field": "summary",
+      "severity": "meaning",
+      "problem": "The extract's 'It is not a commentary on where capability stands' and 'The report would have been addressed to the chancellor' are separated by a '…'; the summary joins them into one claim about the same report, which the extract does not support.",
+      "fix": "Said it was not a commentary on where capability stands at this point in time, and separately that the report would have been addressed to the chancellor but, as the Auditor-General said, the accountable authority is the council."
+    },
+    {
+      "id": "CTH-0436",
+      "field": "kind",
+      "severity": "label",
+      "problem": "The CEO reminds the committee of an ANAO performance audit of the contract under way for a year and due to be tabled; discussing a new audit comes first in the kind order, ahead of Passing reference.",
+      "fix": "Seeks audit or referral"
+    },
+    {
+      "id": "CTH-0441",
+      "field": "stance",
+      "severity": "label",
+      "problem": "Beyond accepting recommendations, the official calls it 'a very thorough report' and says the department very much appreciates the work the ANAO did; STANCE.md treats praise with a reason such as 'thorough' as support.",
+      "fix": { "s": "support", "about": "findings", "why": "Official calls the ANAO report very thorough and appreciates its work and recommendations" }
+    },
+    {
+      "id": "CTH-0444",
+      "field": "kind",
+      "severity": "label",
+      "problem": "The official discusses an ANAO audit not yet finalised or tabled and its effect on public discussion; a new audit under way is Seeks audit or referral, first in the kind order.",
+      "fix": "Seeks audit or referral"
+    },
+    {
+      "id": "CTH-0450",
+      "field": "impact",
+      "severity": "label",
+      "problem": "The extract states that PM&C accepted the ANAO's six recommendations in full ('You have said that you accepted them in full'); IMPACT.md counts a member saying an agency accepted them as accepted, not none.",
+      "fix": {
+        "t": "accepted",
+        "what": "The senator said PM&C had said it accepted the ANAO's six recommendations in full.",
+        "work": "the recent ANAO audit of operations of FOI requests",
+        "quote": "Could you just describe those and tell me what the time line is for PM&C to implement those recommendations? You have said that you accepted them in full, I believe."
+      }
+    },
+    {
+      "id": "CTH-0458",
+      "field": "summary",
+      "severity": "overstated",
+      "problem": "The chair said six to 10 per cent of NDIS transactions 'are fraudulent or have an element of fraud in them'; the summary drops the qualifier and says they are fraudulent.",
+      "fix": "Said the Audit Office's statement that six to 10 per cent of NDIS transactions are fraudulent or have an element of fraud involves billions of dollars, asked what reforms are most needed, and said the inquiry follows the Auditor-General's reports and recommendations."
+    }
+  ]
+}

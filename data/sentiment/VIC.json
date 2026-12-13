@@ -1290,6 +1290,46 @@
    "s": "attack",
    "who": "government",
    "what": "Auditor-General 'pinged the lie' that state debt is due to COVID; about 18 per cent"
+  },
+  "VIC-0261": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "VIC-0262": {
+   "s": "praise",
+   "who": "government",
+   "what": "Bringing road maintenance in house responds to VAGO findings on oversight"
+  },
+  "VIC-0263": {
+   "s": "praise",
+   "who": "government",
+   "what": "Doubled road maintenance funding and bringing it in house delivers the oversight VAGO wants"
+  },
+  "VIC-0264": {
+   "s": "attack",
+   "who": "government",
+   "what": "Claims VAGO report proves road maintenance funding was cut"
+  },
+  "VIC-0265": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "VIC-0266": {
+   "s": "attack",
+   "who": "government",
+   "what": "Premier allegedly knew of draft VAGO concerns about secret $8 billion Suburban Rail Loop tax"
+  },
+  "VIC-0267": {
+   "s": "praise",
+   "who": "government",
+   "what": "Department is acting on VAGO report recommendations and findings"
+  },
+  "VIC-0268": {
+   "s": "praise",
+   "who": "government",
+   "what": "Fiscal plan and COVID debt recovery plan are publicly reported, addressing VAGO concerns"
   }
  },
  "themes": {

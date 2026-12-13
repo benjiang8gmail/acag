@@ -1,0 +1,47 @@
+{
+  "reviewed": ["NSW", "WA", "SA", "TAS"],
+  "findings": [
+    {
+      "code": "SA",
+      "where": "overview",
+      "severity": "meaning",
+      "problem": "The overview says Report 7 of 2026 prompted questions on the North Adelaide Golf Course, T2D and hydrogen turbines in the examinations of 27 to 29 October 'and 10 November 2026'. None of the 10 November examination records (SA-0143 to SA-0155) mentions the golf course, T2D or hydrogen turbines. They cover Education asset information and maintenance autoapprovals, child protection contracts, ReturnToWorkSA, the Victims of Crime Fund, drought support, CreateSA and the QRIDA agreement.",
+      "fix": "Mentions were mostly members citing Auditor-General reports in debate. Report 9 of 2025 supplied state debt figures in November 2025. Report 7 of 2026 prompted questions on North Adelaide Golf Course consultancies, T2D and hydrogen turbines, mainly in question time and the Auditor-General's Report examinations of 27 to 29 October 2026; the 10 November examinations turned to Education maintenance, child protection contracts, ReturnToWorkSA and drought support. The Government Advertising Bill proposed an Auditor-General approval role. Road maintenance, a rural industry fund and Coober Pedy council also drew on audit findings, and several reports were tabled."
+    },
+    {
+      "code": "NSW",
+      "where": "thread: Cybersecurity audit findings and NSW Health motion",
+      "severity": "membership",
+      "problem": "The note names the report Cyber security in Local Health Districts, but the Clerk's two records announcing receipt of that report (NSW-0091, NSW-0092, December 2025) are in no thread. The other report-based threads (Regional Roads Fund, Resilient Homes) include the Clerk's receipt records.",
+      "fix": "Add NSW-0091 and NSW-0092."
+    },
+    {
+      "code": "WA",
+      "where": "thread: Auditor-General independence, legislation and funding",
+      "severity": "membership",
+      "problem": "The thread already holds WA-0018 and WA-0019 on the Rail Freight System bill's clause about what the Auditor-General may disclose. NEW record WA-0199 (Jarvis) explains the same clause, which lets the Auditor-General respond to a request for consultation, and says independent scrutiny by the Auditor-General continues. WA-0200 (Martin) asks whether that clause relates to the 2013 report. Both are in no thread.",
+      "fix": "Add WA-0199 and WA-0200."
+    },
+    {
+      "code": "TAS",
+      "where": "thread: TT-Line insolvency finding and ASIC referral",
+      "severity": "membership",
+      "problem": "NEW record TAS-0159 (Willie) is about the Auditor-General saying TT-Line's fuel costs fell 20 per cent, and asks why Tasmanians paid the fuel levy. The extract doesn't mention insolvency or the ASIC referral, so it doesn't fit this thread's subject. (TAS-0078, which is in the thread, does cite the insolvency view.)",
+      "fix": "Remove TAS-0159."
+    },
+    {
+      "code": "WA",
+      "where": "overview",
+      "severity": "minor",
+      "problem": "The overview lists the reports members 'repeatedly cited' but leaves out the subject cited most in November 2026: Managing Fraud and Corruption Risks in Main Roads' Alliance Projects (WA-0179, WA-0180, WA-0189, WA-0190, WA-0193, WA-0195, WA-0196). None of these seven NEW records is in any thread. The Contaminated Sites and Landgate SLIP records (WA-0170 to WA-0174, WA-0186, WA-0187, WA-0194) are also in no thread. A Main Roads thread may be warranted.",
+      "fix": "Prominent themes were section 82 notices on withheld information, the status of 2022 Auditor General amendment legislation, and the office's independence and funding. Members repeatedly cited Management of Housing Maintenance Information, the Progress of the Infant, Child and Adolescent Mental Health System Transformation Program audit, WA's progress on the National Principles for Child Safe Organisations and, in November 2026, Managing Fraud and Corruption Risks in Main Roads' Alliance Projects, alongside Public Accounts Committee reviews, the Rail Freight, Westport and State Development bills, and Estimates Division 12."
+    },
+    {
+      "code": "SA",
+      "where": "record: SA-0036 sector",
+      "severity": "label",
+      "problem": "The record is about Audit Office findings on the security controls of SmartyGrants, a cloud-based grants management IT system. SUMMARIES.md puts IT systems under 'Major projects and procurement', so 'Other' (for when no sector fits) is wrong.",
+      "fix": "sector: Major projects and procurement"
+    }
+  ]
+}

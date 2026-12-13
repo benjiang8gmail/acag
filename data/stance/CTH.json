@@ -1,0 +1,3175 @@
+{
+ "jur": "CTH",
+ "items": {
+  "CTH-0001": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0002": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0003": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0004": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0005": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0006": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0007": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0008": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0009": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0010": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0011": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0012": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0013": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0014": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0015": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0016": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0017": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0018": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0019": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0020": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0021": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0022": {
+   "s": "support",
+   "about": "findings",
+   "why": "Presents the ANAO as the authoritative, appropriately sceptical source to trust over the minister"
+  },
+  "CTH-0023": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0024": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0025": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0026": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0027": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0028": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0029": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0030": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0031": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0032": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0033": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0034": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0035": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0036": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0037": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0038": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0039": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0040": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0041": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0042": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0043": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0044": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0045": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0046": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0047": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0048": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0049": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0050": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0051": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0052": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0053": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0054": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0055": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0056": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0057": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0058": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0059": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0060": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0061": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0062": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0063": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0064": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0065": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0066": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0067": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0068": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0069": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0070": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0071": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0072": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0073": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0074": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0075": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0076": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0077": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0078": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0079": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0080": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0081": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0082": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0083": {
+   "s": "support",
+   "about": "resources",
+   "why": "Calls the ANAO crucial to integrity and warns its funding is unsustainable"
+  },
+  "CTH-0084": {
+   "s": "support",
+   "about": "findings",
+   "why": "Says the government must implement the Auditor-General's recommendations on the Commonwealth Home Support Program immediately"
+  },
+  "CTH-0085": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0086": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0087": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0088": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0089": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0090": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0091": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0092": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0093": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0094": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0095": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0096": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0097": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0098": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0099": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0100": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0101": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0102": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0103": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0104": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0105": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0106": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0107": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0108": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0109": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0110": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0111": {
+   "s": "support",
+   "about": "findings",
+   "why": "Defends the Major Projects Report and criticises Defence for withholding data from the Audit Office"
+  },
+  "CTH-0112": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0113": {
+   "s": "support",
+   "about": "resources",
+   "why": "Committee backs ANAO base funding increase, calling the office vital and its deficits limiting"
+  },
+  "CTH-0114": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0115": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0116": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0117": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0118": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0119": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0120": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0121": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0122": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0123": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0124": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0125": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0126": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0127": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0128": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0129": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0130": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0131": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0132": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0133": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0134": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0135": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0136": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0137": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0138": {
+   "s": "support",
+   "about": "powers",
+   "why": "Criticises government for ordering the Auditor-General to stop the major projects review"
+  },
+  "CTH-0139": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0140": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0141": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0142": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0143": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0144": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0145": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0146": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0147": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0148": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0149": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0150": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0151": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0152": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0153": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0154": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0155": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0156": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0157": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0158": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0159": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0160": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0161": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0162": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0163": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0164": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0165": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0166": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0167": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0168": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0169": {
+   "s": "support",
+   "about": "independence",
+   "why": "Welcomes that the Audit Office is independent and cannot be bullied by government"
+  },
+  "CTH-0170": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0171": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0172": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0173": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0174": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0175": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0176": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0177": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0178": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0179": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0180": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0181": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0182": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0183": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0184": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0185": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0186": {
+   "s": "support",
+   "about": "independence",
+   "why": "Welcomes the Auditor-General's independent investigation into the fund's spending"
+  },
+  "CTH-0187": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0188": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0189": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0190": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0191": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0192": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0193": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0194": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0195": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0196": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0197": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0198": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0199": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0200": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0201": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0202": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0203": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0204": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0205": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0206": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0207": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0208": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0209": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0210": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0211": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0212": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0213": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0214": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0215": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0216": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0217": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0218": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0219": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0220": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0221": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0222": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0223": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0224": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0225": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0226": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0227": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0228": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0229": {
+   "s": "support",
+   "about": "findings",
+   "why": "Secretary welcomes the ANAO's cost recovery report as very valuable and agrees with all recommendations"
+  },
+  "CTH-0230": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0231": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0232": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0233": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0234": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Official disputes ANAO report language, saying biosecurity revenue reflects the cost of doing business"
+  },
+  "CTH-0235": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0236": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0237": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0238": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0239": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Disagrees with the ANAO's analysis of the strategic commissioning framework and its view of core work"
+  },
+  "CTH-0240": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0241": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Says the ANAO report puzzlingly focuses on total external spend, beyond the framework's intended scope"
+  },
+  "CTH-0242": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0243": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0244": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0245": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0246": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0247": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0248": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0249": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0250": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0251": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0252": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0253": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0254": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0255": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0256": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0257": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0258": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0259": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0260": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0261": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0262": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0263": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0264": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0265": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0266": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0267": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0268": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0269": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0270": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0271": {
+   "s": "support",
+   "about": "findings",
+   "why": "Calls the ANAO cybersecurity review very beneficial and credits it with funding for the uplift program"
+  },
+  "CTH-0272": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0273": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0274": {
+   "s": "support",
+   "about": "findings",
+   "why": "Presents the ANAO as an independent agency that gave the project a tick of approval"
+  },
+  "CTH-0275": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0276": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0277": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0278": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0279": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0280": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0281": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0282": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0283": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0284": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0285": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0286": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0287": {
+   "s": "support",
+   "about": "resources",
+   "why": "Says the ANAO must be resourced appropriately to do its job, citing reduced performance audits"
+  },
+  "CTH-0288": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0289": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0290": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0291": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0292": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0293": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0294": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0295": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0296": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0297": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0298": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0299": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0300": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0301": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0302": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0303": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0304": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0305": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0306": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0307": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0308": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0309": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0310": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0311": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0312": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0313": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0314": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0315": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0316": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0317": {
+   "s": "attack",
+   "about": "conduct",
+   "why": "Says WA's mandated Auditor General audits cost more than elsewhere and leave councils at its whim"
+  },
+  "CTH-0318": {
+   "s": "attack",
+   "about": "powers",
+   "why": "Says compliance and audit costs rose sharply since WA's Auditor General took over council audits"
+  },
+  "CTH-0319": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0320": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0321": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0322": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0323": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0324": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0325": {
+   "s": "support",
+   "about": "findings",
+   "why": "Urges quick implementation of the ANAO recommendations to stop CHSP deteriorating"
+  },
+  "CTH-0326": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0327": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0328": {
+   "s": "support",
+   "about": "findings",
+   "why": "Official calls the ANAO report's recommendations on modelling demand and supply very good"
+  },
+  "CTH-0329": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0330": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0331": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0332": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0333": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0334": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0335": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0336": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0337": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0338": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0339": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0340": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0341": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0342": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0343": {
+   "s": "support",
+   "about": "findings",
+   "why": "Official agrees with the recommendations and says the audit helpfully sharpened focus on shared risks"
+  },
+  "CTH-0344": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0345": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0346": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0347": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0348": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0349": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0350": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0351": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0352": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0353": {
+   "s": "support",
+   "about": "findings",
+   "why": "Defence welcomes the ANAO's examination and calls the audit process an important opportunity to improve"
+  },
+  "CTH-0354": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0355": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0356": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0357": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0358": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0359": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0360": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0361": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0362": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0363": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0364": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0365": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0366": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0367": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0368": {
+   "s": "support",
+   "about": "findings",
+   "why": "Says the Queensland Audit Office assesses council sustainability annually and does it really well"
+  },
+  "CTH-0369": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0370": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0371": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0372": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0373": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0374": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0375": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0376": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0377": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0378": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0379": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0380": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0381": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0382": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0383": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0384": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0385": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0386": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0387": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0388": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0389": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0390": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0391": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0392": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0393": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0394": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0395": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0396": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0397": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0398": {
+   "s": "support",
+   "about": "powers",
+   "why": "Challenges Defence over removing information from the ANAO, which the Auditor-General says diminished transparency"
+  },
+  "CTH-0399": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0400": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0401": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0402": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0403": {
+   "s": "support",
+   "about": "independence",
+   "why": "Objects to section 37 giving the executive control over what the Auditor-General reports to parliament"
+  },
+  "CTH-0404": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0405": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0406": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0407": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0408": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0409": {
+   "s": "support",
+   "about": "findings",
+   "why": "Defers to the ANAO's expertise and takes its CHSP planning finding very seriously"
+  },
+  "CTH-0410": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0411": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0412": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0413": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0414": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0415": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0416": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0417": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0418": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0419": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0420": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0421": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0422": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0423": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0424": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0425": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0426": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0427": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0428": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0429": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0430": {
+   "s": "support",
+   "about": "general",
+   "why": "Praises the ANAO's good, thorough work and says audits are valuable and not feared by government"
+  },
+  "CTH-0431": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0432": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0433": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0434": {
+   "s": "support",
+   "about": "resources",
+   "why": "Presses for better ANAO funding, saying it is underfunded and cannot do enough audits"
+  },
+  "CTH-0435": {
+   "s": "support",
+   "about": "resources",
+   "why": "Says funding falling in real terms means fewer ANAO audits; raises independence of funding"
+  },
+  "CTH-0436": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0437": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0438": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0439": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0440": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0441": {
+   "s": "support",
+   "about": "findings",
+   "why": "Official calls the ANAO report very thorough and appreciates its work and recommendations"
+  },
+  "CTH-0442": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0443": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0444": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0445": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0446": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0447": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0448": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0449": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0450": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0451": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0452": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0453": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0454": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0455": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0456": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0457": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0458": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0459": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0460": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0461": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0462": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0463": {
+   "s": "attack",
+   "about": "general",
+   "why": "Complains audit costs rose from $20,000 to $140,000 under the NSW Audit Office, burdening small councils"
+  },
+  "CTH-0464": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0465": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0466": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0467": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0468": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0469": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0470": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0471": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0472": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0473": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0474": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0475": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0476": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0477": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0478": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0479": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0480": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0481": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0482": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0483": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0484": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0485": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0486": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0487": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0488": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0489": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Disputes the Victorian Auditor-General's Office view that councils have borrowing capacity"
+  },
+  "CTH-0490": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0491": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0492": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0493": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0494": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0495": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0496": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0497": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0498": {
+   "s": "support",
+   "about": "general",
+   "why": "Praises the ANAO's incredible work and its respectful engagement with the board"
+  },
+  "CTH-0499": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0500": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0501": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0502": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0503": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0504": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0505": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0506": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0507": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0508": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0509": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0510": {
+   "s": "support",
+   "about": "findings",
+   "why": "Calls the ANAO's implementation plan recommendation sensible and presses Health to take it forward"
+  },
+  "CTH-0511": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0512": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0513": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0514": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0515": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0516": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0517": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0518": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0519": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0520": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0521": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0522": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0523": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0524": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0525": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0526": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0527": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0528": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0529": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0530": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0531": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0532": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0533": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0534": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0535": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0536": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Rejects the senator's account of the ANAO's risk finding; says Defence does not agree"
+  },
+  "CTH-0537": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0538": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0539": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0540": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0541": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0542": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0543": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0544": {
+   "s": "support",
+   "about": "general",
+   "why": "Says audits are important practices that give the APSC opportunities to learn and improve"
+  },
+  "CTH-0545": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0546": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Says some ANAO requirements on performance targets are not reasonable and actual performance is mostly fine"
+  },
+  "CTH-0547": {
+   "s": "support",
+   "about": "findings",
+   "why": "Says significant weight should be given to the ANAO's conclusions on Home Affairs' performance targets"
+  },
+  "CTH-0548": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0549": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0550": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0551": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0552": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0553": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0554": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0555": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0556": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0557": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0558": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0559": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0560": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0561": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0562": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0563": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0564": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0565": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0566": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0567": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0568": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0569": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0570": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0571": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0572": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0573": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0574": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0575": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0576": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0577": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0578": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0579": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0580": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0581": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0582": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0583": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0584": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0585": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0586": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0587": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0588": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0589": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0590": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0591": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0592": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0593": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0594": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0595": {
+   "s": "support",
+   "about": "independence",
+   "why": "Official presents the ANAO as an independent agency when rejecting an external audit"
+  },
+  "CTH-0596": {
+   "s": "attack",
+   "about": "independence",
+   "why": "Senator argues the ANAO is not external or at arm's length because government funds it"
+  },
+  "CTH-0597": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0598": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0599": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0600": {
+   "s": "support",
+   "about": "general",
+   "why": "Secretary thanks the ANAO and Auditor-General for a collaborative, very useful audit"
+  },
+  "CTH-0601": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0602": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0603": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0604": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0605": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0606": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0607": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0608": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0609": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0610": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0611": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0612": {
+   "s": "attack",
+   "about": "general",
+   "why": "Witness says the threat of an ANAO audit feeds risk aversion that blocks sole-source contracts"
+  },
+  "CTH-0613": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0614": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0615": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0616": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0617": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0618": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0619": {
+   "s": "support",
+   "about": "findings",
+   "why": "Prefers the Auditor-General's audited numbers over universities' adjusted figures and urges concern"
+  },
+  "CTH-0620": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0621": {
+   "s": "support",
+   "about": "general",
+   "why": "Defence official acknowledges the ANAO's extensive work and appreciates the Auditor-General's support"
+  },
+  "CTH-0622": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0623": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0624": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0625": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0626": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0627": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0628": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0629": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0630": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0631": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0632": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0633": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "CTH-0634": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  }
+ }
+}

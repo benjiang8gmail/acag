@@ -1,0 +1,86 @@
+{
+ "reviewed": [
+  "CTH",
+  "QLD",
+  "NT"
+ ],
+ "findings": [
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0186",
+   "severity": "overstated",
+   "problem": "The gist says the senators 'claimed the audit showed problems with the fund', but the audit had only just started. Kovacic (CTH-0188) said a performance audit 'has commenced', and Bragg (CTH-0186) said the Auditor-General 'will have to investigate'. Their claims of probity and accountability problems were their own, not findings of the audit. Only Bragg 'welcomed' the audit.",
+   "fix": "Senate matter of public importance debate on housing. Opposition senators said the Auditor-General's performance audit of the Housing Australia Future Fund had commenced, cited the Auditor-General's finding that only $13 million was spent in 2024-25, and claimed the fund had probity and accountability problems."
+  },
+  {
+   "code": "CTH",
+   "where": "thread: Housing Australia Future Fund performance audit",
+   "severity": "membership",
+   "problem": "CTH-0108 (Bragg, 13 May 2026, Economics References Committee) is in no thread. Its extract says the ANAO 'is about to finish its performance audit into this agency' and predicts poor value for money on houses bought at two or three times market rate. That is the Housing Australia/HAFF audit.",
+   "fix": "Add CTH-0108."
+  },
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0141",
+   "severity": "overstated",
+   "problem": "Only Pike (CTH-0141) cited the 'partly effective' finding and the accountability concern about nearly $1 billion; the other speakers spoke generally about measurable outcomes. Only one government member, Repacholi (CTH-0143), said the recommendations were accepted. Briskey (CTH-0144) did not say so.",
+   "fix": "Private members' motion noting the ANAO performance audit Suicide Prevention Policy Development and Monitoring. The mover cited its finding that the department's approach was only partly effective and nearly $1 billion lacked demonstrated accountability; others said it showed outcomes must be measured, and one said the recommendations were accepted."
+  },
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0102",
+   "severity": "minor",
+   "problem": "The gist says 'Two members cited the ANAO estimate of up to 10 per cent', but Chaffey (CTH-0104) cited 'six to 10 per cent'. Only McIntosh (CTH-0102) said 'up to 10 per cent'.",
+   "fix": "House second reading debate on the NDIS (Securing the NDIS for Future Generations) Bill 2026. Members cited ANAO estimates of up to 10 per cent, and six to 10 per cent, of claims being noncompliant or fraudulent; a government member listed the ANAO's 2019 fraud control report among its sources."
+  },
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0058",
+   "severity": "minor",
+   "problem": "The gist credits the opposition senators with the 'six to 10 per cent' estimate, but Ruston (CTH-0058) cited 'up to 10 per cent' of payments ($5 billion a year). Only Liddle (CTH-0059) said six to 10 per cent.",
+   "fix": "Senate second reading debate on the NDIS (Securing the NDIS for Future Generations) Bill 2026. Opposition senators cited ANAO estimates that up to 10 per cent, or six to 10 per cent, of NDIS claims could be noncompliant or fraudulent, as did a recorded motion."
+  },
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0023",
+   "severity": "minor",
+   "problem": "The gist says senators 'cited Audit Office findings on ineligible sports projects'. Sheldon (CTH-0024) actually cited a Senate inquiry finding that more than 40 per cent of funded projects were considered ineligible by the Audit Office.",
+   "fix": "Debate on the Major and Local Community Infrastructure Program. Government senators said the Auditor-General advised election commitments still need a grants program, claimed Senator McKenzie's program fell short of ANAO expectations, and cited a Senate inquiry finding the Audit Office considered over 40 per cent of funded sports projects ineligible."
+  },
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0094",
+   "severity": "minor",
+   "problem": "'A crossbench member' (Monique Ryan, CTH-0094) is a party label the extracts do not give. Also, not every opposition member applied the estimate to 2025 spending: McKenzie (CTH-0100) did not.",
+   "fix": "House second reading debate on the NDIS (Securing the NDIS for Future Generations) Bill 2026. Opposition members cited the ANAO's six to 10 per cent noncompliance estimate, most applying it to 2025 spending; a government member said the Audit Office found no basic fraud controls; another cited the safeguards commission."
+  },
+  {
+   "code": "CTH",
+   "where": "thread: Grants for election commitments and past grant programs",
+   "severity": "minor",
+   "problem": "The note makes 'Ministers' the subject of 'cited past audits of sports and car park grants'. The records citing those audits include non-ministers: Sitou (CTH-0016), Sheldon (CTH-0024) and Scamps (CTH-0152). McBain (CTH-0110) cited the Building Better Regions Fund, which is neither a sports nor a car park program.",
+   "fix": "Ministers said Auditor-General advice lets grants programs deliver election commitments; other members cited past audits of sports, car park and regional grants; opposition members referred programs for audit."
+  },
+  {
+   "code": "CTH",
+   "where": "thread: ANAO funding",
+   "severity": "minor",
+   "problem": "'Ministers listed increased ANAO funding' also covers Senators O'Neill (CTH-0076) and Whiteaker (CTH-0088), whom the records do not identify as ministers. 'Crossbench' (Haines, CTH-0083) is a label the records do not give.",
+   "fix": "Government members listed increased ANAO funding among integrity measures, while the public accounts committee supported a base funding increase and another member said the ANAO was underfunded."
+  },
+  {
+   "code": "CTH",
+   "where": "thread: NDIS fraud controls and integrity bills",
+   "severity": "membership",
+   "problem": "CTH-0146 (Liddle, 12 March 2026, NDIS Joint Committee) and CTH-0183 (Steele-John, 6 November 2025, Report No. 2 of 2025-26) are not about fraud controls or either bill. Both cite the ANAO audit finding that the NDIS Quality and Safeguards Commission is only partly effective, and the note does not cover them.",
+   "fix": "Remove CTH-0146 and CTH-0183, or relabel the thread to cover NDIS integrity and the safeguards commission audit."
+  },
+  {
+   "code": "QLD",
+   "where": "thread: Brisbane 2032 games budget and governance",
+   "severity": "membership",
+   "problem": "NEW record QLD-0124 (18 November 2026) is in no thread. Its extract recalls the Auditor-General's investigation of the $1 billion Gabba Olympics stadium figure, which found 'only ... a press statement'. That is a games venue cost and fits this thread. Separately, the record is attributed to 'Mr Speaker', but the passage is a member's partisan speech ('That is how they operate', with Mr Watts interjecting), so the speaker field looks wrong.",
+   "fix": "Add QLD-0124, and correct its speaker."
+  }
+ ]
+}

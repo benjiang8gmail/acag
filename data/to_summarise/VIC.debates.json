@@ -34,7 +34,9 @@
    "VIC-0039",
    "VIC-0040",
    "VIC-0041",
-   "VIC-0042"
+   "VIC-0042",
+   "VIC-0263",
+   "VIC-0264"
   ]
  },
  {
@@ -82,6 +84,16 @@
    "VIC-0072",
    "VIC-0073",
    "VIC-0074"
+  ]
+ },
+ {
+  "date": "2026-08-27",
+  "chamber": "Legislative Assembly",
+  "debate": "Suburban Rail Loop",
+  "ids": [
+   "VIC-0075",
+   "VIC-0076",
+   "VIC-0266"
   ]
  },
  {

@@ -1,0 +1,11 @@
+{
+ "findings": [
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0235",
+   "severity": "minor",
+   "problem": "\"Senator Pocock\" is ambiguous, because Senators Barbara and David Pocock both speak in Commonwealth records; the speaker in this debate is Senator Barbara Pocock. Found after the review by applying its CTH-0192 and CTH-0207 decisions to every debate summary; the opening is shortened to stay within 50 words.",
+   "fix": "Department of Finance at Senate estimates. Senator Barbara Pocock asked why Finance noted, not agreed to, an ANAO strategic commissioning recommendation on workforce data; the secretary said Finance was considering whether it could give effect to an ANAO proposal; Senator Gallagher described meeting the previous auditor-general on acquitting election commitments."
+  }
+ ]
+}

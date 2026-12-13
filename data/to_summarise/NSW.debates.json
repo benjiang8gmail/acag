@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-11-11",
+  "chamber": "Legislative Council",
+  "debate": "NSW Health Cybersecurity",
+  "ids": [
+   "NSW-0152",
+   "NSW-0153",
+   "NSW-0154",
+   "NSW-0155"
+  ]
+ },
+ {
+  "date": "2026-09-24",
+  "chamber": "Legislative Council",
+  "debate": "Artificial Intelligence and Cybersecurity",
+  "ids": [
+   "NSW-0113",
+   "NSW-0114",
+   "NSW-0115"
+  ]
+ },
+ {
+  "date": "2026-08-05",
+  "chamber": "Legislative Council",
+  "debate": "Government Grants",
+  "ids": [
+   "NSW-0024",
+   "NSW-0025",
+   "NSW-0116",
+   "NSW-0117"
+  ]
+ },
+ {
   "date": "2026-05-27",
   "chamber": "Legislative Council",
   "debate": "Regional Roads Fund",
@@ -8,7 +40,8 @@
    "NSW-0045",
    "NSW-0046",
    "NSW-0047",
-   "NSW-0048"
+   "NSW-0048",
+   "NSW-0123"
   ]
  },
  {
@@ -20,6 +53,36 @@
    "NSW-0084",
    "NSW-0085",
    "NSW-0086"
+  ]
+ },
+ {
+  "date": "2025-12-23",
+  "chamber": "Legislative Council",
+  "debate": "Terrorism and Other Legislation Amendment Bill 2025",
+  "ids": [
+   "NSW-0089",
+   "NSW-0090",
+   "NSW-0132"
+  ]
+ },
+ {
+  "date": "2025-12-22",
+  "chamber": "Legislative Assembly",
+  "debate": "Terrorism and Other Legislation Amendment Bill 2025",
+  "ids": [
+   "NSW-0093",
+   "NSW-0094",
+   "NSW-0133"
+  ]
+ },
+ {
+  "date": "2025-11-26",
+  "chamber": "Legislative Council",
+  "debate": "Cybersecurity Infrastructure",
+  "ids": [
+   "NSW-0096",
+   "NSW-0134",
+   "NSW-0135"
   ]
  }
 ]

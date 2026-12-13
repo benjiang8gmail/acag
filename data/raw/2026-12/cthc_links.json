@@ -1,0 +1,184 @@
+{
+ "checked": 443,
+ "records": 443,
+ "problems": [],
+ "live": [
+  {
+   "id": "CTH-0192",
+   "section": "committees/commsen/30016/0007",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0209",
+   "section": "committees/commsen/30066/0008",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0226",
+   "section": "committees/estimate/30040/0011",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0243",
+   "section": "committees/estimate/30031/0005",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0260",
+   "section": "committees/estimate/30034/0002",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0277",
+   "section": "committees/commsen/30058/0001",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0294",
+   "section": "committees/commsen/29997/0004",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0311",
+   "section": "committees/commjnt/29919/0001",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0328",
+   "section": "committees/commrep/29795/0002",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0345",
+   "section": "committees/commjnt/29765/0001",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0362",
+   "section": "committees/commjnt/29674/0005",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0379",
+   "section": "committees/estimate/29617/0004",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0396",
+   "section": "committees/estimate/29619/0002",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0413",
+   "section": "committees/estimate/29600/0002",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0430",
+   "section": "committees/estimate/29601/0011",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0447",
+   "section": "committees/estimate/29610/0002",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0464",
+   "section": "committees/commsen/29588/0005",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0481",
+   "section": "committees/commjnt/29500/0002",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0498",
+   "section": "committees/commjnt/29501/0001",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0515",
+   "section": "committees/commsen/29384/0001",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0532",
+   "section": "committees/estimate/29368/0003",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0549",
+   "section": "committees/estimate/29363/0011",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0566",
+   "section": "committees/commjnt/29123/0001",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0583",
+   "section": "committees/estimate/29019/0005",
+   "opened": true,
+   "same": true,
+   "holds": true
+  },
+  {
+   "id": "CTH-0600",
+   "section": "committees/estimate/29010/0003",
+   "opened": true,
+   "same": true,
+   "holds": true
+  }
+ ],
+ "when": "2026-12-09",
+ "liveWhen": "2026-12-09"
+}

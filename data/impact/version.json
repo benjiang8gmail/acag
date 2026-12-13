@@ -1,0 +1,12 @@
+{
+ "version": "2.2",
+ "date": "2026-11-17",
+ "title": "Impact of audit offices",
+ "changes": [
+  "This page adds an Impact tab beside the dashboard. For each of the eight audit offices, it shows the changes members of Parliament said followed the office's work. It uses the same 1,063 contributions as version 2.0.",
+  "An impact is a bill or law, money, a change to a policy, program or practice, recommendations accepted, or further scrutiny such as an inquiry, a referral to ASIC or a committee following up recommendations. Times members said recommendations hadn't been acted on are shown separately.",
+  "Every impact quotes its Hansard extract word for word, and a script checked each quote. Contributions in the same debate that describe the same kind of impact count once.",
+  "Two independent AI reviewers checked every impact label and 140 of the rest, and every difference was settled against the extract.",
+  "Impacts are members' claims, found by AI following the rulebook in scanner/IMPACT.md. They aren't verified outcomes or any office's own impact reporting."
+ ]
+}

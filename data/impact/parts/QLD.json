@@ -1,0 +1,379 @@
+{
+ "items": {
+  "QLD-0081": {
+   "t": "none"
+  },
+  "QLD-0082": {
+   "t": "none"
+  },
+  "QLD-0083": {
+   "t": "none"
+  },
+  "QLD-0005": {
+   "t": "none"
+  },
+  "QLD-0007": {
+   "t": "none"
+  },
+  "QLD-0008": {
+   "t": "none"
+  },
+  "QLD-0009": {
+   "t": "none"
+  },
+  "QLD-0010": {
+   "t": "none"
+  },
+  "QLD-0011": {
+   "t": "none"
+  },
+  "QLD-0012": {
+   "t": "none"
+  },
+  "QLD-0013": {
+   "t": "none"
+  },
+  "QLD-0085": {
+   "t": "none"
+  },
+  "QLD-0086": {
+   "t": "none"
+  },
+  "QLD-0087": {
+   "t": "none"
+  },
+  "QLD-0088": {
+   "t": "none"
+  },
+  "QLD-0089": {
+   "t": "none"
+  },
+  "QLD-0019": {
+   "t": "none"
+  },
+  "QLD-0020": {
+   "t": "none"
+  },
+  "QLD-0021": {
+   "t": "none"
+  },
+  "QLD-0022": {
+   "t": "none"
+  },
+  "QLD-0023": {
+   "t": "none"
+  },
+  "QLD-0024": {
+   "t": "none"
+  },
+  "QLD-0090": {
+   "t": "none"
+  },
+  "QLD-0025": {
+   "t": "none"
+  },
+  "QLD-0026": {
+   "t": "none"
+  },
+  "QLD-0001": {
+   "t": "none"
+  },
+  "QLD-0002": {
+   "t": "accepted",
+   "what": "The department agreed to the recommendation for a consolidated games budget, but the member says nothing has been seen since.",
+   "work": "",
+   "quote": "The department agreed to this recommendation, but what have we seen since then? Nothing."
+  },
+  "QLD-0003": {
+   "t": "accepted",
+   "what": "All games entities accepted the Auditor-General's four recommendations and work is underway to put them into action.",
+   "work": "the Auditor-General's report on preparing for the Brisbane 2032 Olympic and Paralympic Games",
+   "quote": "All games entities have accepted the Auditor-General’s four recommendations, and work is underway to put them into action."
+  },
+  "QLD-0004": {
+   "t": "accepted",
+   "what": "The department agreed to Recommendation 2 and told the Auditor-General it would deliver a consolidated budget and audited financial report by 2025-26.",
+   "work": "Auditor-General's Report 5: 2024-25—Preparing for the Brisbane games",
+   "quote": "The department agreed. It told the Auditor-General it would deliver that budget and an audited financial report for the games by 2025-26."
+  },
+  "QLD-0006": {
+   "t": "accepted",
+   "what": "The government's own department accepted the recommendation for a consolidated whole-of-games budget, yet the member says Queenslanders are still waiting.",
+   "work": "the Auditor-General's audit of the Brisbane games",
+   "quote": "The government’s own department accepted that recommendation, yet Queenslanders are still waiting."
+  },
+  "QLD-0084": {
+   "t": "scrutiny",
+   "what": "The former Labor government referred the strangulation offence to the Queensland Law Reform Commission in 2024 because the Audit Office found half of charges fail.",
+   "work": "",
+   "quote": "That referral was made in September 2024 by the former Labor government. Why? It was because the Audit Office found that about half of all non-fatal strangulation charges"
+  },
+  "QLD-0014": {
+   "t": "change",
+   "what": "The member says Destination 2045 and 45 by 45 directly address the Auditor-General's recommendations, giving a statewide policy, agency coordination and investment priorities.",
+   "work": "",
+   "quote": "Destination 2045 and 45 by 45 directly address the recommendations of the Auditor-General. We now have a clear statewide policy, stronger connection and coordination between agencies"
+  },
+  "QLD-0015": {
+   "t": "change",
+   "what": "The Crisafulli government's tourism strategies, Destination 2045 and 45 by 45, directly address the Auditor-General's recommendations, the minister says.",
+   "work": "Auditor-General Report 12: 2022-23—Growing ecotourism in Queensland",
+   "quote": "directly addresses the Auditor-General’s recommendations. This includes the need for a clear statewide ecotourism policy, better alignment of agency strategies"
+  },
+  "QLD-0016": {
+   "t": "accepted",
+   "what": "The Queensland Audit Office's status report found the former environment department and Tourism and Events Queensland had fully or partially implemented the recommendation.",
+   "work": "",
+   "quote": "found that the former environment department and Tourism and Events Queensland had already fully or partially implemented the recommendation."
+  },
+  "QLD-0018": {
+   "t": "accepted",
+   "what": "The department agreed to the Auditor-General's recommendation for a consolidated games budget, but the member says nothing has been heard from the government since.",
+   "work": "",
+   "quote": "The department agreed to that recommendation, but we have heard nothing from the government since."
+  },
+  "QLD-0027": {
+   "t": "none"
+  },
+  "QLD-0028": {
+   "t": "none"
+  },
+  "QLD-0029": {
+   "t": "none"
+  },
+  "QLD-0030": {
+   "t": "none"
+  },
+  "QLD-0033": {
+   "t": "none"
+  },
+  "QLD-0034": {
+   "t": "none"
+  },
+  "QLD-0092": {
+   "t": "none"
+  },
+  "QLD-0093": {
+   "t": "none"
+  },
+  "QLD-0094": {
+   "t": "none"
+  },
+  "QLD-0095": {
+   "t": "none"
+  },
+  "QLD-0036": {
+   "t": "none"
+  },
+  "QLD-0037": {
+   "t": "none"
+  },
+  "QLD-0039": {
+   "t": "none"
+  },
+  "QLD-0041": {
+   "t": "none"
+  },
+  "QLD-0043": {
+   "t": "none"
+  },
+  "QLD-0046": {
+   "t": "none"
+  },
+  "QLD-0047": {
+   "t": "none"
+  },
+  "QLD-0048": {
+   "t": "none"
+  },
+  "QLD-0096": {
+   "t": "none"
+  },
+  "QLD-0049": {
+   "t": "none"
+  },
+  "QLD-0050": {
+   "t": "none"
+  },
+  "QLD-0051": {
+   "t": "none"
+  },
+  "QLD-0052": {
+   "t": "none"
+  },
+  "QLD-0053": {
+   "t": "none"
+  },
+  "QLD-0097": {
+   "t": "none"
+  },
+  "QLD-0054": {
+   "t": "none"
+  },
+  "QLD-0031": {
+   "t": "accepted",
+   "what": "The member commends the minister for ensuring the Auditor-General's recommendations have been looked into and properly dealt with.",
+   "work": "Auditor-General Report 12: 2022-23—Growing ecotourism in Queensland",
+   "quote": "ensuring that the Auditor-General’s recommendations have been looked into and properly dealt with."
+  },
+  "QLD-0032": {
+   "t": "accepted",
+   "what": "The committee noted three of the four Auditor-General recommendations have been fully implemented, with further work continuing on streamlining regulatory processes.",
+   "work": "Auditor-General's ecotourism audit",
+   "quote": "three of the four Auditor-General’s recommendations have already been fully implemented, with further work continuing to streamline regulatory processes"
+  },
+  "QLD-0091": {
+   "t": "change",
+   "what": "The committee found Destination 2045 and 45 by 45 respond directly to the issues raised, including a statewide policy and agency coordination.",
+   "work": "Queensland Audit Office report Growing ecotourism in Queensland",
+   "quote": "It found that Destination 2045 and 45 by 45 respond directly to the issues raised. That includes having a clear statewide policy"
+  },
+  "QLD-0035": {
+   "t": "notyet",
+   "what": "Stakeholders were concerned that few, if any, KPMG or QAO boot camp recommendations seemed to have been factored into Circuit Breaker.",
+   "work": "Queensland Audit Office report on youth boot camps",
+   "quote": "few, if any, of the recommendations made by KPMG or QAO on boot camps actually seemed to have been factored into Circuit Breaker"
+  },
+  "QLD-0038": {
+   "t": "accepted",
+   "what": "The member says the Auditor-General's ecotourism recommendations were all done, as the director-general confirmed at committee hearings.",
+   "work": "Auditor-General ecotourism report",
+   "quote": "it was confirmed that the work was all done."
+  },
+  "QLD-0040": {
+   "t": "accepted",
+   "what": "QAO's status report found the former environment department and TEQ had fully or partially implemented the report's recommendations.",
+   "work": "Auditor-General report 12 of 2022-23, Growing ecotourism in Queensland",
+   "quote": "identified that the former department of environment and TEQ had either fully or partially implemented the report’s recommendations"
+  },
+  "QLD-0042": {
+   "t": "none"
+  },
+  "QLD-0044": {
+   "t": "accepted",
+   "what": "The QAO's 2024 status report found the former department and Tourism and Events Queensland had fully or partially implemented the recommendations.",
+   "work": "Auditor-General’s Report 12: 2022-23—Growing ecotourism in Queensland",
+   "quote": "had either fully or partially implemented the recommendations."
+  },
+  "QLD-0045": {
+   "t": "change",
+   "what": "The member says Destination 2045 and related June 2025 policies address the Queensland Audit Office's recommendations.",
+   "work": "Auditor-General Report 12: 2022-23—Growing ecotourism in Queensland",
+   "quote": "The delivery of Destination 2045 and related policies announced in June 2025 address the Queensland Audit Office’s recommendations"
+  },
+  "QLD-0098": {
+   "t": "none"
+  },
+  "QLD-0055": {
+   "t": "none"
+  },
+  "QLD-0056": {
+   "t": "none"
+  },
+  "QLD-0099": {
+   "t": "none"
+  },
+  "QLD-0057": {
+   "t": "none"
+  },
+  "QLD-0100": {
+   "t": "none"
+  },
+  "QLD-0101": {
+   "t": "none"
+  },
+  "QLD-0102": {
+   "t": "none"
+  },
+  "QLD-0058": {
+   "t": "none"
+  },
+  "QLD-0059": {
+   "t": "none"
+  },
+  "QLD-0060": {
+   "t": "none"
+  },
+  "QLD-0061": {
+   "t": "none"
+  },
+  "QLD-0103": {
+   "t": "none"
+  },
+  "QLD-0062": {
+   "t": "none"
+  },
+  "QLD-0063": {
+   "t": "none"
+  },
+  "QLD-0104": {
+   "t": "none"
+  },
+  "QLD-0064": {
+   "t": "none"
+  },
+  "QLD-0065": {
+   "t": "none"
+  },
+  "QLD-0066": {
+   "t": "none"
+  },
+  "QLD-0105": {
+   "t": "none"
+  },
+  "QLD-0106": {
+   "t": "none"
+  },
+  "QLD-0067": {
+   "t": "none"
+  },
+  "QLD-0107": {
+   "t": "none"
+  },
+  "QLD-0108": {
+   "t": "none"
+  },
+  "QLD-0068": {
+   "t": "none"
+  },
+  "QLD-0069": {
+   "t": "none"
+  },
+  "QLD-0070": {
+   "t": "none"
+  },
+  "QLD-0071": {
+   "t": "none"
+  },
+  "QLD-0072": {
+   "t": "none"
+  },
+  "QLD-0073": {
+   "t": "none"
+  },
+  "QLD-0074": {
+   "t": "none"
+  },
+  "QLD-0075": {
+   "t": "none"
+  },
+  "QLD-0076": {
+   "t": "none"
+  },
+  "QLD-0077": {
+   "t": "none"
+  },
+  "QLD-0078": {
+   "t": "none"
+  },
+  "QLD-0079": {
+   "t": "none"
+  },
+  "QLD-0109": {
+   "t": "none"
+  },
+  "QLD-0080": {
+   "t": "none"
+  }
+ }
+}

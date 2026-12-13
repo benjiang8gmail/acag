@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-11-25",
+  "chamber": "House of Assembly",
+  "debate": "Failed Government Commitments",
+  "ids": [
+   "TAS-0160",
+   "TAS-0161",
+   "TAS-0162"
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "chamber": "Legislative Council",
+  "debate": "Second Reading",
+  "ids": [
+   "TAS-0172",
+   "TAS-0173",
+   "TAS-0174",
+   "TAS-0175"
+  ]
+ },
+ {
+  "date": "2026-11-18",
+  "chamber": "Legislative Council",
+  "debate": "Tasmanian Community Fund Amendment Bill 2025 (No. 55)",
+  "ids": [
+   "TAS-0179",
+   "TAS-0180",
+   "TAS-0181",
+   "TAS-0182"
+  ]
+ },
+ {
   "date": "2026-10-27",
   "chamber": "House of Assembly",
   "debate": "Government Business Governance Reforms Bill 2026 (No. 44)",
@@ -15,13 +47,24 @@
   ]
  },
  {
+  "date": "2026-10-27",
+  "chamber": "Legislative Council",
+  "debate": "State Government Contribution to Construction of the Macquarie Point Stadium",
+  "ids": [
+   "TAS-0017",
+   "TAS-0018",
+   "TAS-0153"
+  ]
+ },
+ {
   "date": "2026-08-19",
   "chamber": "House of Assembly",
   "debate": "Grants Integrity Reform",
   "ids": [
    "TAS-0035",
    "TAS-0036",
-   "TAS-0037"
+   "TAS-0037",
+   "TAS-0154"
   ]
  },
  {

@@ -4,18 +4,24 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 
 const ROOT = path.join(__dirname, '..');
-const RAW = path.join(ROOT, 'data', 'raw');
+// Scan results go to data/raw. Set HANSARD_RAW to write a partial scan (one month, say) somewhere else.
+const RAW = process.env.HANSARD_RAW || path.join(ROOT, 'data', 'raw');
 // Downloaded PDFs and DOCX files live outside the project. Set HANSARD_CACHE to choose where.
 const CACHE = process.env.HANSARD_CACHE || path.join(ROOT, '.cache');
-const WINDOW = { from: '2025-11-01', to: '2026-10-31' };
+// The dashboard's window. Set HANSARD_FROM and HANSARD_TO to scan part of it, such as one new month.
+const WINDOW = { from: process.env.HANSARD_FROM || '2025-11-01', to: process.env.HANSARD_TO || '2026-11-30' };
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36';
 
 fs.mkdirSync(RAW, { recursive: true });
 fs.mkdirSync(CACHE, { recursive: true });
 
-// Matches "Auditor-General", "Auditor General", "Auditors-General", "Auditor- General" (line wraps) and dash variants.
-const MENTION = /\bauditors?[\s ]*[-‐‑‒–—]?[\s ]*generals?\b/gi;
+// Version 1.0 counted "Auditor-General", "Auditor General", "Auditors-General", "Auditor- General" (line wraps) and dash variants.
+// Version 2 (November 2026) also counts an audit office named in full or by abbreviation: "Audit Office" (but not "internal audit office"), VAGO, QAO and ANAO.
+// AG keeps the version 1.0 phrase, so each record can say how many of its mentions are "Auditor-General".
+const AG = /\bauditors?[\s ]*[-‐‑‒–—]?[\s ]*generals?\b/gi;
+const MENTION = new RegExp(`${AG.source}|\\b(?<!internal[\\s\\u00a0]+)audit[\\s\\u00a0]+office\\b|\\b(?:VAGO|QAO|ANAO)\\b`, 'gi');
 const countMentions = (s) => (String(s).match(MENTION) || []).length;
+const countAG = (s) => (String(s).match(AG) || []).length;
 const hasMention = (s) => countMentions(s) > 0;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -139,4 +145,4 @@ function save(name, data) {
   console.log(`wrote ${file} (${Array.isArray(data) ? data.length + ' records' : 'object'})`);
 }
 
-module.exports = { ROOT, RAW, CACHE, WINDOW, UA, MENTION, countMentions, hasMention, sleep, get, pool, download, pdfPages, clean, decodeEntities, stripTags, excerpt, save };
+module.exports = { ROOT, RAW, CACHE, WINDOW, UA, MENTION, AG, countMentions, countAG, hasMention, sleep, get, pool, download, pdfPages, clean, decodeEntities, stripTags, excerpt, save };

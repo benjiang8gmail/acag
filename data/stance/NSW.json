@@ -1,0 +1,785 @@
+{
+ "jur": "NSW",
+ "items": {
+  "NSW-0001": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0002": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0003": {
+   "s": "support",
+   "about": "resources",
+   "why": "Committee backs adequate funding so the Audit Office is sufficiently resourced and independent"
+  },
+  "NSW-0004": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0005": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0006": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0109": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0007": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0110": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0008": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0111": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0009": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0112": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0010": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0011": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0012": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0013": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0113": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0114": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0115": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0014": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0015": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0016": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0017": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0018": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0019": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0020": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0021": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0022": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0023": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0024": {
+   "s": "support",
+   "about": "general",
+   "why": "Commends the Auditor-General for wonderful, responsive work and welcomes its audit plan"
+  },
+  "NSW-0025": {
+   "s": "support",
+   "about": "general",
+   "why": "Says the Audit Office performs one of the most important accountability functions; backs its work"
+  },
+  "NSW-0116": {
+   "s": "support",
+   "about": "general",
+   "why": "Calls for recognition of the great work of the Audit Office"
+  },
+  "NSW-0117": {
+   "s": "support",
+   "about": "independence",
+   "why": "Records the important role of the Audit Office in providing independent scrutiny"
+  },
+  "NSW-0118": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0119": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0120": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0121": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0026": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0027": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0028": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0029": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0030": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0031": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0032": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0033": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0034": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0035": {
+   "s": "support",
+   "about": "powers",
+   "why": "Says the Auditor-General's follow-the-dollar powers have been helpful and worked in principle"
+  },
+  "NSW-0036": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0037": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0122": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0038": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0039": {
+   "s": "support",
+   "about": "general",
+   "why": "Minister says the Auditor-General does important work and the government respects it"
+  },
+  "NSW-0040": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0041": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0042": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0043": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0044": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0045": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0046": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0047": {
+   "s": "support",
+   "about": "general",
+   "why": "Says the Auditor-General's office does exceptional work"
+  },
+  "NSW-0048": {
+   "s": "support",
+   "about": "general",
+   "why": "Minister says the Auditor-General does good work and thanks the member for highlighting the report"
+  },
+  "NSW-0123": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0049": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0050": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0051": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0052": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0053": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0054": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0055": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0056": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0057": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0058": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0059": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0060": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0061": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0062": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0063": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0124": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0064": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0065": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0066": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0067": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0125": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0068": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0126": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0069": {
+   "s": "support",
+   "about": "findings",
+   "why": "Criticises the government for ignoring the Auditor-General's request to update the Grants Administration Guide"
+  },
+  "NSW-0070": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0071": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0072": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0073": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0074": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0075": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0076": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0077": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0078": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0127": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0079": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0080": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0081": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0082": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0083": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0084": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0085": {
+   "s": "support",
+   "about": "general",
+   "why": "Minister says deeply respects the Auditor-Generals' work and acknowledges constructive engagement"
+  },
+  "NSW-0086": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0128": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0129": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0087": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0088": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0130": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0131": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0089": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0090": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0132": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0091": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0092": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0093": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0094": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0133": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0095": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0096": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0134": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0135": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0097": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0098": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0099": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0100": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0136": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0101": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0102": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0103": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0137": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0138": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0104": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0105": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0106": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0107": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0108": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0139": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0140": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0141": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0142": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0143": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0144": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0145": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0146": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0147": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0148": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0149": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0150": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0151": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0152": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0153": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0154": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0155": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "NSW-0156": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  }
+ }
+}

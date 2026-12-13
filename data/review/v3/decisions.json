@@ -1,0 +1,259 @@
+{
+ "about": "Version 3.0: independent review of the 314 records added in the November 2026 update (191 Commonwealth, 123 state and territory). Five reviewers read every new record's summary, kind, sector, ag, stance and impact against its Hansard extract and raised 28 findings (A.*.json). Each finding was settled against the extract. 'accept' applies the reviewer's fix as written; 'adjust' applies the value given here instead.",
+ "decisions": [
+  {
+   "id": "CTH-0020",
+   "field": "summary",
+   "verdict": "adjust",
+   "value": "Said the committee received detailed material from the agencies and from the Australian National Audit Office and the Inspector-General of Intelligence and Security, and that classified hearings assisted its work.",
+   "note": "The extract doesn't say the committee's inquiry was into the bill. The reviewer's fix tied the audit office's material to the four focus areas, which the extract says of the submissions, so the summary keeps to what is stated."
+  },
+  {
+   "id": "CTH-0022",
+   "field": "summary",
+   "verdict": "adjust",
+   "value": "Cited the ANAO report as showing the HAFF had brought in only 1,432 homes by May 2026, said 670 were not newly created, quoted the review on program management, risk management and transparency, and said the ANAO is sceptical of the 20,000 halfway mark.",
+   "note": "Only the 1,432 figure is attributed to the report. The quoted review is described as 'the government's own body', so the summary doesn't say whose review it is."
+  },
+  {
+   "id": "CTH-0026",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The speech is about whether the office keeps producing the Major Projects Report, on the Auditor-General's own advice. That is the office's role, which comes before citing a finding."
+  },
+  {
+   "id": "CTH-0035",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The committee recommends new annual reporting by the ANAO, which is proposed audit work and comes first in the order."
+  },
+  {
+   "id": "CTH-0062",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "An order for the documents referenced in an Auditor-General's report is a procedural step about a report."
+  },
+  {
+   "id": "CTH-0071",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The extract says only 'CIS'."
+  },
+  {
+   "id": "CTH-0072",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "Same as CTH-0062: the notice of that order."
+  },
+  {
+   "id": "CTH-0105",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "Report title given in full."
+  },
+  {
+   "id": "CTH-0112",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The minister describes slower growth, not a reduction in spending."
+  },
+  {
+   "id": "CTH-0118",
+   "field": "summary",
+   "verdict": "adjust",
+   "value": "Said the NDIS requires new laws to tackle exploitation and mishandling of funds, said the ANAO is categorical on this point, and claimed the previous coalition government failed to ensure appropriate prevention mechanisms for fraud and noncompliance.",
+   "note": "'On this point' could refer to the sentence before or after it, so the summary keeps the member's order and doesn't choose."
+  },
+  {
+   "id": "CTH-0123",
+   "field": "impact",
+   "verdict": "accept",
+   "note": "The quote now includes the sentence that links the bill to the finding."
+  },
+  {
+   "id": "CTH-0126",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "'This bill does not fix that' is about providers raising prices, not the ANAO estimate."
+  },
+  {
+   "id": "CTH-0129",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The notice is a procedural motion about when notice no. 475 is called on."
+  },
+  {
+   "id": "CTH-0132",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "'approximately' restored."
+  },
+  {
+   "id": "CTH-0145",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The member says a matter was taken to the Auditor-General, which the rulebook puts first."
+  },
+  {
+   "id": "CTH-0151",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The extract doesn't name the program, and the tower count is about the member's own electorate."
+  },
+  {
+   "id": "CTH-0182",
+   "field": "ag",
+   "verdict": "accept",
+   "note": "An unqualified 'the Auditor-General' about procurement 'in Australia', said in the Commonwealth Parliament."
+  },
+  {
+   "id": "CTH-0187",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "Only the $13 million figure is attributed to the Auditor-General."
+  },
+  {
+   "id": "WA-0182",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The $235 million is tied to the program, not to the recommendations."
+  },
+  {
+   "id": "WA-0176",
+   "field": "impact",
+   "verdict": "adjust",
+   "value": {
+    "what": "The member's question refers to reforms meant to address the deficiencies the Auditor General identified in managing the Road Trauma Trust Account."
+   },
+   "note": "The question takes reforms as made and tests them against the deficiencies the Auditor General identified, and names a program evaluation framework since introduced. The link is in the question's own words, so 'change' stands, worded as what the question refers to."
+  },
+  {
+   "id": "NSW-0145",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The 'disaster' is the procurement, and the extract doesn't call the speaker a minister."
+  },
+  {
+   "id": "NSW-0152",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The finding is quoted in full and the motion's ask is given more completely."
+  },
+  {
+   "id": "SA-0148",
+   "field": "stance",
+   "verdict": "accept",
+   "note": "The minister says the report's $126 million comparison leaves out in-year funding. That disputes a finding, as in SA-0007, which version 2 labelled the same way."
+  },
+  {
+   "id": "TAS-0172",
+   "field": "impact",
+   "verdict": "accept",
+   "note": "The speaker relays the government's answers and isn't called a minister in the extract."
+  },
+  {
+   "id": "TAS-0176",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The amendments were foreshadowed, and only the first removes the prohibition."
+  },
+  {
+   "id": "TAS-0176",
+   "field": "impact",
+   "verdict": "adjust",
+   "value": {
+    "what": "Member says the government's Tasmanian Community Fund bill responds to the Auditor-General's findings but that clause 5 goes beyond what was recommended."
+   },
+   "note": "The reviewer's quote shows the bill as the government's response; the sentence now names the Auditor-General, as the extract does."
+  },
+  {
+   "id": "TAS-0182",
+   "field": "impact",
+   "verdict": "accept",
+   "note": "Same as TAS-0172."
+  },
+  {
+   "id": "TAS-0184",
+   "field": "impact",
+   "verdict": "accept",
+   "note": "The member started the committee inquiry; the extract doesn't credit it to the Auditor-General. It does say the identified shortcomings hadn't been remedied."
+  },
+  {
+   "id": "NSW-0155",
+   "field": "impact",
+   "verdict": "accept",
+   "note": "Own check (A.own.json): the extract does not call the speaker a minister."
+  },
+  {
+   "id": "WA-0182",
+   "field": "impact",
+   "verdict": "accept",
+   "note": "Own check (A.own.json): the extract does not call the speaker a minister."
+  },
+  {
+   "id": "CTH-0086",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "Own check (A.own.json): the extract does not call the speaker a minister."
+  },
+  {
+   "id": "CTH-0086",
+   "field": "impact",
+   "verdict": "accept",
+   "note": "Own check (A.own.json): the extract does not call the speaker a minister."
+  },
+  {
+   "id": "WA-0187",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "Own check (A.own.json): the extract does not call the speaker a minister."
+  },
+  {
+   "id": "WA-0196",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "Own check (A.own.json): the extract does not call the speaker a minister."
+  },
+  {
+   "id": "SA-0144",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "Own check (A.own.json): the extract does not call the speaker a minister."
+  },
+  {
+   "id": "SA-0155",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "Own check (A.own.json): the extract does not call the speaker a minister."
+  }
+ ],
+ "carried": {
+  "about": "South Australia was re-scanned for the whole window so that an audit office named without the phrase 'Auditor-General' counts (carry_office.js). Four existing records gained office mentions, and two of them gained a sentence in their extract, so their summaries were brought up to date. Seven contributions that only name the Audit Office of South Australia became new records (SA-0157 to SA-0163), summarised and labelled like the rest.",
+  "items": [
+   {
+    "id": "SA-0123",
+    "field": "summary",
+    "value": "Moved to refer the Auditor-General's 2024-25 report to a Committee of the Whole, said the Victims of Crime Fund held $195 million at 31 October 2025, and said the audit office found no errors in court leave management but recommended systematising judges' leave.",
+    "note": "The extract now shows the audit office sentence on judges’ leave."
+   },
+   {
+    "id": "SA-0123",
+    "field": "kind",
+    "value": "Cites audit findings",
+    "note": "The contribution now shows a finding being used to answer a question, which comes before a procedural step in the order."
+   },
+   {
+    "id": "SA-0036",
+    "field": "summary",
+    "value": "Responded to the Auditor-General's finding that the Department of State Development had not defined how often to monitor SmartyGrants vendor security controls, saying the system holds sensitive applicant information and the Audit Office of South Australia recommended a security risk assessment.",
+    "note": "The extract now shows the Audit Office recommendation."
+   },
+   {
+    "id": "SA-0036",
+    "field": "sector",
+    "value": "Major projects and procurement",
+    "note": "From the second review (B.text-2.json): the record is about the security of a grants IT system, and the rulebook puts IT systems in this sector. It was labelled Other in version 1."
+   }
+  ]
+ }
+}

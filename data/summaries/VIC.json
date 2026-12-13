@@ -244,9 +244,11 @@
     "VIC-0039",
     "VIC-0040",
     "VIC-0041",
-    "VIC-0042"
+    "VIC-0042",
+    "VIC-0263",
+    "VIC-0264"
    ],
-   "gist": "Assembly matter of public importance and question time on road maintenance after the Maintaining State Roads report was tabled: opposition members cited findings on condition, defects and funding, and a government member raised an earlier Premier's attempt to sack the Auditor-General."
+   "gist": "Road maintenance debate and question time after the Maintaining State Roads report: opposition members cited findings on condition, defects and funding and tabled the report as proving a cut; the government said VAGO wants more oversight, which bringing maintenance in house provides; a government member raised an earlier Premier's attempt to sack the Auditor-General."
   },
   {
    "ids": [
@@ -328,6 +330,14 @@
     "VIC-0208"
    ],
    "gist": "Council debate on a reference to the Integrity and Oversight Committee on integrity agency funding: members cited the February joint paper by the Ombudsman, IBAC and the Auditor-General's Office, praised the Auditor-General's work, and discussed why the Auditor-General answers to a different committee."
+  },
+  {
+   "ids": [
+    "VIC-0075",
+    "VIC-0076",
+    "VIC-0266"
+   ],
+   "gist": "Opposition members pressed the Premier over the Suburban Rail Loop, citing the Auditor-General's findings on unfunded interchanges, a concealed $8 billion tax and whether a draft VAGO report was in the Premier's incoming briefs."
   }
  ],
  "items": {
@@ -1875,6 +1885,54 @@
   },
   "VIC-0260": {
    "summary": "Claimed the Auditor-General has shown only about 18 per cent of the state's debt is due to COVID, disputing the government's explanation of debt, and said the budget was in deficit before COVID.",
+   "kind": "Cites audit findings",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "VIC-0261": {
+   "summary": "Explained that the bill expands IBAC's jurisdiction over third party and private contractors, and adapts VAGO's information-gathering powers to support IBAC's investigative role.",
+   "kind": "Office, powers or funding",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "VIC-0262": {
+   "summary": "Said the VAGO report finds road management and departmental oversight are not sufficient, and announced a re-elected Labor government would bring road maintenance back in house.",
+   "kind": "Cites audit findings",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "VIC-0263": {
+   "summary": "Replied that the government doubled road maintenance funding, said VAGO says road maintenance needs more oversight, and argued bringing it back in house provides that; a point of order claimed VAGO shows funding was cut.",
+   "kind": "Cites audit findings",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "VIC-0264": {
+   "summary": "On a point of order, tabled the VAGO report, saying it proves a cut to road maintenance funding and that the minister must be factual.",
+   "kind": "Report tabled or noted",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "VIC-0265": {
+   "summary": "Explained that the bill expands IBAC's jurisdiction to third party and private contractors with a link to government funding, adapting VAGO's information-gathering powers and drawing on definitions in the Audit Act 1994.",
+   "kind": "Office, powers or funding",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "VIC-0266": {
+   "summary": "Asked the Premier to confirm that a draft VAGO report into the Suburban Rail Loop, outlining concerns about a secret $8 billion tax, was in the incoming briefs when the Premier was sworn in.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "VIC-0267": {
+   "summary": "Advised that the bill does not change regulatory architecture and that the department is acting on the recommendations and findings of the VAGO report.",
+   "kind": "Cites audit findings",
+   "sector": "Energy and environment",
+   "ag": "Home"
+  },
+  "VIC-0268": {
+   "summary": "Pointed to transparency and accountability mechanisms, including public reporting against the fiscal plan and COVID debt recovery plan, in response to matters called out by the VAGO report.",
    "kind": "Cites audit findings",
    "sector": "Finance and budget",
    "ag": "Home"

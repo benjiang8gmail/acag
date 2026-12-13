@@ -1,6 +1,6 @@
 {
  "jur": "TAS",
- "overview": "Mentions centred on the Auditor-General's findings on government businesses: the TT-Line insolvency opinion and ASIC referral debated from November 2025, and the October 2026 reports on Treasury oversight and state entity financial statements, which members said raised going-concern doubts about Homes Tasmania and Metro. Other main threads were Report No. 3 of 2025-26 on Wilkinsons Point, Report No. 10 of 2025-26 on the Human Resource Information System, Audit Tasmania's funding for performance audits, and the Tasmanian Community Fund Amendment Bill.",
+ "overview": "Mentions centred on the Auditor-General's findings on government businesses: the TT-Line insolvency opinion and ASIC referral debated from November 2025, and the October 2026 reports on Treasury oversight and state entity financial statements, which members said raised going-concern doubts about Homes Tasmania and Metro. Other main threads were the Tasmanian Community Fund Amendment Bill, which Council members said went beyond the Auditor-General's recommendations, Audit Tasmania's funding for performance audits, Report No. 3 of 2025-26 on Wilkinsons Point and Report No. 10 of 2025-26 on the Human Resource Information System.",
  "issues": [
   {
    "label": "TT-Line insolvency finding and ASIC referral",
@@ -27,7 +27,6 @@
     "TAS-0090",
     "TAS-0091",
     "TAS-0094",
-    "TAS-0095",
     "TAS-0096",
     "TAS-0097",
     "TAS-0101",
@@ -61,7 +60,10 @@
     "TAS-0140",
     "TAS-0141",
     "TAS-0142",
-    "TAS-0143"
+    "TAS-0143",
+    "TAS-0161",
+    "TAS-0162",
+    "TAS-0095"
    ]
   },
   {
@@ -75,7 +77,6 @@
     "TAS-0005",
     "TAS-0006",
     "TAS-0007",
-    "TAS-0008",
     "TAS-0009",
     "TAS-0010",
     "TAS-0011",
@@ -85,7 +86,30 @@
     "TAS-0015",
     "TAS-0016",
     "TAS-0017",
-    "TAS-0018"
+    "TAS-0018",
+    "TAS-0177",
+    "TAS-0178",
+    "TAS-0008"
+   ]
+  },
+  {
+   "label": "Tasmanian Community Fund Amendment Bill",
+   "note": "Bill answering the Auditor-General's August 2024 report on the fund's referendum grant; Council members said the recommendations, which the board had acted on, did not call for it.",
+   "ids": [
+    "TAS-0044",
+    "TAS-0045",
+    "TAS-0046",
+    "TAS-0047",
+    "TAS-0048",
+    "TAS-0172",
+    "TAS-0173",
+    "TAS-0174",
+    "TAS-0175",
+    "TAS-0176",
+    "TAS-0179",
+    "TAS-0180",
+    "TAS-0181",
+    "TAS-0182"
    ]
   },
   {
@@ -100,11 +124,11 @@
     "TAS-0063",
     "TAS-0065",
     "TAS-0086",
-    "TAS-0090",
     "TAS-0092",
     "TAS-0099",
     "TAS-0100",
-    "TAS-0149"
+    "TAS-0149",
+    "TAS-0090"
    ]
   },
   {
@@ -118,7 +142,9 @@
     "TAS-0098",
     "TAS-0103",
     "TAS-0104",
-    "TAS-0105"
+    "TAS-0105",
+    "TAS-0183",
+    "TAS-0184"
    ]
   },
   {
@@ -133,17 +159,6 @@
     "TAS-0039",
     "TAS-0040",
     "TAS-0061"
-   ]
-  },
-  {
-   "label": "Tasmanian Community Fund Amendment Bill",
-   "note": "Bill responding to the Auditor-General's August 2024 report on the fund's referendum grant; Labor supported it while questioning motives.",
-   "ids": [
-    "TAS-0044",
-    "TAS-0045",
-    "TAS-0046",
-    "TAS-0047",
-    "TAS-0048"
    ]
   }
  ],
@@ -288,6 +303,40 @@
     "TAS-0150"
    ],
    "gist": "Second reading debate on a bill creating a Budget Accountability and Oversight Committee, with the Auditor-General able to report on target outcomes. The government said it duplicates existing scrutiny; another member questioned the Auditor-General's added role and proposed a broader inquiry."
+  },
+  {
+   "ids": [
+    "TAS-0017",
+    "TAS-0018",
+    "TAS-0153"
+   ],
+   "gist": "Legislative Council members debating state funding for the Macquarie Point stadium cited the Auditor-General's reports on government businesses and the Audit Office's briefing that day as cause for concern about the state's finances."
+  },
+  {
+   "ids": [
+    "TAS-0160",
+    "TAS-0161",
+    "TAS-0162"
+   ],
+   "gist": "A House of Assembly motion on the Premier's failed commitments said a $581 million taxpayer bailout followed the Auditor-General's finding that TT-Line was insolvent. Two members relied on that finding, one adding Public Accounts Committee evidence on the fuel levy; another said the Auditor-General warned of port infrastructure risks."
+  },
+  {
+   "ids": [
+    "TAS-0172",
+    "TAS-0173",
+    "TAS-0174",
+    "TAS-0175"
+   ],
+   "gist": "Legislative Council second reading debate on the Tasmanian Community Fund amendment bill. Ms Rattray said the Auditor-General's four recommendations were largely complete and the board decides audit resourcing, while other members said the board had acted on the recommendations, which did not call for such a bill."
+  },
+  {
+   "ids": [
+    "TAS-0179",
+    "TAS-0180",
+    "TAS-0181",
+    "TAS-0182"
+   ],
+   "gist": "Legislative Council second reading debate on the bill, which Ms Rattray said addresses issues in the Auditor-General's August 2024 report on the fund's referendum support and grant. Other members set out the report's findings on record-keeping and governance, and one noted the board disputed them."
   }
  ],
  "items": {
@@ -1171,6 +1220,198 @@
    "summary": "Said the Auditor-General gave the TT-Line chair and CEO a copy of a section 11 notice sent to ASIC on 31 July, that no ASIC reply is known, and that the Auditor-General is entitled to refer if there is a suspicion.",
    "kind": "Cites audit findings",
    "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "TAS-0153": {
+   "summary": "Said attending the Audit Office's briefing on government business enterprises that day made the situation scarier than expected, and noted the stadium project was excluded from Public Works Committee scrutiny.",
+   "kind": "Passing reference",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "TAS-0154": {
+   "summary": "Said it is on the record that issues raised by the Integrity Commission and the Audit Office, among others, need to be addressed in grants integrity reform.",
+   "kind": "Passing reference",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "TAS-0155": {
+   "summary": "Said the government neglects an important integrity entity, citing an apparent $300,000 cut to Tasmanian Audit Office funding that would roughly halve its planned performance audits, and said a project's cost rose from $22 million to $119 million.",
+   "kind": "Office, powers or funding",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "TAS-0156": {
+   "summary": "Recorded the committee's agreement to the previous division and the start of Division 8, Tasmanian Audit Office, in the Appropriation Bill.",
+   "kind": "Office, powers or funding",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "TAS-0157": {
+   "summary": "Said the Integrity Commission and the Tasmanian Audit Office often talk about their work being affected by lack of resources, in arguing that a complaints process must be done well.",
+   "kind": "Passing reference",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "TAS-0158": {
+   "summary": "Described the Audit Office as an integral probity body, said members should not dismiss its findings, and said it faces a funding decrease after the interim Budget followed by further cuts over the forward Estimates.",
+   "kind": "Office, powers or funding",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "TAS-0159": {
+   "summary": "Claimed the Auditor-General has revealed TT-Line paid less for fuel, not more, and said the Auditor-General said fuel costs went down 20 per cent, asking why Tasmanians were made to pay the Spirit tax.",
+   "kind": "Cites audit findings",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "TAS-0160": {
+   "summary": "Said the Auditor-General was very clear about the risks of continuing with port infrastructure without a proper plan and serious investment, in a debate on failed government commitments.",
+   "kind": "Cites audit findings",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "TAS-0161": {
+   "summary": "Argued the motion's claim that the Auditor-General found TT-Line insolvent is fact, and said the Public Accounts Committee had heard from the Auditor-General that afternoon that serious questions arise about TT-Line's fuel levy.",
+   "kind": "Cites audit findings",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "TAS-0162": {
+   "summary": "Spoke to a motion stating the Premier presided over a $581 million taxpayer bailout after the Auditor-General found TT-Line insolvent, and called the Spirits the defining failure of the Premier.",
+   "kind": "Cites audit findings",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "TAS-0163": {
+   "summary": "Listed the Auditor-General among several small, under-resourced bodies overseeing government conduct, and argued the Integrity Commission has been ineffective.",
+   "kind": "Passing reference",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "TAS-0164": {
+   "summary": "Said Mr Cox's review of the Integrity Commission was not conducted in isolation and heard from many parties, including the Auditor-General.",
+   "kind": "Passing reference",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "TAS-0165": {
+   "summary": "Drew attention to Auditor-General Martin Thompson's comments in reports tabled yesterday, quoting that the usefulness of the budget as a tool to control expenditure is limited, and said the Auditor-General agreed appropriation bills cannot practically control spending on one project.",
+   "kind": "Cites audit findings",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "TAS-0166": {
+   "summary": "Claimed the Auditor-General published a report suggesting the figures in the government's budget over the past four years have effectively been untrue, and asked the Premier why Tasmanians should believe the government.",
+   "kind": "Cites audit findings",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "TAS-0167": {
+   "summary": "Thanked the Auditor-General for lunchtime briefings and noted commentary that Tasmania's public service superannuation liability is yet to peak, which the member thought would be in 2034, adding to budget and debt challenges.",
+   "kind": "Cites audit findings",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "TAS-0168": {
+   "summary": "Cited the foreword of the Auditor-General's latest report, saying the cumulative underlying deficit over the four years to 30 June 2026 exceeds $5.44 billion, to argue for transparency on stadium costs.",
+   "kind": "Cites audit findings",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "TAS-0169": {
+   "summary": "Cited the Auditor-General's report that, for 2022-23 to 2025-26, seven out of the eight departments exceeded their budget significantly, and argued this forces more borrowing for operational costs.",
+   "kind": "Cites audit findings",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "TAS-0170": {
+   "summary": "Asked whether TasBuild's annual report is tabled in parliament or audited by the auditor-general, among questions on its governance; the extract includes a government answer that the Auditor-General does not audit it.",
+   "kind": "Passing reference",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "TAS-0171": {
+   "summary": "Said the Auditor-General is now looking into water management in the state and looked forward to the results of that report in the coming year.",
+   "kind": "Seeks audit or referral",
+   "sector": "Energy and environment",
+   "ag": "Home"
+  },
+  "TAS-0172": {
+   "summary": "Said the Auditor-General's four recommendations are largely considered complete, and, asked whether the Audit Office would get extra resources for the bill's audit work, said the board decides how its appropriation is allocated.",
+   "kind": "Office, powers or funding",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "TAS-0173": {
+   "summary": "Said the bill responds to the Auditor-General's report and its findings of deficiencies, and acknowledged the Tas Community Fund board has already responded to many recommendations.",
+   "kind": "Cites audit findings",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "TAS-0174": {
+   "summary": "Said the Auditor-General raised questions about the grant process, claimed Senator Duniam presumably referred the matter to the Auditor-General, and argued the recommendations, which the board has instituted, did not call for such a bill.",
+   "kind": "Cites audit findings",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "TAS-0175": {
+   "summary": "Said Auditor-General's report No. 2 of 2024-25 did not recommend what the bill provides, that the TCF acted on and reported against the recommendations, and that the Auditor-General has begun including outstanding matters in annual reports.",
+   "kind": "Cites audit findings",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "TAS-0176": {
+   "summary": "Argued clause 5 goes beyond what the Auditor-General recommended, saying the Auditor-General did not recommend a statutory prohibition on grants for political purposes, and said the first of two amendments seeks to remove that prohibition.",
+   "kind": "Cites audit findings",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "TAS-0177": {
+   "summary": "Said, according to the Auditor-General's report, TASCORP's board approved lifting Homes Tasmania's borrowing limit from $546 million to $737 million, and said the Auditor-General raised going concern concerns about Homes Tasmania, TT-Line and Metro Tasmania.",
+   "kind": "Cites audit findings",
+   "sector": "Housing and planning",
+   "ag": "Home"
+  },
+  "TAS-0178": {
+   "summary": "Said the Auditor-General released a report last month showing it is unclear whether TT-Line, Homes Tasmania and Metro are going concerns, and cited it as evidence of government failures.",
+   "kind": "Cites audit findings",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "TAS-0179": {
+   "summary": "Acknowledged the Auditor-General's role and said the member takes the findings seriously, setting out the August 2024 report's findings on the Tasmanian Community Fund's Voice referendum support and a grant of approximately $558,000, while arguing independence does not mean absence of accountability.",
+   "kind": "Cites audit findings",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "TAS-0180": {
+   "summary": "Said a Liberal senator referred the grant to the Tasmanian Audit Office, and described Auditor-General's Report No. 2 of 2024-25, released on 8 August 2024, as finding significant record-keeping gaps and an inadequately documented grant management framework.",
+   "kind": "Cites audit findings",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "TAS-0181": {
+   "summary": "Said the Auditor-General's 2024 report raised questions about governance and documentation but did not suggest anything overtly untoward, noted the TCF board disputed its findings, and said the report was a key trigger for the bill.",
+   "kind": "Cites audit findings",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "TAS-0182": {
+   "summary": "Said the bill's amendments address issues identified in the Auditor-General's August 2024 report, commended the board for actioning its recommendations, and said the bill lets the government show it acted on them.",
+   "kind": "Cites audit findings",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "TAS-0183": {
+   "summary": "Said Building Tasmania has changed its processes and governance arrangements in response to the findings of the Auditor-General's 2025 report on the proposed Wilkinsons Point land sale.",
+   "kind": "Cites audit findings",
+   "sector": "Housing and planning",
+   "ag": "Home"
+  },
+  "TAS-0184": {
+   "summary": "Said the Auditor-General's report and the Public Accounts Committee inquiry brought no lift in transparency, claimed negotiations restarted before the Auditor-General's identified shortcomings were remedied, and said the Auditor-General found the land sale process had not been followed in an orderly way.",
+   "kind": "Cites audit findings",
+   "sector": "Housing and planning",
    "ag": "Home"
   }
  }

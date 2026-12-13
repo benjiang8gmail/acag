@@ -1,0 +1,64 @@
+{
+  "reviewed": 30,
+  "findings": [
+    {
+      "id": "CTH-0284",
+      "field": "impact",
+      "severity": "label",
+      "problem": "Besides accepting the recommendations, the official names specific changes made in implementing them: a signed-off shared risk register and a committed revision of the memorandum of understanding. IMPACT.md puts change before accepted.",
+      "fix": {
+        "t": "change",
+        "what": "Treasury said it signed off a shared risk register and committed to revising its memorandum of understanding to implement the ANAO recommendations.",
+        "work": "the ANAO report into Treasury's design and delivery of the HAFF",
+        "quote": "We have signed off our shared risk register. We have committed to revise and review our memorandum of understanding by the end of the calendar year, and so work is well under way on implementation of these recommendations."
+      }
+    },
+    {
+      "id": "CTH-0288",
+      "field": "summary",
+      "severity": "overstated",
+      "problem": "The acting commissioner said 'We would also need to consider the application of section 45 of the NACC Act'; the summary turns that into a statement that section 45 applies.",
+      "fix": "Said the commission is aware the ANAO is considering an audit of the program and could consider any resulting findings, and would need to consider section 45 of the NACC Act given the Auditor-General's status as a Commonwealth integrity agency."
+    },
+    {
+      "id": "CTH-0292",
+      "field": "kind",
+      "severity": "label",
+      "problem": "The chair gives Defence notice of questions about the ANAO audits on AUKUS and sovereign industry programs. SUMMARIES.md makes a chair's procedural remark about a report Report tabled or noted, not Passing reference.",
+      "fix": "Report tabled or noted"
+    },
+    {
+      "id": "CTH-0294",
+      "field": "kind",
+      "severity": "label",
+      "problem": "The senator cites Legal Aid NSW's submission, not an ANAO finding; the ANAO audit appears only as one place that submission was made, which is a passing reference.",
+      "fix": "Passing reference"
+    },
+    {
+      "id": "CTH-0301",
+      "field": "summary",
+      "severity": "meaning",
+      "problem": "The member said 'Can I amend my request. I asked you to go back to 2017' and asked instead for the contingent liability 'for as long as you've been doing the job'; the summary reports the superseded 2017 request.",
+      "fix": "Asked how far back the ANAO's lens goes, broadened an on-notice request from 2017 to the contingent liability in its records for as long as it has been doing the job, and asked whether the $152 billion figure can be firmed up."
+    },
+    {
+      "id": "CTH-0302",
+      "field": "impact",
+      "severity": "label",
+      "problem": "The secretary credits the ANAO's involvement in a specific change: 'We worked closely with the ANAO to work to a reduced set of performance measures', a shift the secretary says is visible now. That is change, not none.",
+      "fix": {
+        "t": "change",
+        "what": "The Department of Veterans' Affairs said it worked closely with the ANAO to adopt a reduced set of performance measures.",
+        "work": "",
+        "quote": "We worked closely with the ANAO to work to a reduced set of performance measures that more accurately and directly got to key performance metrics of the department"
+      }
+    },
+    {
+      "id": "CTH-0310",
+      "field": "kind",
+      "severity": "label",
+      "problem": "Besides findings, the ANAO officer explains how topics get on the audit program and how audits are chosen during the year. SUMMARIES.md makes an ANAO witness on the work program Office, powers or funding, which comes before Cites audit findings.",
+      "fix": "Office, powers or funding"
+    }
+  ]
+}

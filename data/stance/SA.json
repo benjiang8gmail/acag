@@ -1,0 +1,820 @@
+{
+ "jur": "SA",
+ "items": {
+  "SA-0001": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0002": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0003": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0004": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0005": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0006": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0007": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Minister disputes the Auditor-General's finding of construction start delays, calling it a phasing issue"
+  },
+  "SA-0008": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0009": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0010": {
+   "s": "support",
+   "about": "independence",
+   "why": "Values the Auditor-General's role in the bill as an independent enforcement mechanism"
+  },
+  "SA-0011": {
+   "s": "support",
+   "about": "powers",
+   "why": "Calls the Auditor-General's oversight of advertising spending an important safeguard"
+  },
+  "SA-0012": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0013": {
+   "s": "support",
+   "about": "independence",
+   "why": "Calls the Auditor-General an independent officer appointed by parliament and wholly appropriate arbiter"
+  },
+  "SA-0014": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0015": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0016": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0017": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0018": {
+   "s": "support",
+   "about": "general",
+   "why": "Thanks the Auditor-General for diligent and always very important work"
+  },
+  "SA-0019": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0020": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0021": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0022": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0023": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0024": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0025": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0026": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0027": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0028": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0029": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0030": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0031": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0032": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0033": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0034": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0035": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0036": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0037": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0038": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0039": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0040": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0041": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0042": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0043": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0044": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0045": {
+   "s": "support",
+   "about": "general",
+   "why": "Describes the independent Auditor-General as putting a forensic microscope over government spending"
+  },
+  "SA-0046": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0047": {
+   "s": "support",
+   "about": "powers",
+   "why": "Argues it is fair for the Auditor-General to review government advertising under new powers"
+  },
+  "SA-0048": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0049": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0050": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0051": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0052": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0053": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0054": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0055": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0056": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0057": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0058": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0059": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0060": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0061": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0062": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0063": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0064": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0065": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0066": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0067": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0068": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0069": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0070": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0071": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0072": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0073": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0074": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0075": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0076": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0077": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0078": {
+   "s": "support",
+   "about": "general",
+   "why": "Says assurance rests on trusting the Auditor-General as an authoritative check"
+  },
+  "SA-0079": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0080": {
+   "s": "support",
+   "about": "general",
+   "why": "Says the Auditor-General's reports are valuable and the important work can continue with clean hands"
+  },
+  "SA-0081": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0082": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0083": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0084": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0085": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0086": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0087": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0088": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0089": {
+   "s": "support",
+   "about": "powers",
+   "why": "Backs the Auditor-General’s complaint about being refused access to parliamentary catering accounts"
+  },
+  "SA-0090": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0091": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0092": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0093": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0094": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0095": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0096": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0097": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0098": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0099": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0100": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0101": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0102": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0103": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0104": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0105": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0106": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0107": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0108": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0109": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0110": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0111": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0112": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0113": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0114": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0115": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0116": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0117": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0118": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0119": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0120": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0121": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0122": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0123": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0124": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0125": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0126": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0127": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0128": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0129": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0130": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0131": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0132": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0133": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0134": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0135": {
+   "s": "support",
+   "about": "conduct",
+   "why": "Calls the Auditor-General a very cautious person in language, lending weight to the concern raised"
+  },
+  "SA-0136": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0137": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0138": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0139": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0140": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0141": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0142": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0143": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0144": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0145": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0146": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0147": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0148": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Minister says the report's $126 million overspend comparison ignores in-year funding adjustments"
+  },
+  "SA-0149": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0150": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0151": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0152": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0153": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0154": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0155": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0156": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0157": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0158": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0159": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0160": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0161": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0162": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "SA-0163": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  }
+ }
+}

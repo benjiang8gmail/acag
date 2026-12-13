@@ -1,0 +1,68 @@
+{
+ "about": "Settled decisions on the version 3.1 review of the Commonwealth overview, threads and debate summaries.",
+ "decisions": [
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0207",
+   "verdict": "adjust",
+   "value": "Economics References Committee hearing on social housing. Senator Barbara Pocock said the ANAO's HAFF report lacked full lifetime-cost analysis; an RMIT academic described giving the Auditor-General evidence; a community housing witness said Victoria's Auditor-General found another 22,000 homes would be needed by 2036 to hold social housing's share.",
+   "note": "The problem is real: CTH-0210 says 'In Victoria … The Auditor-General here', its reviewed ag is Another jurisdiction, and Senator David Pocock also speaks in Commonwealth records; but no extract in this debate (CTH-0207 to CTH-0210) spells out HAFF, so the acronym stays, as in the CTH-0192 decision, and 'would be needed' follows the witness's 'we would need' (48 words)."
+  },
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0458",
+   "verdict": "accept",
+   "value": "JCPAA Inquiry into the administration of the National Disability Insurance Scheme, which the chair said follows Auditor-General reports. The chair and a member cited the ANAO's six to 10 per cent fraud or noncompliance estimate; a departmental official cited a joint 8.3 per cent integrity leakage estimate, 'not just fraud'.",
+   "note": "Schafer (CTH-0459) said only that the joint 8.3 per cent estimate was 'not just fraud', so calling it 'broader' than the ANAO's fraud-or-noncompliance estimate was the writer's own comparison, and the 50-word fix quotes the official instead and is accurate."
+  },
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0192",
+   "verdict": "adjust",
+   "value": "Economics References Committee hearing on social housing. Senator Barbara Pocock cited the ANAO's HAFF audit on Treasury engaging Paxon Group and average support of approximately $770,000 per dwelling over 25 years; a community housing witness referred to ANAO calculations; a Treasury official said government would consider the audit.",
+   "note": "None of CTH-0192, CTH-0193 or CTH-0194 spells out HAFF, so the acronym is right, and 'Barbara' is added because Senator David Pocock also speaks in Commonwealth records, which matches the CTH-0207 decision (48 words)."
+  },
+  {
+   "code": "CTH",
+   "where": "thread: NDIS fraud controls, integrity bills and inquiries",
+   "verdict": "accept",
+   "value": {
+    "add": [
+     "CTH-0015",
+     "CTH-0146",
+     "CTH-0183"
+    ]
+   },
+   "note": "CTH-0015 (the JCPAA chair on governance improvements at the NDIA and commission found with the Auditor-General's office), CTH-0146 and CTH-0183 (the ANAO's safeguards commission findings) are in no thread and fit the subject the thread's note names; the other unthreaded NDIS-related records (CTH-0219 on redress, CTH-0331 on the SA auditor-general, CTH-0381 passing) do not."
+  },
+  {
+   "code": "CTH",
+   "where": "thread: Defence major projects and procurement audits",
+   "verdict": "accept",
+   "value": {
+    "add": [
+     "CTH-0092",
+     "CTH-0105",
+     "CTH-0133"
+    ]
+   },
+   "note": "CTH-0133 and CTH-0105 record the Speaker presenting the infantry fighting vehicle and Collins class audit reports, and CTH-0092 cites the Collins class report as the speaker's own 'scathing'; all three are in no thread, and adding them follows CTH-0154's place in the suicide prevention thread."
+  },
+  {
+   "code": "CTH",
+   "where": "thread: ANAO funding and audit capacity",
+   "verdict": "accept",
+   "value": {
+    "note": "Government members and senators listed increased ANAO funding among integrity and transparency measures; the JCPAA, parliamentarians and witnesses discussed the ANAO's base funding, resourcing and number of audits."
+   },
+   "note": "Three of the five records that list increased ANAO funding are from Labor senators (O'Neill CTH-0076, Whiteaker CTH-0088, Farrell CTH-0155), so next to 'members, senators' the words 'Government members' wrongly read as House members only, and the 28-word fix is accurate for both clauses."
+  },
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0235",
+   "verdict": "accept",
+   "value": "Department of Finance at Senate estimates. Senator Barbara Pocock asked why Finance noted, not agreed to, an ANAO strategic commissioning recommendation on workforce data; the secretary said Finance was considering whether it could give effect to an ANAO proposal; Senator Gallagher described meeting the previous auditor-general on acquitting election commitments.",
+   "note": "Applies the settled CTH-0192 and CTH-0207 decisions: the record's speaker is Senator Barbara Pocock."
+  }
+ ]
+}

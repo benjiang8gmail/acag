@@ -1,0 +1,61 @@
+{
+ "items": {
+  "NSW-0140": {
+   "t": "none"
+  },
+  "NSW-0141": {
+   "t": "none"
+  },
+  "NSW-0142": {
+   "t": "none"
+  },
+  "NSW-0143": {
+   "t": "none"
+  },
+  "NSW-0144": {
+   "t": "none"
+  },
+  "NSW-0145": {
+   "t": "none"
+  },
+  "NSW-0146": {
+   "t": "none"
+  },
+  "NSW-0147": {
+   "t": "none"
+  },
+  "NSW-0148": {
+   "t": "none"
+  },
+  "NSW-0149": {
+   "t": "none"
+  },
+  "NSW-0150": {
+   "t": "none"
+  },
+  "NSW-0151": {
+   "t": "none"
+  },
+  "NSW-0152": {
+   "t": "accepted",
+   "what": "A member says the Government accepted the Auditor-General's cybersecurity recommendations at the time.",
+   "work": "Cyber security in Local Health Districts",
+   "quote": "The Auditor-General made a series of recommendations, which were accepted by the Government at the time."
+  },
+  "NSW-0153": {
+   "t": "none"
+  },
+  "NSW-0154": {
+   "t": "none"
+  },
+  "NSW-0155": {
+   "t": "accepted",
+   "what": "A government member says NSW Health accepted all findings of the Auditor-General's report and has made substantial progress implementing its recommendations.",
+   "work": "Cyber security in Local Health Districts",
+   "quote": "NSW Health accepted all of the findings and has made substantial progress in implementing its recommendations."
+  },
+  "NSW-0156": {
+   "t": "none"
+  }
+ }
+}

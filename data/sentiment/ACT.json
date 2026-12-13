@@ -335,6 +335,66 @@
    "s": "neutral",
    "who": "",
    "what": ""
+  },
+  "ACT-0068": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "ACT-0069": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "ACT-0070": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "ACT-0071": {
+   "s": "praise",
+   "who": "government",
+   "what": "Government welcomed the audit and its response to community facilities findings is already underway"
+  },
+  "ACT-0072": {
+   "s": "attack",
+   "who": "government",
+   "what": "Damning audit picture: ineffective planning and no asset management planning for community facilities"
+  },
+  "ACT-0073": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "ACT-0074": {
+   "s": "praise",
+   "who": "government",
+   "what": "Minister says roads have improved overall, as Auditor-General report flagged, after major budget initiative"
+  },
+  "ACT-0075": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "ACT-0076": {
+   "s": "attack",
+   "who": "government",
+   "what": "Community Contribution Scheme has poor history, needing review, oversight, transparency and reform"
+  },
+  "ACT-0077": {
+   "s": "attack",
+   "who": "government",
+   "what": "Education Directorate could not report learning support assistant numbers, per ACT Audit Office report"
+  },
+  "ACT-0078": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "ACT-0079": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
   }
  },
  "themes": {

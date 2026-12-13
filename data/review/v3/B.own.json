@@ -1,0 +1,13 @@
+{
+ "reviewed": ["NSW"],
+ "by": "The session that ran the update, not an independent reviewer: the same search for 'minister' as A.own.json.",
+ "findings": [
+  {
+   "code": "NSW",
+   "where": "gist: NSW-0152",
+   "severity": "minor",
+   "problem": "The debate summary says 'the minister said'. The extract of NSW-0155 doesn't call the speaker a minister; it shows the speaker putting the Government's amendment.",
+   "fix": "A Legislative Council motion on NSW Health cybersecurity drew on the Auditor-General's report Cyber security in Local Health Districts; members cited its warning on clinical system risks and called for an update on its recommendations, while a government member said NSW Health accepted all findings and has made substantial progress."
+  }
+ ]
+}

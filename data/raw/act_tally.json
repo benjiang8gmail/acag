@@ -36,24 +36,24 @@
   {
    "date": "2026-02-04",
    "url": "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/P260204.pdf",
-   "total": 7,
-   "records": 7,
+   "total": 9,
+   "records": 9,
    "marks": 51,
    "entries": 48
   },
   {
    "date": "2026-02-05",
    "url": "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/P260205.pdf",
-   "total": 14,
-   "records": 14,
+   "total": 17,
+   "records": 17,
    "marks": 79,
    "entries": 73
   },
   {
    "date": "2026-02-24",
    "url": "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/P260224.pdf",
-   "total": 2,
-   "records": 2,
+   "total": 4,
+   "records": 4,
    "marks": 63,
    "entries": 57
   },
@@ -172,16 +172,16 @@
   {
    "date": "2026-06-10",
    "url": "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/tP260610.pdf",
-   "total": 6,
-   "records": 6,
+   "total": 7,
+   "records": 7,
    "marks": 78,
    "entries": 72
   },
   {
    "date": "2026-06-11",
    "url": "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/tP260611.pdf",
-   "total": 16,
-   "records": 16,
+   "total": 18,
+   "records": 18,
    "marks": 62,
    "entries": 56
   },
@@ -272,6 +272,22 @@
    "records": 2,
    "marks": 54,
    "entries": 48
+  },
+  {
+   "date": "2026-10-28",
+   "url": "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/tP261028.pdf",
+   "total": 2,
+   "records": 2,
+   "marks": 40,
+   "entries": 37
+  },
+  {
+   "date": "2026-10-29",
+   "url": "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/tP261029.pdf",
+   "total": 14,
+   "records": 14,
+   "marks": 57,
+   "entries": 51
   }
  ]
 }

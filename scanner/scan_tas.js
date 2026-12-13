@@ -1,7 +1,7 @@
 // Tasmania: the Parliament's search lists every sitting day; each day's transcript is a DOCX with real headings.
 const fs = require('fs');
 const path = require('path');
-const { WINDOW, CACHE, UA, get, pool, save, clean, excerpt, countMentions, hasMention, decodeEntities } = require('./common');
+const { WINDOW, CACHE, UA, get, pool, save, clean, excerpt, countMentions, countAG, hasMention, decodeEntities } = require('./common');
 const { paragraphs } = require('./docx');
 
 const BASE = 'https://search.parliament.tas.gov.au';
@@ -121,10 +121,11 @@ function scanDoc(buf) {
     if (!groups.has(key)) {
       const opener = ps.slice(Math.max(0, i - 60), i + 1).reverse().find((q) => speaker && q.text.startsWith(speaker) && /\(/.test(q.text.slice(speaker.length, speaker.length + 3)));
       const paren = opener ? (opener.text.slice(speaker.length).match(/\(([^)]*)\)/) || [])[1] : null;
-      groups.set(key, { main, sub, speaker, electorate: paren ? clean(paren.split(/\s[-–—]\s/)[0]) : null, mentions: 0, parts: [] });
+      groups.set(key, { main, sub, speaker, electorate: paren ? clean(paren.split(/\s[-–—]\s/)[0]) : null, mentions: 0, ag: 0, parts: [] });
     }
     const g = groups.get(key);
     g.mentions += n;
+    g.ag += countAG(p.text);
     if (!isHeading && ps[i - 1] && !/^Heading|^TOC/i.test(ps[i - 1].style)) g.parts.push(ps[i - 1].text);
     g.parts.push(p.text);
     if (ps[i + 1] && !/^Heading/i.test(ps[i + 1].style)) g.parts.push(ps[i + 1].text);
@@ -137,7 +138,7 @@ function scanDoc(buf) {
     const proceeding = g.sub ? (stage ? g.sub : nice(g.main)) : null;
     const seen = new Set();
     const text = clean(g.parts.filter((x) => !seen.has(x) && seen.add(x)).join(' '));
-    return { title, proceeding, speaker: g.speaker, electorate: g.electorate, mentions: g.mentions, passage: excerpt(text) };
+    return { title, proceeding, speaker: g.speaker, electorate: g.electorate, mentions: g.mentions, ag: g.ag, passage: excerpt(text) };
   });
   return { recs, total, paragraphs: ps.length };
 }
@@ -160,7 +161,10 @@ function scanDoc(buf) {
       }
       const { recs, total, paragraphs: count } = scanDoc(buf);
       const base = doc.name.replace(/\.docx?$/i, '');
-      const house = /^(LC|Legislative Council)\b/i.test(base) ? 'Legislative Council' : 'House of Assembly';
+      // A preliminary transcript can be filed under a name with no house in it ("QC Friday 27 November 2026"),
+      // so the title page decides when the name doesn't.
+      const titleSaysCouncil = paragraphs(buf).slice(0, 6).some((p) => /DEBATES OF THE LEGISLATIVE COUNCIL/i.test(p.text));
+      const house = /^(LC|Legislative Council)\b/i.test(base) || (!/^(HA|House of Assembly)\b/i.test(base) && titleSaysCouncil) ? 'Legislative Council' : 'House of Assembly';
       const committee = (base.match(/Estimates Committee [A-Z]/i) || [])[0];
       const chamber = committee ? `${house} ${committee}` : house;
       const phrase = (base.match(/(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)?\s*\d{1,2} \w+ \d{4}/) || [base])[0].trim();

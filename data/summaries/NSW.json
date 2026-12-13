@@ -1,6 +1,6 @@
 {
  "jur": "NSW",
- "overview": "Mentions of the Auditor-General in the NSW Parliament between November 2025 and October 2026 mixed members citing audit findings in debate with the Clerk announcing reports received. The main threads were the Regional Roads Fund report, train fleet procurement, the Resilient Homes and Lands Programs and the Fines Legislation Amendment Bill; the Public Accounts Committee also reported on the Audit Office's 2026-27 appropriation. Members also drew on findings about Aboriginal land claims, consultants and grants administration.",
+ "overview": "Mentions of the Auditor-General in the NSW Parliament between November 2025 and November 2026 mixed members citing audit findings in debate with the Clerk announcing reports received. The main threads were the Regional Roads Fund report, train fleet procurement, the Resilient Homes and Lands Programs, cybersecurity and the Fines Legislation Amendment Bill; the Public Accounts Committee also reported on the Audit Office's 2026-27 appropriation. Members also drew on findings about Aboriginal land claims, consultants and grants administration.",
  "issues": [
   {
    "label": "Regional Roads Fund report and call for papers",
@@ -36,7 +36,9 @@
     "NSW-0103",
     "NSW-0104",
     "NSW-0105",
-    "NSW-0106"
+    "NSW-0106",
+    "NSW-0141",
+    "NSW-0145"
    ]
   },
   {
@@ -48,16 +50,29 @@
     "NSW-0039",
     "NSW-0040",
     "NSW-0049",
-    "NSW-0050"
+    "NSW-0050",
+    "NSW-0151"
    ]
   },
   {
-   "label": "Audit Office funding and Public Accounts Committee",
-   "note": "Public Accounts Committee inquired into and reported on the Auditor-General's 2026-27 appropriation, noting one performance audit funding proposal was approved below the amount sought.",
+   "label": "Cybersecurity audit findings and NSW Health motion",
+   "note": "Members cited Auditor-General cybersecurity reports, including Cyber security in Local Health Districts, in orders for papers and a November 2026 motion on implementing its recommendations.",
    "ids": [
-    "NSW-0003",
-    "NSW-0010",
-    "NSW-0029"
+    "NSW-0096",
+    "NSW-0134",
+    "NSW-0135",
+    "NSW-0130",
+    "NSW-0131",
+    "NSW-0113",
+    "NSW-0114",
+    "NSW-0115",
+    "NSW-0150",
+    "NSW-0152",
+    "NSW-0153",
+    "NSW-0154",
+    "NSW-0155",
+    "NSW-0091",
+    "NSW-0092"
    ]
   },
   {
@@ -72,7 +87,7 @@
   },
   {
    "label": "Auditor-General powers and requests for new audits",
-   "note": "'Follow the dollar' powers were compared with ICAC's jurisdiction, and members sought or welcomed audits of Concord Hospital, ambulance recruitment, grants and firearms administration.",
+   "note": "'Follow the dollar' powers were compared with ICAC's jurisdiction, and members sought or welcomed audits of Concord Hospital, ambulance recruitment, grants, firearms administration and a school's finances.",
    "ids": [
     "NSW-0007",
     "NSW-0035",
@@ -84,7 +99,9 @@
     "NSW-0052",
     "NSW-0075",
     "NSW-0089",
-    "NSW-0090"
+    "NSW-0090",
+    "NSW-0142",
+    "NSW-0156"
    ]
   }
  ],
@@ -107,6 +124,56 @@
     "NSW-0086"
    ],
    "gist": "Second reading debate on the Fines Legislation Amendment Bill 2025. Speakers referred to the Auditor-General's review of Revenue NSW hardship assistance, including the Hardship Review Board's independence; the Minister said reforms were under way in parallel."
+  },
+  {
+   "ids": [
+    "NSW-0113",
+    "NSW-0114",
+    "NSW-0115"
+   ],
+   "gist": "Opposition and crossbench members cited Audit Office cybersecurity reports to criticise the Government's readiness, including for artificial intelligence in NSW Health. The Minister said the Government takes the Audit Office report seriously and is working through the risks."
+  },
+  {
+   "ids": [
+    "NSW-0024",
+    "NSW-0025",
+    "NSW-0116",
+    "NSW-0117"
+   ],
+   "gist": "Debate on a motion recognising the Audit Office of New South Wales and grants accountability. Members praised the office's scrutiny and Audit Work Plan focus on grants, raised its resourcing limits, and the Government said it supports robust oversight."
+  },
+  {
+   "ids": [
+    "NSW-0089",
+    "NSW-0090",
+    "NSW-0132"
+   ],
+   "gist": "Council debate on the terrorism and firearms bill. A crossbench amendment sought an Auditor-General performance audit of the Commissioner's administration of the Act, which The Nationals supported, and the Government said the bill acts on previously unactioned Audit Office recommendations."
+  },
+  {
+   "ids": [
+    "NSW-0093",
+    "NSW-0094",
+    "NSW-0133"
+   ],
+   "gist": "Assembly debate on the terrorism and firearms bill. Members cited past Auditor-General audits on firearms regulation and domestic violence responses, and the Government said the bill delivers on unactioned recommendations of a coronial inquiry and the Audit Office."
+  },
+  {
+   "ids": [
+    "NSW-0096",
+    "NSW-0134",
+    "NSW-0135"
+   ],
+   "gist": "Debate on an order for cybersecurity papers. Members cited Auditor-General cybersecurity reports to support wide disclosure, the Government moved amendments narrowing the order and redacting sensitive information, and the Opposition called the Audit Office internal controls report concerning."
+  },
+  {
+   "ids": [
+    "NSW-0152",
+    "NSW-0153",
+    "NSW-0154",
+    "NSW-0155"
+   ],
+   "gist": "A Legislative Council motion on NSW Health cybersecurity drew on the Auditor-General's report Cyber security in Local Health Districts; members cited its warning on clinical system risks and called for an update on its recommendations, while a government member said NSW Health accepted all findings and has made substantial progress."
   }
  ],
  "items": {
@@ -756,6 +823,294 @@
    "summary": "Announced receipt of the Auditor-General's report Internal controls and governance 2025: Procurement and technology, received out of session on 29 October 2025 and authorised to be printed.",
    "kind": "Report tabled or noted",
    "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "NSW-0109": {
+   "summary": "Said the department lacks accurate shark catch data and hoped the Audit Office of New South Wales audit of Fisheries management and compliance would bring this to public attention.",
+   "kind": "Passing reference",
+   "sector": "Energy and environment",
+   "ag": "Home"
+  },
+  "NSW-0110": {
+   "summary": "Announced receipt of the report of the Audit Office of New South Wales for the year ended 30 June 2026, received out of session on 8 October 2026 and authorised to be printed.",
+   "kind": "Report tabled or noted",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "NSW-0111": {
+   "summary": "Announced receipt of the report of the Audit Office of New South Wales for the year ended 30 June 2026, received out of session and published on 8 October 2026.",
+   "kind": "Report tabled or noted",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "NSW-0112": {
+   "summary": "Cited an Audit Office of New South Wales report finding around $1 billion of COVID-related medical stock bought and imported was faulty, substandard or written off, to argue for local manufacturing and jobs in government contracts.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "NSW-0113": {
+   "summary": "Suggested the Minister had not read the Audit Office's Cyber security insights 2025 report, after the Minister claimed the Government was serious about cybersecurity.",
+   "kind": "Cites audit findings",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "NSW-0114": {
+   "summary": "Said the Government takes the Audit Office report on cybersecurity seriously and is working through the risks, then spoke of opportunities to use artificial intelligence to help nurses.",
+   "kind": "Passing reference",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "NSW-0115": {
+   "summary": "Quoted the Audit Office's December 2025 conclusion that NSW Health is not effectively managing cybersecurity risks to clinical systems, arguing the health system is not ready for artificial intelligence scribes.",
+   "kind": "Cites audit findings",
+   "sector": "Health",
+   "ag": "Home"
+  },
+  "NSW-0116": {
+   "summary": "Said the motion calls for recognition of the great work of the Audit Office of New South Wales and of how political donation transparency complements its work promoting integrity in public funds.",
+   "kind": "Office, powers or funding",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "NSW-0117": {
+   "summary": "Placed on record the important role of the Audit Office of New South Wales in independent scrutiny, noting its Audit Work Plan 2026-2029 flags grants administration, and said the Government supports robust oversight.",
+   "kind": "Office, powers or funding",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "NSW-0118": {
+   "summary": "Cited the Australian National Audit Office performance audit of Snowy Hydro 2.0, which reported $11.1 billion spent to March with the project about 73 per cent complete, as a cost blowout that should not be accepted.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Commonwealth"
+  },
+  "NSW-0119": {
+   "summary": "Thanked witnesses to the Public Accounts Committee inquiry into the hospital, including the Audit Office of New South Wales, for their contributions.",
+   "kind": "Passing reference",
+   "sector": "Health",
+   "ag": "Home"
+  },
+  "NSW-0120": {
+   "summary": "Listed the Audit Office of New South Wales among the stakeholders who gave evidence to the committee inquiry into the hospital.",
+   "kind": "Passing reference",
+   "sector": "Health",
+   "ag": "Home"
+  },
+  "NSW-0121": {
+   "summary": "Said successive Audit Office of New South Wales reports found the Government has not achieved the long-term 30 per cent regional objective for Restart NSW infrastructure funding.",
+   "kind": "Cites audit findings",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "NSW-0122": {
+   "summary": "Asked when a Minister was first briefed on the failure to account for grants, given there was no ministerial oversight of the Football in Schools program when the Audit Office found broad noncompliance with the funding deed.",
+   "kind": "Cites audit findings",
+   "sector": "Education and training",
+   "ag": "Home"
+  },
+  "NSW-0123": {
+   "summary": "Supported the call for papers, saying the party is concerned about the Audit Office investigation report into the Regional Roads Fund and unsatisfied with answers given on projects and plans.",
+   "kind": "Cites audit findings",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "NSW-0124": {
+   "summary": "Said the Government has delayed almost 12 months in implementing recommendations in the Audit Office of New South Wales report on the Local Small Commitments Allocation program, which the member's bill directly implements.",
+   "kind": "Cites audit findings",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "NSW-0125": {
+   "summary": "Cited the Audit Office review Regulation of gaming machines, which found no harm reduction performance targets, no proactive review of licence conditions, and unreviewed hardship exemptions, to argue for gambling reform.",
+   "kind": "Cites audit findings",
+   "sector": "Community and social services",
+   "ag": "Home"
+  },
+  "NSW-0126": {
+   "summary": "Began to refer to an Audit Office of New South Wales report before the passage ends.",
+   "kind": "Passing reference",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "NSW-0127": {
+   "summary": "Cited the NSW Audit Office's 2025 local government report on ongoing challenges delivering major infrastructure on time and within budget, blaming poor scoping, weak planning and governance gaps, in a statement on modular construction.",
+   "kind": "Cites audit findings",
+   "sector": "Local government",
+   "ag": "Home"
+  },
+  "NSW-0128": {
+   "summary": "Said the NSW Audit Office audited Northern Beaches Hospital, highlighting failings in the public part while recognising world-leading clinical services in the private part.",
+   "kind": "Cites audit findings",
+   "sector": "Health",
+   "ag": "Home"
+  },
+  "NSW-0129": {
+   "summary": "Listed a 2023 Australian National Audit Office performance audit of strategic water purchasing among inquiries and reviews of the Murray-Darling Basin, some completed before and some after the vote under discussion.",
+   "kind": "Passing reference",
+   "sector": "Energy and environment",
+   "ag": "Commonwealth"
+  },
+  "NSW-0130": {
+   "summary": "Said the recent Audit Office report showed government departments and agencies are falling behind on managing artificial intelligence and cybersecurity.",
+   "kind": "Cites audit findings",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "NSW-0131": {
+   "summary": "Read an order for papers item covering documents relating to the quantification of data breaches across government provided to the Audit Office of NSW.",
+   "kind": "Passing reference",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "NSW-0132": {
+   "summary": "Said the bill delivers on commitments to strengthen gun laws, including previously unactioned recommendations of the Edwards coronial inquiry and the Audit Office of New South Wales.",
+   "kind": "Passing reference",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "NSW-0133": {
+   "summary": "Said the bill delivers on commitments to strengthen gun laws, including previously unactioned recommendations of the Edwards coronial inquiry and the Audit Office of New South Wales.",
+   "kind": "Passing reference",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "NSW-0134": {
+   "summary": "Moved an amendment to the order for papers covering documents of the Audit Office of NSW, including reports or briefing materials quantifying data breaches experienced by government departments and agencies.",
+   "kind": "Passing reference",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "NSW-0135": {
+   "summary": "Read out an order for papers item on data breach documents provided to the Audit Office of NSW, and called the Audit Office report on internal controls and governance 2025 pretty concerning reading.",
+   "kind": "Cites audit findings",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "NSW-0136": {
+   "summary": "Informed the House that the Public Accounts Committee has resolved to commence the quadrennial review of the Audit Office of New South Wales.",
+   "kind": "Office, powers or funding",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "NSW-0137": {
+   "summary": "Cited an Audit Office of New South Wales report finding Revenue NSW does not effectively monitor hardship assistance outcomes and that the Hardship Review Board is not independent, saying the Government is scrambling to address this exposure.",
+   "kind": "Cites audit findings",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "NSW-0138": {
+   "summary": "Cited the Audit Office's June report on regulation of gaming machines, which said New South Wales would have 33,000 fewer machines at the national per capita average and, at the current rate of reduction, would take 55 years to reach parity.",
+   "kind": "Cites audit findings",
+   "sector": "Community and social services",
+   "ag": "Home"
+  },
+  "NSW-0139": {
+   "summary": "Said the NSW Audit Office found that failing to integrate climate risk into infrastructure planning resulted in billions of dollars of damage, in support of amendments requiring hazard and climate assessments.",
+   "kind": "Cites audit findings",
+   "sector": "Housing and planning",
+   "ag": "Home"
+  },
+  "NSW-0140": {
+   "summary": "Said the Auditor-General's report last year identified serious problems in how the former Government managed bus contracts, including services not running on time and buses being cancelled.",
+   "kind": "Cites audit findings",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "NSW-0141": {
+   "summary": "Said the Auditor-General has already written \"several chapters\" on the opposition's procurement of regional rail, in a Question Time answer about an inherited maintenance backlog and public transport failures.",
+   "kind": "Passing reference",
+   "sector": "Transport and roads",
+   "ag": "Home"
+  },
+  "NSW-0142": {
+   "summary": "Said the Government acted in a similar case relating to the powers of the Auditor-General, while accepting it has not yet responded on the committee's ICAC matter but intends to.",
+   "kind": "Office, powers or funding",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "NSW-0143": {
+   "summary": "Said the Auditor-General has handed down a report on health infrastructure that blames a public-private partnership in western New South Wales for a 10-month delay to the Bathurst hospital redevelopment, and called it another disastrous PPP.",
+   "kind": "Cites audit findings",
+   "sector": "Health",
+   "ag": "Home"
+  },
+  "NSW-0144": {
+   "summary": "Argued that the Government's response relied on an IPART audit due in 2027, an Audit Office performance audit and a statutory review, and that a future audit is no substitute for the statutory reporting the committee sought.",
+   "kind": "Seeks audit or referral",
+   "sector": "Energy and environment",
+   "ag": "Home"
+  },
+  "NSW-0145": {
+   "summary": "Told members to read the Auditor-General's report into the regional rail fleet procurement, calling the procurement an absolute disaster presided over by members opposite.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "NSW-0146": {
+   "summary": "Said the Audit Office has highlighted repairs worth $5 billion needed across the regional water network, and committed to prioritising urgent repairs and the needs of regional towns.",
+   "kind": "Cites audit findings",
+   "sector": "Energy and environment",
+   "ag": "Home"
+  },
+  "NSW-0147": {
+   "summary": "Asked the Premier to prioritise the most urgent works on regional town water infrastructure, citing concerns raised by Local Government NSW and the New South Wales Audit Office, with as much as $5 billion estimated as the cost.",
+   "kind": "Cites audit findings",
+   "sector": "Energy and environment",
+   "ag": "Home"
+  },
+  "NSW-0148": {
+   "summary": "Records the receipt of the Auditor-General's Performance Audit Report Health capital expenditure and infrastructure delivery, dated 12 November 2026, received out of session and published on 12 November 2026.",
+   "kind": "Report tabled or noted",
+   "sector": "Health",
+   "ag": "Home"
+  },
+  "NSW-0149": {
+   "summary": "Records the receipt of the Auditor-General's Performance Audit Report Health capital expenditure and infrastructure delivery, dated 12 November 2026 and received that day.",
+   "kind": "Report tabled or noted",
+   "sector": "Health",
+   "ag": "Home"
+  },
+  "NSW-0150": {
+   "summary": "Put on record Auditor-General findings that planned cybersecurity uplift programs and budget constraints were the most common reasons agencies gave for missing minimum requirements, claimed the Government is cutting cybersecurity funding, and asked about third parties holding government data.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "NSW-0151": {
+   "summary": "Said the Auditor-General found serious failures in planning, delays in delivering assistance and no housing lots delivered under the Resilient Lands Program by March this year, arguing the Government has a culture of secrecy and delay.",
+   "kind": "Cites audit findings",
+   "sector": "Housing and planning",
+   "ag": "Home"
+  },
+  "NSW-0152": {
+   "summary": "Said the Auditor-General's report Cyber security in Local Health Districts warned in July 2025 that NSW Health was not effectively managing cybersecurity risks to clinical systems, and moved a motion calling for an update on, and completion of, its recommendations before any AI expansion.",
+   "kind": "Cites audit findings",
+   "sector": "Health",
+   "ag": "Home"
+  },
+  "NSW-0153": {
+   "summary": "Claimed the Auditor-General has made finding after finding over four years showing too little cybersecurity investment, including that third-party operators need not comply with the state's policy, and blamed the scrapping of the Digital Restart Fund.",
+   "kind": "Cites audit findings",
+   "sector": "Health",
+   "ag": "Home"
+  },
+  "NSW-0154": {
+   "summary": "Said the Auditor-General's report of July last year warned NSW Health was not effectively managing cybersecurity risks to clinical systems, and called on the Government to update the House on implementing the Auditor-General's recommendations.",
+   "kind": "Cites audit findings",
+   "sector": "Health",
+   "ag": "Home"
+  },
+  "NSW-0155": {
+   "summary": "Said the Government's amendment supports ongoing implementation of the Auditor-General's recommendations, and said NSW Health accepted all findings of the Cyber security in Local Health Districts report and has made substantial progress, with work continuing.",
+   "kind": "Cites audit findings",
+   "sector": "Health",
+   "ag": "Home"
+  },
+  "NSW-0156": {
+   "summary": "Reported the committee's recommendation that the Audit Office of New South Wales urgently audit Redeemer Baptist School's finances, given the risk that public money has been misused.",
+   "kind": "Seeks audit or referral",
+   "sector": "Education and training",
    "ag": "Home"
   }
  }

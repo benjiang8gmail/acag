@@ -1,0 +1,77 @@
+{
+ "reviewed": 7,
+ "by": "The session that ran the update, not an independent reviewer: a search of the new records for the word 'minister' where the extract doesn't use it.",
+ "findings": [
+  {
+   "id": "NSW-0155",
+   "field": "impact",
+   "severity": "minor",
+   "problem": "The impact text calls the speaker 'the minister'. The extract doesn't, so the role comes from outside it.",
+   "fix": {
+    "t": "accepted",
+    "what": "A government member says NSW Health accepted all findings of the Auditor-General's report and has made substantial progress implementing its recommendations.",
+    "work": "Cyber security in Local Health Districts",
+    "quote": "NSW Health accepted all of the findings and has made substantial progress in implementing its recommendations."
+   }
+  },
+  {
+   "id": "WA-0182",
+   "field": "impact",
+   "severity": "minor",
+   "problem": "The impact text ends 'per the minister'. The extract is an answer in question time and doesn't call the speaker a minister.",
+   "fix": {
+    "t": "accepted",
+    "what": "The Mental Health Commission has accepted and is progressing actions to implement the Office of the Auditor General's report recommendations, according to the government's answer.",
+    "work": "the Office of the Auditor General's report",
+    "quote": "The Mental Health Commission has accepted and is progressing actions to support the implementation of the Office of the Auditor General's report recommendations."
+   }
+  },
+  {
+   "id": "CTH-0086",
+   "field": "summary",
+   "severity": "minor",
+   "problem": "The summary says 'the minister believed'. The extract doesn't call Senator Gallagher a minister.",
+   "fix": "Said the ANAO report found Snowy 2.0's project management partially effective, with about five recommendations on governance deficiencies, most of which the senator believed Snowy 2.0 has accepted."
+  },
+  {
+   "id": "CTH-0086",
+   "field": "impact",
+   "severity": "minor",
+   "problem": "The impact text says 'Minister Gallagher'. The extract doesn't call the senator a minister.",
+   "fix": {
+    "t": "accepted",
+    "what": "Senator Gallagher believes Snowy 2.0 has accepted most of the ANAO report's recommendations.",
+    "work": "the ANAO report on Snowy 2.0",
+    "quote": "Snowy 2.0 has accepted, I think, the vast majority of those recommendations."
+   }
+  },
+  {
+   "id": "WA-0187",
+   "field": "summary",
+   "severity": "minor",
+   "problem": "The summary says 'in a minister's answer'. The extract is an answer in question time and doesn't call the speaker a minister.",
+   "fix": "Said, in answer to a question, that the case study site in the Auditor General's report is part of the Maylands Amateur Boat Building Yard premises, lots 568 and 569, Hardey Road, classified as \"possibly contaminated—investigation required\"."
+  },
+  {
+   "id": "WA-0196",
+   "field": "summary",
+   "severity": "minor",
+   "problem": "The summary says 'in a minister's answer'. This extract doesn't call the speaker a minister.",
+   "fix": "Said, in answer to a question, that the Auditor General's report, a first two-year forensic audit, did not find evidence sufficient to conclude fraud or exploitation occurred, and said Main Roads' analytics system identified 60,000 potential issues."
+  },
+  {
+   "id": "SA-0144",
+   "field": "summary",
+   "severity": "minor",
+   "problem": "The summary says 'while questioning the minister'. The extract names The Hon. M.E. Brown without a role.",
+   "fix": "Referred to the Auditor-General's opinion letter dated 23 September 2026 and the financial statements for the year ended 30 June 2026, including income from fees and charges, while questioning The Hon. M.E. Brown."
+  },
+  {
+   "id": "SA-0155",
+   "field": "summary",
+   "severity": "minor",
+   "problem": "The summary says 'a minister agreed'. The extract names The Hon. E.S. Bourke without a role.",
+   "fix": "Concluded the examination of the Auditor-General's Report after The Hon. E.S. Bourke agreed to provide information."
+  }
+ ]
+}

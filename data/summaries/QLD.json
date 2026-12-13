@@ -1,6 +1,6 @@
 {
  "jur": "QLD",
- "overview": "Across 1 November 2025 to 31 October 2026, the largest share of mentions came in take-note debates on committee reports about two audits: Preparing for the Brisbane games (Report 5: 2024-25) and Growing ecotourism in Queensland (Report 12: 2022-23). Members also cited audit findings on the mental health levy, serious youth crime and cybersecurity, and 2025-26 reports were tabled and referred to committees. The Queensland Protection Commission Bill debate used the Auditor-General's independence as a comparison.",
+ "overview": "Across 1 November 2025 to 30 November 2026, the largest share of mentions came in take-note debates on committee reports about two audits: Preparing for the Brisbane games (Report 5: 2024-25) and Growing ecotourism in Queensland (Report 12: 2022-23). Members also cited audit findings on the mental health levy, serious youth crime and cybersecurity, and 2025-26 and 2026-27 reports were tabled and referred to committees. The Queensland Protection Commission Bill debate used the Auditor-General's independence as a comparison.",
  "issues": [
   {
    "label": "Brisbane 2032 games budget and governance",
@@ -23,7 +23,20 @@
     "QLD-0023",
     "QLD-0080",
     "QLD-0002",
-    "QLD-0024"
+    "QLD-0024",
+    "QLD-0112",
+    "QLD-0113",
+    "QLD-0114",
+    "QLD-0115",
+    "QLD-0116",
+    "QLD-0117",
+    "QLD-0118",
+    "QLD-0119",
+    "QLD-0120",
+    "QLD-0121",
+    "QLD-0122",
+    "QLD-0123",
+    "QLD-0124"
    ]
   },
   {
@@ -61,7 +74,8 @@
     "QLD-0049",
     "QLD-0054",
     "QLD-0055",
-    "QLD-0056"
+    "QLD-0056",
+    "QLD-0125"
    ]
   },
   {
@@ -77,7 +91,7 @@
   },
   {
    "label": "Cybersecurity and IT systems risk",
-   "note": "Members cited the Auditor-General on third-party cybersecurity risks and at-risk IT systems; Reports 13 and 6 of 2025-26 were tabled and referred to committees.",
+   "note": "Members cited the Auditor-General on third-party cybersecurity risks and at-risk IT systems; Reports 13 and 6 of 2025-26 and Report 4: 2026-27 were tabled and referred.",
    "ids": [
     "QLD-0050",
     "QLD-0051",
@@ -86,7 +100,9 @@
     "QLD-0060",
     "QLD-0071",
     "QLD-0072",
-    "QLD-0076"
+    "QLD-0076",
+    "QLD-0110",
+    "QLD-0111"
    ]
   },
   {
@@ -125,9 +141,12 @@
     "QLD-0031",
     "QLD-0032",
     "QLD-0033",
-    "QLD-0034"
+    "QLD-0034",
+    "QLD-0091",
+    "QLD-0092",
+    "QLD-0093"
    ],
-   "gist": "Continued take-note debate on the committee's report on Auditor-General Report 12: 2022-23, Growing ecotourism in Queensland. Members cited the finding of no statewide ecotourism policy and the committee's note that three of four recommendations were implemented; one stressed traditional owner consultation."
+   "gist": "Continued take-note debate on the committee's report on Auditor-General Report 12: 2022-23, Growing ecotourism in Queensland. Government members blamed the former Labor government, citing no statewide ecotourism policy and a damning Minjerribah Futures audit, and credited Destination 2045 and implemented recommendations; others stressed local relevance and traditional owner consultation."
   },
   {
    "ids": [
@@ -179,6 +198,41 @@
     "QLD-0061"
    ],
    "gist": "Speeches filed under the supplementary appropriation bills. Members questioned spending claims by reference to the Auditor-General, and a committee member advised that Auditor-General Reports 11, 12 and 13 were referred to portfolio committees."
+  },
+  {
+   "ids": [
+    "QLD-0081",
+    "QLD-0082",
+    "QLD-0083"
+   ],
+   "gist": "Members debated the bail breach bill, with the government citing Queensland Audit Office findings on prison overcrowding and reoffending under Labor, and Labor members citing the same office's rehabilitation waitlist findings against the bill's mandatory sentences."
+  },
+  {
+   "ids": [
+    "QLD-0013",
+    "QLD-0085",
+    "QLD-0086",
+    "QLD-0087",
+    "QLD-0088",
+    "QLD-0089"
+   ],
+   "gist": "Opposition and crossbench members used Audit Office findings on prison overcrowding, forecast prisoner growth and rehabilitation waitlists to argue the bail breach bill will add pressure to prisons and staff without enough rehabilitation or planning."
+  },
+  {
+   "ids": [
+    "QLD-0112",
+    "QLD-0113",
+    "QLD-0114",
+    "QLD-0115",
+    "QLD-0116",
+    "QLD-0117",
+    "QLD-0118",
+    "QLD-0119",
+    "QLD-0120",
+    "QLD-0121",
+    "QLD-0122"
+   ],
+   "gist": "The resumed take-note debate on the committee's report on Auditor-General Report 5: 2024-25, Preparing for the Brisbane games. Government members said all four recommendations were accepted and work is underway, while opposition members cited Recommendation 2 and asked where the consolidated whole-of-games budget is."
   }
  ],
  "items": {
@@ -652,6 +706,288 @@
   },
   "QLD-0080": {
    "summary": "Tabled papers included Auditor-General Report 5: 2025-26, Attracting and retaining teachers in regional and remote Queensland, and committee reports on Auditor-General reports on ecotourism, the Brisbane Games and reducing serious youth crime.",
+   "kind": "Report tabled or noted",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "QLD-0081": {
+   "summary": "Argued the government will keep targeting repeat offenders, citing the Queensland Audit Office's findings that prisoner numbers rose 54 per cent against a 15 per cent cell capacity increase, and that 44 per cent of sentenced prisoners returned to custody within two years under Labor.",
+   "kind": "Cites audit findings",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0082": {
+   "summary": "Cited the Queensland Audit Office's July report that just over a thousand prisoners were waiting for rehabilitation programs, with an average 16-month wait, against the bill's 12-month mandatory minimum sentence.",
+   "kind": "Cites audit findings",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0083": {
+   "summary": "Cited the Queensland Audit Office's report of over 1,000 prisoners on rehabilitation waitlists as of March, and demanded the government guarantee workplace safety and that recidivism will not increase.",
+   "kind": "Cites audit findings",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0084": {
+   "summary": "Said the former Labor government referred the strangulation offence to the Queensland Law Reform Commission in September 2024 because the Audit Office found about half of non-fatal strangulation charges do not end in a conviction.",
+   "kind": "Cites audit findings",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0085": {
+   "summary": "Said the Audit Office forecast prisoner numbers to grow by up to 5,200 people by 2035 even before the bill, noted the Inspector of Detention Services said it was unclear whether detailed modelling was done, and said corrections workers report being at breaking point.",
+   "kind": "Cites audit findings",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0086": {
+   "summary": "Cited Queensland Audit Office statistics, noted in a union submission, that 12 of 13 high-security correctional centres already held more prisoners than intended, and argued the bill adds prisoners without a staffing plan.",
+   "kind": "Cites audit findings",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0087": {
+   "summary": "Cited the Queensland Audit Office's report that more than 1,000 prisoners are waiting for rehabilitation programs, and criticised the government for deferring $137.55 million of youth crime prevention funding.",
+   "kind": "Cites audit findings",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0088": {
+   "summary": "Said the Queensland Audit Office found more than 1,000 prisoners waiting for rehabilitation programs, with an average wait of 16 months, longer than the proposed 12-month mandatory minimum, and argued imprisonment alone does not prevent reoffending.",
+   "kind": "Cites audit findings",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0089": {
+   "summary": "Cited the Queensland Audit Office's Rehabilitating and Reintegrating Prisoners audit forecasting prisoner numbers to grow by approximately 14 to 46 per cent by June 2035, and argued capacity pressures will worsen under the bill.",
+   "kind": "Cites audit findings",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0090": {
+   "summary": "Claimed the Queensland Audit Office's performance audit asked the government to be up-front about the true cost of the Olympic and Paralympic Games, and argued risk raised in the report is not being managed, citing a credit rating downgrade.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "QLD-0091": {
+   "summary": "Spoke on the committee's consideration of the Queensland Audit Office report Growing ecotourism in Queensland, saying the committee found the government's Destination 2045 and 45 by 45 respond directly to the issues raised.",
+   "kind": "Cites audit findings",
+   "sector": "Energy and environment",
+   "ag": "Home"
+  },
+  "QLD-0092": {
+   "summary": "Described the Queensland Audit Office report on growing ecotourism as important and relevant to communities throughout Queensland, noting Noosa's protected land and biosphere reserve.",
+   "kind": "Report tabled or noted",
+   "sector": "Energy and environment",
+   "ag": "Home"
+  },
+  "QLD-0093": {
+   "summary": "Said the Queensland Audit Office's ecotourism report shows Labor could not get projects moving, with no coherent statewide approach and just three projects approved in a decade, and called its Minjerribah Futures audit damning over a $39.4 million cost.",
+   "kind": "Cites audit findings",
+   "sector": "Energy and environment",
+   "ag": "Home"
+  },
+  "QLD-0094": {
+   "summary": "Cited the Queensland Audit Office report Reducing serious youth crime, saying serious repeat offenders rose 64 per cent between 2019 and 2023 and committed 55 per cent of youth crime, and tied this to Labor's youth crime crisis.",
+   "kind": "Cites audit findings",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0095": {
+   "summary": "Cited Queensland Audit Office data from 2022 that 53 per cent of young offenders reoffend within two weeks and 71 per cent within 12 months, arguing detention alone is not the formula for safer communities.",
+   "kind": "Cites audit findings",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0096": {
+   "summary": "Noted that the committee's examination of the appropriation bill covered several agencies including the Queensland Audit Office, with estimates hearings taking evidence from the Premier, Treasurer and Minister for Finance.",
+   "kind": "Office, powers or funding",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "QLD-0097": {
+   "summary": "Tabled a leaked police sentiment analysis reporting widespread distrust of crime statistics, and asked whether the minister will agree to Labor's call for all police statistics to be independently audited by the Queensland Audit Office.",
+   "kind": "Seeks audit or referral",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0098": {
+   "summary": "Cited the latest Queensland Audit Office report on mental health as saying there has been underspending and no accountability, and mocked Labor members, suggesting some of that money help them with their selective amnesia.",
+   "kind": "Cites audit findings",
+   "sector": "Health",
+   "ag": "Home"
+  },
+  "QLD-0099": {
+   "summary": "Said the previous government's failings were highlighted by stakeholders, industry and the Queensland Audit Office, including a failure to deliver clear tourism strategies.",
+   "kind": "Cites audit findings",
+   "sector": "Energy and environment",
+   "ag": "Home"
+  },
+  "QLD-0100": {
+   "summary": "Said the Queensland Audit Office showed the government missed its own consultants cap by around $1 billion, calling it a broken promise and serious budget failure while cost-of-living relief is refused.",
+   "kind": "Cites audit findings",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "QLD-0101": {
+   "summary": "Said the Queensland Audit Office revealed the government blew through its consultants savings cap by $1 billion, arguing the mechanism underpinning its election costings has collapsed.",
+   "kind": "Cites audit findings",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "QLD-0102": {
+   "summary": "Cited a 2024 Queensland Audit Office report of a 64 per cent increase in serious repeat offenders from 2019, contrasting it with a claimed 17 per cent decrease under the current government.",
+   "kind": "Cites audit findings",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0103": {
+   "summary": "Said the Queensland Audit Office found the government's $3 billion consultants cap in 2024-25 was exceeded by $1 billion, undermining its claim that election costings were balanced.",
+   "kind": "Cites audit findings",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "QLD-0104": {
+   "summary": "Said the Queensland Audit Office revealed the government overran its promised cap on contractors and consultants by $1 billion in 2024-25, and that its consulting service was not set up in time.",
+   "kind": "Cites audit findings",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "QLD-0105": {
+   "summary": "Raised a point of order on relevance, saying the question to the Premier was about the Queensland Audit Office.",
+   "kind": "Passing reference",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0106": {
+   "summary": "Asked the Premier whether the government will support an independent Queensland Audit Office review into the reporting of police crime and victim data.",
+   "kind": "Seeks audit or referral",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0107": {
+   "summary": "Announced that the Labor opposition will write to the Queensland Audit Office seeking an urgent investigation into changed police victim reporting processes, claimed the Premier fudged figures, and urged the government to support the referral.",
+   "kind": "Seeks audit or referral",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0108": {
+   "summary": "Argued victim of crime data should go to the Queensland Audit Office as a genuinely independent verifier, claiming the Premier fudged figures twice and the government cannot be trusted with the data.",
+   "kind": "Seeks audit or referral",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "QLD-0109": {
+   "summary": "Cited the Queensland Audit Office's finding that Queenslanders lost $6.1 billion to gambling in 2022-23, up 36 per cent, with only 0.62 per cent of gambling tax revenue returned to harm minimisation programs it said are unsuitable.",
+   "kind": "Cites audit findings",
+   "sector": "Community and social services",
+   "ag": "Home"
+  },
+  "QLD-0110": {
+   "summary": "Reported receiving from the Auditor-General Report 4: 2026-27—Information systems 2026, and tabled it for the information of members.",
+   "kind": "Report tabled or noted",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "QLD-0111": {
+   "summary": "Reported that the committee resolved to refer Auditor-General's Reports 2, 3 and 4 of 2026-27 to the Governance, Energy and Finance Committee, the State Development, Infrastructure and Works Committee, and the Local Government, Small Business and Customer Service Committee respectively.",
+   "kind": "Report tabled or noted",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "QLD-0112": {
+   "summary": "Spoke on the committee report on Auditor-General Report 5: 2024-25—Preparing for the Brisbane games, setting out the audit's areas of concern and recommendations, noting agencies accepted them, and that the committee recommended continued Auditor-General monitoring.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "QLD-0113": {
+   "summary": "Argued the Auditor-General's report shows there is no good budget for the games, described the audit as scathing, and said the Auditor-General believes the government must be upfront about what is in and out of the budget.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "QLD-0114": {
+   "summary": "Rose to speak to the Auditor-General's report on the take-note motion, saying the Olympic and Paralympic Games should be a time of excitement and are for the people of Queensland.",
+   "kind": "Report tabled or noted",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "QLD-0115": {
+   "summary": "Said the Auditor-General's report makes clear the government must be upfront about the scope of the games budget, and cited the Auditor-General's public hearing evidence that accurate budgets are vital, with Athens 2004's 50 per cent overruns as an example.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "QLD-0116": {
+   "summary": "Said the Auditor-General identified significant shortcomings in governance, risk management and financial oversight under the former Labor government, and that all four recommendations have been accepted with work underway.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "QLD-0117": {
+   "summary": "Said the Auditor-General's Recommendation 2 calls for a consolidated whole-of-games budget, asked where it is given the department agreed, and said the Auditor-General warned of increased risk of unforeseen and unmanaged cost escalations without it.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "QLD-0118": {
+   "summary": "Said the Auditor-General found that changes to governance had interrupted planning, and said Queensland had 11 years to prepare compared to the usual seven, claiming Labor squandered that time.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "QLD-0119": {
+   "summary": "Spoke on noting Auditor-General's Report 5: 2024-25—Preparing for the Brisbane games, saying the Auditor-General provides an important check and balance on government and public sector spending and performance.",
+   "kind": "Report tabled or noted",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "QLD-0120": {
+   "summary": "Said the Auditor-General's report acknowledges significant progress and concludes the governance framework has been effectively designed, while identifying areas needing further work, and commended it as guidance for delivering the games.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "QLD-0121": {
+   "summary": "Claimed the government is more focused on containing evidence of cost escalation than the escalations themselves, and quoted the Auditor-General's report on the risk of unmanaged cost escalations without a consolidated games budget.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "QLD-0122": {
+   "summary": "Records the resumed debate on Mr McDonald's motion to take note of the State Development, Infrastructure and Works Committee Report No. 15, Consideration of Auditor-General Report 5: 2024-25—Preparing for the Brisbane Games.",
+   "kind": "Report tabled or noted",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "QLD-0123": {
+   "summary": "Claimed the government accepted the Auditor-General's recommendation for a consolidated whole of Olympic Games budget but has not released it, and said that is why Olympic projects are blowing out.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "QLD-0124": {
+   "summary": "Recounted that, when the Auditor-General was asked about the basis for the $1 billion Gabba stadium figure, the Auditor-General said the only thing found was a press statement, and claimed this shows how the former government operates.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "QLD-0125": {
+   "summary": "Said the Auditor-General found the mental health levy was set up by those opposite without supervision and controls, and said an investigation is underway.",
+   "kind": "Cites audit findings",
+   "sector": "Health",
+   "ag": "Home"
+  },
+  "QLD-0126": {
+   "summary": "Lists items including Health, Environment and Innovation Committee Report No. 31, 58th Parliament—Annual Report 2025-26 and Auditor-General Report 3: 2026-27—Major projects 2026.",
+   "kind": "Report tabled or noted",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "QLD-0127": {
+   "summary": "Lists tabled papers including Education, Arts and Communities Committee Report No. 23 and Auditor-General Report 2: 2026-27—2026 status of Auditor-General's recommendations, dated 5 November 2026.",
    "kind": "Report tabled or noted",
    "sector": "Integrity and governance",
    "ag": "Home"

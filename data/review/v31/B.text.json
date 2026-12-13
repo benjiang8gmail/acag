@@ -1,0 +1,60 @@
+{
+ "findings": [
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0207",
+   "severity": "meaning",
+   "problem": "The 22,000-homes finding is attributed to an unqualified 'the Auditor-General'. Beckley's extract (CTH-0210) says 'In Victoria it's about 3 per cent. The Auditor-General here has found that we would need another 22,000 homes by 2036 just to hold that', and the reviewed label for that record is ag 'Another jurisdiction'. The gist drops 'here' and puts this right after the ANAO's HAFF report and Lawson's 'giving the Auditor-General evidence', which was the ANAO. In a Commonwealth gist, readers will take it as the ANAO's finding. 'Senator Pocock' is also ambiguous, because Senator David Pocock appears in these records too; the speaker here is Senator Barbara Pocock.",
+   "fix": "Economics References Committee hearing on social housing. Senator Barbara Pocock said the ANAO's Housing Australia Future Fund report lacked full lifetime-cost analysis; an RMIT academic described giving the Auditor-General evidence; a community housing witness said Victoria's Auditor-General found another 22,000 homes were needed by 2036 to hold social housing's share."
+  },
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0458",
+   "severity": "minor",
+   "problem": "Calling the 8.3 per cent joint estimate 'broader' is the writer's own comparison. Schafer (CTH-0459) said only 'That's not just fraud. That is other matters that kind of go against the intent or don't align with the scheme's properties.' No extract says it covers more than the ANAO's estimate, which the gist itself describes as fraud or noncompliance (France: 'non-compliant, fraudulent').",
+   "fix": "JCPAA Inquiry into the administration of the National Disability Insurance Scheme, which the chair said follows Auditor-General reports. The chair and a member cited the ANAO's six to 10 per cent fraud or noncompliance estimate; a departmental official cited a joint 8.3 per cent integrity leakage estimate, 'not just fraud'."
+  },
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0192",
+   "severity": "minor",
+   "problem": "The gist spells out 'Housing Australia Future Fund', but none of this debate's three extracts (CTH-0192, CTH-0193, CTH-0194, 20 November 2026) uses that name. They all say only 'HAFF' ('the ANAO report into the HAFF'). The expansion is correct, but it came from memory or from other records (the 10 November hearing, Housing Australia estimates), which the rulebook forbids. The rest of the gist matches the extracts.",
+   "fix": "Economics References Committee hearing on social housing. Senator Pocock cited the ANAO's HAFF audit on Treasury engaging Paxon Group and average support of approximately $770,000 per dwelling over 25 years; a community housing witness referred to ANAO calculations; a Treasury official said government would consider the audit."
+  },
+  {
+   "code": "CTH",
+   "where": "thread: NDIS fraud controls, integrity bills and inquiries",
+   "severity": "minor",
+   "problem": "The thread now covers inquiries and the ANAO's safeguards commission audit, yet three Commonwealth records on exactly that subject are in no thread. CTH-0146: Senator Liddle, on the NDIS joint committee report, cited the ANAO finding that the Quality and Safeguards Commission was only partly effective. CTH-0183: Senator Steele-John cited the National Audit Office report on the commission. CTH-0015: the JCPAA chair said that, with the Auditor-General's office's help, the committee saw areas for governance improvement at the NDIA and the commission.",
+   "fix": {
+    "add": [
+     "CTH-0015",
+     "CTH-0146",
+     "CTH-0183"
+    ]
+   }
+  },
+  {
+   "code": "CTH",
+   "where": "thread: Defence major projects and procurement audits",
+   "severity": "minor",
+   "problem": "The note names the infantry fighting vehicle and Collins class audits, but three records on them are in no thread. CTH-0133: the Speaker presented report No. 26 of 2025-26 on the infantry fighting vehicle procurement. CTH-0105: the Speaker presented report No. 33 on the Collins class life of type extension, together with the FOI report. CTH-0092: Allegra Spender said the recent ANAO report on the Collins class extension was 'scathing'. The suicide prevention thread already includes the presentation of its report (CTH-0154).",
+   "fix": {
+    "add": [
+     "CTH-0092",
+     "CTH-0105",
+     "CTH-0133"
+    ]
+   }
+  },
+  {
+   "code": "CTH",
+   "where": "thread: ANAO funding and audit capacity",
+   "severity": "minor",
+   "problem": "The note says 'Government members' listed increased ANAO funding. Only two of the five records are from a member (Albanese, CTH-0037 and CTH-0160); three are from senators (O'Neill CTH-0076, Whiteaker CTH-0088, Farrell CTH-0155). Because the second clause then lists 'members, senators' separately, the note reads as if only House members said it. The fix below is 28 words.",
+   "fix": {
+    "note": "Government members and senators listed increased ANAO funding among integrity and transparency measures; the JCPAA, parliamentarians and witnesses discussed the ANAO's base funding, resourcing and number of audits."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1005 @@
+{
+ "jur": "WA",
+ "items": {
+  "WA-0001": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0002": {
+   "s": "support",
+   "about": "general",
+   "why": "Praises the Auditor General's important work bringing transparency to Western Australians"
+  },
+  "WA-0003": {
+   "s": "support",
+   "about": "independence",
+   "why": "Opposes bill weakening Auditor General transparency; praises the office's important work"
+  },
+  "WA-0004": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0005": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0006": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0007": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0008": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0009": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0010": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0011": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0012": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0013": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0014": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0015": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0016": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0017": {
+   "s": "support",
+   "about": "independence",
+   "why": "Motion condemns the government for legislation undermining the Auditor General's independence"
+  },
+  "WA-0018": {
+   "s": "support",
+   "about": "independence",
+   "why": "Praises the Auditor General's transparency role and opposes proclaiming the bill changing the Auditor General Act"
+  },
+  "WA-0019": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0020": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0021": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0022": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0023": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0024": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0025": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0026": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0027": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0028": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0029": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0030": {
+   "s": "support",
+   "about": "general",
+   "why": "Praises the Auditor General as very good and hardworking"
+  },
+  "WA-0031": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0032": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0033": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0034": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0035": {
+   "s": "support",
+   "about": "powers",
+   "why": "Condemns government for shaving off the Auditor General's accountability and transparency powers"
+  },
+  "WA-0036": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0037": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0038": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0039": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0040": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0041": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0042": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0043": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0044": {
+   "s": "support",
+   "about": "conduct",
+   "why": "Committee notes the Auditor General's concerted effort consulting local governments and informing Parliament"
+  },
+  "WA-0045": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0046": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0047": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0048": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0049": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0050": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0051": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0052": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0053": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0054": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0055": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0056": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0057": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0058": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0059": {
+   "s": "support",
+   "about": "findings",
+   "why": "Minister calls the Auditor General's report really important and welcomes its feedback"
+  },
+  "WA-0060": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0061": {
+   "s": "support",
+   "about": "general",
+   "why": "Thanks the Auditor General for an amazing job ensuring transparency"
+  },
+  "WA-0062": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0063": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0064": {
+   "s": "support",
+   "about": "findings",
+   "why": "Relies on the independent Auditor General's repeated endorsement of non-disclosure practice as authority"
+  },
+  "WA-0065": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0066": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0067": {
+   "s": "support",
+   "about": "findings",
+   "why": "Minister welcomes the Auditor General's report as useful, important feedback"
+  },
+  "WA-0068": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0069": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0070": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0071": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0072": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0073": {
+   "s": "support",
+   "about": "powers",
+   "why": "Condemns government refusing information the Auditor General requested; urges reading its important reports"
+  },
+  "WA-0074": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0075": {
+   "s": "support",
+   "about": "resources",
+   "why": "Praises the office's amazing work and cites doubled Auditor General funding"
+  },
+  "WA-0076": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0077": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0078": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0079": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0080": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0081": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0082": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0083": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0084": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0085": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0086": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0087": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0088": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0089": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0090": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0091": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0092": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0093": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0094": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0095": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0096": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0097": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0098": {
+   "s": "support",
+   "about": "findings",
+   "why": "Says the Auditor General quite properly scrutinised misused funds"
+  },
+  "WA-0099": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0100": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0101": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0102": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0103": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0104": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0105": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0106": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0107": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0108": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0109": {
+   "s": "support",
+   "about": "independence",
+   "why": "Says unproclaimed Auditor General amendments leave the scrutiny officer in legislative ambiguity"
+  },
+  "WA-0110": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0111": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0112": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0113": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0114": {
+   "s": "support",
+   "about": "independence",
+   "why": "Condemns government for blocking the Auditor General's access to documents and gagging the office"
+  },
+  "WA-0115": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0116": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0117": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0118": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0119": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0120": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0121": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0122": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0123": {
+   "s": "support",
+   "about": "general",
+   "why": "Calls the Auditor General's child safety audit important work"
+  },
+  "WA-0124": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0125": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0126": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0127": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0128": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0129": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0130": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0131": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0132": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0133": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0134": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0135": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0136": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0137": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0138": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0139": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0140": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0141": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0142": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0143": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0144": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0145": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0146": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0147": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0148": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0149": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0150": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0151": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0152": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0153": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0154": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0155": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0156": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0157": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0158": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0159": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0160": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0161": {
+   "s": "support",
+   "about": "resources",
+   "why": "Cites doubled Auditor General funding as ensuring robust independent scrutiny"
+  },
+  "WA-0162": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0163": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0164": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0165": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0166": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0167": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0168": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0169": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0170": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0171": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0172": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0173": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0174": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0175": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0176": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0177": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0178": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0179": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0180": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0181": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0182": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0183": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0184": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0185": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0186": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0187": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0188": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0189": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0190": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0191": {
+   "s": "support",
+   "about": "independence",
+   "why": "Presents the Auditor-General's single non-renewable term as the model for ensuring independence"
+  },
+  "WA-0192": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0193": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0194": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0195": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0196": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0197": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0198": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "WA-0199": {
+   "s": "support",
+   "about": "independence",
+   "why": "Minister cites independent scrutiny by the Auditor-General as part of the accountability arrangements"
+  },
+  "WA-0200": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  }
+ }
+}

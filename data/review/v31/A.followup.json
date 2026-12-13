@@ -1,0 +1,38 @@
+{
+ "reviewed": 3,
+ "findings": [
+  {
+   "id": "CTH-0317",
+   "field": "stance",
+   "severity": "label",
+   "problem": "The note doesn't say which office: the extract says \"in Western Australia, we're mandated to have our audit done by the Auditor General\", and at a Commonwealth hearing an unnamed Auditor General reads as the ANAO. Found after the review, in a check that every attack or support note names its target.",
+   "fix": {
+    "s": "attack",
+    "about": "conduct",
+    "why": "Says WA's mandated Auditor General audits cost more than elsewhere and leave councils at its whim"
+   }
+  },
+  {
+   "id": "CTH-0318",
+   "field": "stance",
+   "severity": "label",
+   "problem": "The note doesn't say which office: the witness, from the Shire of Narembeen in WA, agrees with the previous WA witness about the state Auditor General taking over council audits; unnamed, it reads as the ANAO. Found after the review, in a check that every attack or support note names its target.",
+   "fix": {
+    "s": "attack",
+    "about": "powers",
+    "why": "Says compliance and audit costs rose sharply since WA's Auditor General took over council audits"
+   }
+  },
+  {
+   "id": "CTH-0463",
+   "field": "stance",
+   "severity": "label",
+   "problem": "The note doesn't say which office: the extract says the audit was \"taken over by the state government, under the Audit Office\" and compares the council with Sydney's; unnamed, it reads as the ANAO. Found after the review, in a check that every attack or support note names its target.",
+   "fix": {
+    "s": "attack",
+    "about": "general",
+    "why": "Complains audit costs rose from $20,000 to $140,000 under the NSW Audit Office, burdening small councils"
+   }
+  }
+ ]
+}

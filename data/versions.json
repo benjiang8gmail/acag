@@ -1,0 +1,206 @@
+{
+ "versions": [
+  {
+   "version": "3.1",
+   "date": "2026-12-10",
+   "title": "Commonwealth committee Hansard",
+   "compareWith": "3.0",
+   "changes": [
+    "Commonwealth committee Hansard is added for the whole period: Senate estimates and the public hearings of Senate, joint and House committees, including the Joint Committee of Public Accounts and Audit (JCPAA). ParlInfo listed 609 hearings from 1 November 2025 to 30 November 2026, and every page of their transcripts was read (3,857 pages). 138 hearings mention an Auditor-General or audit office, which gives 443 contributions and 1,371 mentions.",
+    "Senate estimates account for 217 of the new contributions and 682 mentions, joint committees for 112 and 393, Senate committees for 71 and 233, and House committees for 43 and 63. The JCPAA’s 9 hearings give 69 contributions and 311 mentions.",
+    "Witnesses count as well as senators and members, as in the WA, SA and Tasmanian estimates records: 258 of the new contributions are from public servants, ANAO officers and others giving evidence, shown with their role where a member’s seat would be. 33 are from ANAO officers. Chairs appear as “The Chair (Senator …)”, like the presiding officers in the chambers.",
+    "A contribution is one person’s words under one inquiry, or under one agency at estimates, on one hearing day. Mentions in headings, lists of witnesses and lists of officials in attendance at estimates are not counted (123 of them). Where ParlInfo files one agency’s evidence under the previous agency’s heading, the heading inside the transcript is followed, so the ANAO’s appearance at estimates on 26 May 2026 is listed under the ANAO, not the Governor-General’s office.",
+    "The House filter has a new option, Joint committees, and “Member contributions” is now “Contributions”, since witnesses are included. “Sitting days with a mention” is now “Days with a mention”, since committees also hold hearings on days the chambers don’t sit.",
+    "191 of the 443 committee contributions are marked Proof, because ParlInfo still held uncorrected transcripts for those hearings. All 443 committee links were checked against the transcript page they open, and each leads to the page that holds the first mention in its extract; 25 were opened again live.",
+    "Each new contribution has an AI summary, type and policy-area labels, a stance on the office and an impact label, written to the same rulebooks, which gained a section each on committee hearings. On the stance page, the Auditor-General or ANAO staff speaking about their own work are neutral, since the labels measure how others treat the office.",
+    "Independent AI reviewers that didn’t write them checked the summary and labels of the new records against their Hansard extracts. In the 442 records first reviewed they found 80 problems (9 changed the meaning and 10 overstated), and all were fixed. One record split off afterwards, when the ANAO’s 26 May session was given its own heading, was labelled to the same rules.",
+    "The Commonwealth overview and its six issues now take in the committee hearings, and three issues were renamed to match. Existing records keep their numbers, summaries and labels. A second review of the new debate summaries, the Commonwealth overview and issues, and the national summary found 7 more problems (1 changed the meaning: a debate summary didn’t say that a finding came from Victoria’s Auditor-General rather than the ANAO), and all were fixed. A last check after both reviews fixed 4 more: three stance notes now name the state audit office that council witnesses criticised, and a debate summary now says which Senator Pocock spoke.",
+    "Not covered: in-camera hearings, and what committees publish other than Hansard, such as submissions, answers to questions on notice and reports. The states’ and territories’ committee hearings are included only where their Hansard reports them, as for estimates in Tasmania, WA and SA."
+   ]
+  },
+  {
+   "version": "3.0",
+   "date": "2026-12-09",
+   "title": "November 2026 and the Commonwealth Parliament",
+   "compareWith": "2.0",
+   "changes": [
+    "November 2026 is added for every state and territory, so the dashboard now covers 13 months: 1 November 2025 to 30 November 2026. NSW, Queensland, WA, SA, Tasmania and the NT sat in November and add 123 contributions. Victoria did not sit after 24 September, ahead of its November election, and the ACT did not sit in November.",
+    "The Commonwealth Parliament is added for the whole period: the House of Representatives, the Federation Chamber and the Senate. Every sitting day’s transcript was read in full (141 chamber-days), which gives 191 contributions and 350 mentions. It is listed first, ahead of the states and territories.",
+    "Not included for the Commonwealth: Senate estimates and other committee hearings, including the Joint Committee of Public Accounts and Audit. They are published separately as Committee Hansard.",
+    "Most Commonwealth records (171 of 191) are marked Proof, because ParlInfo still held the uncorrected transcript of every sitting day since February 2026. All 191 Commonwealth links were opened, and each lands on the page that holds its extract.",
+    "WA and SA were searched again for the whole period with the version 2 rule, so an audit office named without the words “Auditor-General” now counts in all nine parliaments. South Australia gained 17 mentions that name its Audit Office: 12 in 7 new contributions and 5 in 4 existing ones. Western Australia gained none. Every record already held for both parliaments was found again.",
+    "Existing records keep their numbers, summaries and labels. Each of the 321 new contributions has an AI summary, type and policy-area labels, a stance on the office and an impact label, written to the same rulebooks. Overviews, issues and debate summaries were brought up to date.",
+    "Independent AI reviewers that didn’t write them checked the summary and labels of every new record against its Hansard extract. In the 314 records first added they found 28 problems (3 changed the meaning and 2 overstated), and all were fixed. A second review of the new overviews, issues and debate summaries, and of the South Australian additions, found 17 more (1 changed the meaning and 2 overstated), all fixed.",
+    "The reviews also caught two faults in the data, both fixed. One Queensland speech had been credited to the Speaker instead of the member speaking, because of how the transcript marks a member resuming. A script fault had dropped the letter “s” from the extracts of two South Australian records.",
+    "A separate search of the new records replaced the word “minister” in 7 of them, where the extract doesn’t give the speaker that role.",
+    "Blank months on the heat table for the new data: Victoria and the ACT did not sit in November 2026. The Commonwealth did not sit in December 2025, and its two sitting days in January 2026 hold no mention.",
+    "Not confirmed: when scanned on 9 December 2026, the Tasmanian Parliament’s search had no Legislative Council transcript for 25 or 26 November, and only a short preliminary one for 27 November."
+   ],
+   "stats": {
+    "NSW": {
+     "contributions": 156,
+     "mentions": 306,
+     "office": 84,
+     "fresh": 17
+    },
+    "VIC": {
+     "contributions": 266,
+     "mentions": 586,
+     "office": 99,
+     "fresh": 0
+    },
+    "QLD": {
+     "contributions": 126,
+     "mentions": 300,
+     "office": 73,
+     "fresh": 18
+    },
+    "WA": {
+     "contributions": 200,
+     "mentions": 506,
+     "office": 0,
+     "fresh": 36
+    },
+    "SA": {
+     "contributions": 163,
+     "mentions": 481,
+     "office": 24,
+     "fresh": 32
+    },
+    "TAS": {
+     "contributions": 179,
+     "mentions": 819,
+     "office": 69,
+     "fresh": 26
+    },
+    "ACT": {
+     "contributions": 79,
+     "mentions": 151,
+     "office": 12,
+     "fresh": 0
+    },
+    "NT": {
+     "contributions": 24,
+     "mentions": 102,
+     "office": 0,
+     "fresh": 1
+    },
+    "CTH": {
+     "contributions": 191,
+     "mentions": 350,
+     "office": 211,
+     "fresh": 191
+    }
+   }
+  },
+  {
+   "version": "2.0",
+   "date": "2026-11-04",
+   "title": "Audit offices named now count",
+   "compareWith": "1.0",
+   "changes": [
+    "A mention now also includes an audit office named in full or by abbreviation: “Audit Office” (as in the Audit Office of New South Wales, Queensland Audit Office, Tasmanian Audit Office and ACT Audit Office), VAGO, QAO and ANAO.",
+    "Why: version 1.0 counted only “Auditor-General”. The offices in Victoria, WA, SA and the NT have that phrase in their names, but the offices in NSW, Queensland, Tasmania and the ACT don’t, so their parliaments were under-counted.",
+    "NSW, Victoria, Queensland, Tasmania, the ACT and the NT were re-scanned from the same transcripts. Existing records kept their numbers and every correction from the 1 November review. Only the extra mentions were added.",
+    "Contributions that name only an audit office are new records, with AI summaries and labels like the rest.",
+    "Two ACT sitting days, 28 and 29 October 2026, are now included. Their transcripts were published after the first scan.",
+    "WA and SA were not re-scanned, because their sites refuse scripted reading. Their offices’ names already contain “Auditor-General”.",
+    "An independent AI reviewer that didn’t write the new summaries, labels and sentiment checked every one against its Hansard extract. It found 20 problems (3 changed the meaning and 4 overstated), and all were fixed. One false match, “internal audit office”, was excluded from the count.",
+    "Every blank month on the heat table (29 parliament-months) was checked. In 27 the parliament didn’t sit, confirmed from official sitting calendars, Hansard listings or Hansard searches. NT sat on six days in March 2026 and WA on 14 April 2026: every debate on those days was read in full, and none mentions an Auditor-General or audit office."
+   ],
+   "stats": {
+    "NSW": {
+     "contributions": 139,
+     "mentions": 278,
+     "office": 79,
+     "fresh": 31
+    },
+    "VIC": {
+     "contributions": 266,
+     "mentions": 586,
+     "office": 99,
+     "fresh": 8
+    },
+    "QLD": {
+     "contributions": 108,
+     "mentions": 245,
+     "office": 72,
+     "fresh": 29
+    },
+    "WA": {
+     "contributions": 164,
+     "mentions": 426,
+     "office": 0,
+     "fresh": 0
+    },
+    "SA": {
+     "contributions": 131,
+     "mentions": 347,
+     "office": 0,
+     "fresh": 0
+    },
+    "TAS": {
+     "contributions": 153,
+     "mentions": 681,
+     "office": 51,
+     "fresh": 6
+    },
+    "ACT": {
+     "contributions": 79,
+     "mentions": 151,
+     "office": 12,
+     "fresh": 12
+    },
+    "NT": {
+     "contributions": 23,
+     "mentions": 100,
+     "office": 0,
+     "fresh": 0
+    }
+   }
+  },
+  {
+   "version": "1.0",
+   "date": "2026-11-01",
+   "title": "First release",
+   "changes": [
+    "Every mention of “Auditor-General” in the Hansard of the eight state and territory parliaments, 1 November 2025 to 31 October 2026, summarised and linked to the original record.",
+    "An independent review on 1 November 2026 removed 8 records and corrected 19 summaries and 21 speakers before release."
+   ],
+   "stats": {
+    "NSW": {
+     "contributions": 108,
+     "mentions": 199
+    },
+    "VIC": {
+     "contributions": 258,
+     "mentions": 487
+    },
+    "QLD": {
+     "contributions": 79,
+     "mentions": 173
+    },
+    "WA": {
+     "contributions": 164,
+     "mentions": 426
+    },
+    "SA": {
+     "contributions": 131,
+     "mentions": 347
+    },
+    "TAS": {
+     "contributions": 147,
+     "mentions": 630
+    },
+    "ACT": {
+     "contributions": 67,
+     "mentions": 125
+    },
+    "NT": {
+     "contributions": 23,
+     "mentions": 100
+    }
+   }
+  }
+ ]
+}

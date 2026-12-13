@@ -1,11 +1,12 @@
 // Turns the text of a daily Hansard PDF into speaker-and-topic attributed mention records.
-const { clean, excerpt, countMentions, hasMention, MENTION } = require('./common');
+const { clean, excerpt, countMentions, countAG, hasMention, MENTION } = require('./common');
 
 const norm = (s) => String(s).toUpperCase().replace(/[^A-Z0-9]/g, '');
 
 // Speaker turn openers, e.g. "Mr BLEIJIE:", "Ms PUGH (Mount Ommaney—ALP) (3.57 pm):", "Hon. RM BATES (...) (2.23 pm):",
 // "MS BERRY(Ginninderra—Deputy Chief Minister) (11.12):", "Madam DEPUTY SPEAKER (Mrs Gerber):", "Mr BURGOYNE (Lands)(in reply):".
-const SPEAKER = /^((?:Hon\.?\s+)?(?:Mr|Ms|Mrs|Miss|Dr|MR|MS|MRS|MISS|DR|Madam|MADAM|Mister|THE|The)\.?\s+(?:[A-Z]{1,4}\s+)?(?:(?:de|van|von|di|del)\s+)?(?:Mc|Mac)?[A-Z][A-Z'\u2019\-]+(?:\s+(?:Mc|Mac)?[A-Z][A-Z'\u2019\-]+){0,3}|Hon\.?\s+(?:[A-Z]{1,4}\s+)?(?:(?:de|van|von|di|del)\s+)?(?:Mc|Mac)?[A-Z][A-Z'\u2019\-]+|[A-Z]\s+[A-Z][A-Z'\u2019\-]{2,})\s*((?:\([^()]*(?:\([^()]*\)[^()]*)*\)\s*)*):(?=\s|$)/;
+// A member carrying on after an interruption can have a dash straight after the colon: "Mr MANDER:—and the ...".
+const SPEAKER = /^((?:Hon\.?\s+)?(?:Mr|Ms|Mrs|Miss|Dr|MR|MS|MRS|MISS|DR|Madam|MADAM|Mister|THE|The)\.?\s+(?:[A-Z]{1,4}\s+)?(?:(?:de|van|von|di|del)\s+)?(?:Mc|Mac)?[A-Z][A-Z'\u2019\-]+(?:\s+(?:Mc|Mac)?[A-Z][A-Z'\u2019\-]+){0,3}|Hon\.?\s+(?:[A-Z]{1,4}\s+)?(?:(?:de|van|von|di|del)\s+)?(?:Mc|Mac)?[A-Z][A-Z'\u2019\-]+|[A-Z]\s+[A-Z][A-Z'\u2019\-]{2,})\s*((?:\([^()]*(?:\([^()]*\)[^()]*)*\)\s*)*):(?=\s|$|[\u2014\u2013])/;
 
 function parseSpeaker(line) {
   const m = line.match(SPEAKER);
@@ -117,7 +118,9 @@ function extract(lines, linePage, opts) {
       turnStart = i;
     }
     const wrapped = /auditors?[\s-]*$/i.test(line.trim()) && /^\s*-?\s*generals?\b/i.test(lines[i + 1] || '');
-    const count = countMentions(line) + (wrapped ? 1 : 0);
+    const officeWrap = /\baudit$/i.test(line.trim()) && /^\s*office\b/i.test(lines[i + 1] || '');
+    const count = countMentions(line) + (wrapped ? 1 : 0) + (officeWrap ? 1 : 0);
+    const ag = countAG(line) + (wrapped ? 1 : 0);
     if (!count) continue;
     const topic = opts.topicAt(i);
     const key = `${topic.title}|${speaker ? speakerKey(speaker.name) : ''}`;
@@ -131,6 +134,7 @@ function extract(lines, linePage, opts) {
         page: linePage[i],
         printed: opts.printedAt ? opts.printedAt(i) : null,
         mentions: 0,
+        ag: 0,
         parts: [],
       });
     }
@@ -138,6 +142,7 @@ function extract(lines, linePage, opts) {
     if (!g.electorate && speaker && speaker.electorate) g.electorate = speaker.electorate;
     if (!g.party && speaker && speaker.party) g.party = speaker.party;
     g.mentions += count;
+    g.ag += ag;
     const ctx = [];
     for (let k = Math.max(turnStart, i - 1); k <= Math.min(lines.length - 1, i + 1); k++) {
       if (!lines[k].trim() || (opts.skipLine && opts.skipLine(lines[k], k))) continue;

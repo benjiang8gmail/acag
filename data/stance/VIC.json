@@ -1,0 +1,1335 @@
+{
+ "jur": "VIC",
+ "items": {
+  "VIC-0001": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0002": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0003": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0004": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0005": {
+   "s": "support",
+   "about": "resources",
+   "why": "Criticises governments for systemically underfunding integrity agencies, including the Victorian Auditor-General's Office"
+  },
+  "VIC-0006": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0007": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0008": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0009": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0010": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0011": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0012": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0013": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0014": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0015": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0016": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0017": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0018": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0019": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0020": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0021": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0022": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0023": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0024": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0025": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0026": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0261": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0027": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0262": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0028": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0029": {
+   "s": "support",
+   "about": "powers",
+   "why": "Condemns the department for refusing to give the Auditor-General modelling on winter blackout risks"
+  },
+  "VIC-0030": {
+   "s": "support",
+   "about": "independence",
+   "why": "Says the Auditor-General gives independent assurance; urges respect and implementing recommendations"
+  },
+  "VIC-0031": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0032": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0033": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0034": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0035": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0036": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0037": {
+   "s": "support",
+   "about": "general",
+   "why": "Praises the Auditor-General's important role in putting light on government finances"
+  },
+  "VIC-0038": {
+   "s": "support",
+   "about": "findings",
+   "why": "Condemns government for seeking to undermine the Auditor-General's independent findings"
+  },
+  "VIC-0039": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0040": {
+   "s": "support",
+   "about": "general",
+   "why": "Stresses the importance of the Auditor-General's work and that a Premier once sought to sack it"
+  },
+  "VIC-0041": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0042": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0263": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0264": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0043": {
+   "s": "support",
+   "about": "independence",
+   "why": "Emphasises the Auditor-General's independence against a politically biased opposition motion"
+  },
+  "VIC-0044": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0045": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0046": {
+   "s": "support",
+   "about": "general",
+   "why": "Appreciates the important role and thorough work of the Auditor-General's office"
+  },
+  "VIC-0047": {
+   "s": "support",
+   "about": "findings",
+   "why": "Says the Auditor-General's Suburban Rail Loop findings must not simply be acknowledged and set aside"
+  },
+  "VIC-0048": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0049": {
+   "s": "support",
+   "about": "findings",
+   "why": "Praises a thorough, independent investigation by an independent officer with expansive powers"
+  },
+  "VIC-0050": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0051": {
+   "s": "support",
+   "about": "independence",
+   "why": "Grateful for the work of VAGO as independent auditor of government spending"
+  },
+  "VIC-0052": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0053": {
+   "s": "support",
+   "about": "independence",
+   "why": "Says Auditor-General is independent, reports should be respected, and does not write to suit politicians"
+  },
+  "VIC-0054": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0055": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0056": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0057": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0058": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0059": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0060": {
+   "s": "support",
+   "about": "powers",
+   "why": "Cites the Kennett government's attempts to alter the Auditor-General's powers as harmful marginalisation"
+  },
+  "VIC-0061": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0062": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0063": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0064": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0265": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0065": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0066": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0067": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0068": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0069": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0070": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0071": {
+   "s": "support",
+   "about": "general",
+   "why": "Thanks the Auditor-General for the important work performed"
+  },
+  "VIC-0072": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0073": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0074": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0075": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0076": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0266": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0077": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0078": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0079": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0080": {
+   "s": "support",
+   "about": "resources",
+   "why": "Says government refuses integrity agencies, including the Auditor-General, the resources they need"
+  },
+  "VIC-0081": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0082": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0083": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0084": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0085": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0086": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Deputy Premier insists fare changes were communicated, contradicting the Auditor-General’s finding"
+  },
+  "VIC-0087": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0088": {
+   "s": "support",
+   "about": "findings",
+   "why": "Praises the Auditor-General for doing a very good job exposing the project"
+  },
+  "VIC-0089": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0090": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0091": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0092": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0093": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0094": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0095": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0096": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0097": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0098": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0099": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0100": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0101": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0102": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0103": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0104": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0105": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0106": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0107": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0108": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0109": {
+   "s": "support",
+   "about": "findings",
+   "why": "Motion praises VAGO's biodiversity audit as a thorough assessment of the government's response"
+  },
+  "VIC-0110": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0111": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0112": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0113": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0114": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0115": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0116": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0117": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0118": {
+   "s": "support",
+   "about": "general",
+   "why": "Thanks the Auditor-General for their work and report"
+  },
+  "VIC-0119": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0120": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0121": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0122": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0123": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0124": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0125": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0126": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0127": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0128": {
+   "s": "support",
+   "about": "general",
+   "why": "Emphatic thanks to the Auditor-General and staff for transparency and accountability work"
+  },
+  "VIC-0129": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0130": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0131": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0132": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0133": {
+   "s": "support",
+   "about": "resources",
+   "why": "Backs the Auditor-General's joint call for more funding; criticises government for refusing resources"
+  },
+  "VIC-0134": {
+   "s": "support",
+   "about": "resources",
+   "why": "Says the Auditor-General's funding rise is little more than indexation despite its importance"
+  },
+  "VIC-0135": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0136": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0137": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0138": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0139": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0140": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0141": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0142": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0143": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0144": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0145": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0146": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0147": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0148": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0149": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0150": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0151": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0152": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0153": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0154": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0155": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0156": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0157": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0158": {
+   "s": "support",
+   "about": "independence",
+   "why": "Premier objects to opposition attacking the Auditor-General over budget sign-off"
+  },
+  "VIC-0159": {
+   "s": "support",
+   "about": "findings",
+   "why": "Criticises the government for not listening to VAGO's 2017 advice on proactive road maintenance"
+  },
+  "VIC-0160": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0161": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0162": {
+   "s": "support",
+   "about": "general",
+   "why": "Thanks the Auditor-General for diligent work and defends its performance-audit role"
+  },
+  "VIC-0163": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0164": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0165": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0166": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0169": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0167": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0168": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0170": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0171": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0172": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0173": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0174": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0175": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0176": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0177": {
+   "s": "support",
+   "about": "independence",
+   "why": "Stresses the Auditor-General is an independent officer who tables reports as it sees fit"
+  },
+  "VIC-0178": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0179": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0180": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0181": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0183": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0184": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0185": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0186": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0187": {
+   "s": "support",
+   "about": "general",
+   "why": "Expresses deepest respect for VAGO"
+  },
+  "VIC-0188": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0189": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0190": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0191": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0192": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0193": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0194": {
+   "s": "support",
+   "about": "findings",
+   "why": "Praises the Auditor-General's whistleblowing on offshore wind targets as doing Parliament a favour"
+  },
+  "VIC-0195": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0196": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0197": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0198": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0199": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0200": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0201": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0202": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0203": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0204": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0205": {
+   "s": "support",
+   "about": "general",
+   "why": "Praises fantastic work by the Auditor-General's office"
+  },
+  "VIC-0206": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0207": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0208": {
+   "s": "support",
+   "about": "resources",
+   "why": "Says integrity agencies including VAGO are starved of funds and need financial independence"
+  },
+  "VIC-0209": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0210": {
+   "s": "support",
+   "about": "resources",
+   "why": "Presses the Treasurer to adopt integrity agencies' transparent funding model, including VAGO's budget bids"
+  },
+  "VIC-0211": {
+   "s": "support",
+   "about": "resources",
+   "why": "Says integrity agencies, including the Auditor-General, lack the money and powers they need"
+  },
+  "VIC-0212": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0213": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0214": {
+   "s": "support",
+   "about": "independence",
+   "why": "Condemns Premier for gaslighting the independent Auditor-General's office over report timing"
+  },
+  "VIC-0215": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0216": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0217": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0218": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0219": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0220": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0221": {
+   "s": "support",
+   "about": "independence",
+   "why": "Criticises Premier for dismissing Auditor-General statements as misinformation; urges respect for integrity agencies"
+  },
+  "VIC-0222": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0267": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0224": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0225": {
+   "s": "support",
+   "about": "independence",
+   "why": "Condemns Premier for blaming the independent umpire, the Auditor-General, for report delays"
+  },
+  "VIC-0226": {
+   "s": "support",
+   "about": "independence",
+   "why": "Condemns Premier for throwing the Auditor-General under a bus over report delays"
+  },
+  "VIC-0227": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0228": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0229": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0230": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0231": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0232": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0233": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0234": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0235": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0236": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0237": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0238": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0239": {
+   "s": "support",
+   "about": "findings",
+   "why": "Attacks the government for repeatedly ignoring the Auditor-General's important transparency recommendations"
+  },
+  "VIC-0268": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0240": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0241": {
+   "s": "support",
+   "about": "general",
+   "why": "Argues the Auditor-General's importance means its reports should be formally read in"
+  },
+  "VIC-0242": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0243": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0244": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0245": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0246": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0247": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0248": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0249": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0250": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0251": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0252": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0253": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0254": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0255": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0256": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0257": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0258": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0259": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "VIC-0260": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  }
+ }
+}

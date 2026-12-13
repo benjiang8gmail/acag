@@ -1,0 +1,29 @@
+{
+ "SA": {
+  "existing": 156,
+  "rescanned": 163,
+  "matched": 156,
+  "officeMentionsAdded": 5,
+  "recordsExtended": [
+   "SA-0123 +1",
+   "SA-0080 +2",
+   "SA-0028 +1",
+   "SA-0036 +1"
+  ],
+  "newRecords": 7,
+  "newMentions": 12,
+  "unmatchedRescanned": [],
+  "unmatchedExisting": []
+ },
+ "WA": {
+  "existing": 200,
+  "rescanned": 200,
+  "matched": 200,
+  "officeMentionsAdded": 0,
+  "recordsExtended": [],
+  "newRecords": 0,
+  "newMentions": 0,
+  "unmatchedRescanned": [],
+  "unmatchedExisting": []
+ }
+}

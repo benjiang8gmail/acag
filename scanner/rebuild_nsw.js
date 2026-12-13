@@ -2,7 +2,7 @@
 // Use it when the Parliament's API has asked you to slow down (HTTP 429). scan_nsw.js must have run once to fill the cache.
 const fs = require('fs');
 const path = require('path');
-const { RAW, CACHE, WINDOW, pdfPages, stripTags, clean, excerpt, countMentions, hasMention, decodeEntities } = require('./common');
+const { RAW, CACHE, WINDOW, pdfPages, stripTags, clean, excerpt, countMentions, countAG, hasMention, decodeEntities } = require('./common');
 
 const SITE = 'https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-full-details';
 
@@ -63,6 +63,17 @@ for (const r of old) {
   const toc = (r.url.match(/[?&]id=([^&]+)/) || [])[1];
   dayInfo[`${r.date}|${r.chamber}`] = { toc, pdf: r.pdf };
 }
+// Days with no earlier record take their details from the cached day listings.
+const API_PDF = 'https://api.parliament.nsw.gov.au/api/hansard/search/daily/pdf/';
+const byDateDir = path.join(CACHE, 'nsw_bydate');
+if (fs.existsSync(byDateDir)) {
+  for (const f of fs.readdirSync(byDateDir)) {
+    for (const h of JSON.parse(fs.readFileSync(path.join(byDateDir, f), 'utf8')).data || []) {
+      const k = `${f.replace('.json', '')}|${h.HouseName}`;
+      if (!dayInfo[k] && h.TableOfContentsDocId) dayInfo[k] = { toc: h.TableOfContentsDocId, pdf: h.PdfDocumentId ? API_PDF + h.PdfDocumentId : null };
+    }
+  }
+}
 
 const dir = path.join(CACHE, 'nsw_frag');
 const records = [];
@@ -93,6 +104,7 @@ for (const f of fs.readdirSync(dir)) {
       speaker: s.name || null,
       electorate: p.electorates[s.name] || null,
       mentions: countMentions(text),
+      ag: countAG(text),
       passage: excerpt(text),
       url: info.toc ? `${SITE}?id=${info.toc}&section=${id}` : null,
       pdf: info.pdf || null,

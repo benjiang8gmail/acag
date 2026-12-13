@@ -1,0 +1,900 @@
+{
+ "jur": "TAS",
+ "items": {
+  "TAS-0001": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Minister dismisses the Auditor-General's Homes Tasmania report as a mere snapshot"
+  },
+  "TAS-0002": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0003": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0004": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0005": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0006": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0007": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0008": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Treasurer calls the Auditor-General's TT-Line observations unhelpful and relies on the board's solvency view"
+  },
+  "TAS-0009": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0010": {
+   "s": "support",
+   "about": "conduct",
+   "why": "Describes the Auditor-General as measured to stress the seriousness of the governance findings"
+  },
+  "TAS-0011": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0012": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0013": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Calls the Auditor-General's 'trading insolvent' description of a government business inflammatory language"
+  },
+  "TAS-0014": {
+   "s": "support",
+   "about": "general",
+   "why": "Praises the Auditor-General's analysis as frank, fearless and not pulling punches"
+  },
+  "TAS-0015": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0016": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0017": {
+   "s": "support",
+   "about": "findings",
+   "why": "Says the Auditor-General's report must be taken notice of"
+  },
+  "TAS-0018": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0153": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0019": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0020": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0021": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0022": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0023": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0024": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0025": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0026": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0027": {
+   "s": "support",
+   "about": "general",
+   "why": "Calls the Auditor-General a very important position whose concern deserves weight"
+  },
+  "TAS-0028": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0029": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0030": {
+   "s": "support",
+   "about": "general",
+   "why": "Says Tasmania respects its Auditor-General and the office, contrasting with Victorian attacks"
+  },
+  "TAS-0031": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0032": {
+   "s": "support",
+   "about": "general",
+   "why": "Says the Auditor-General's presentations are always worth attending and hearing"
+  },
+  "TAS-0033": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0034": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0035": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0036": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0037": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0154": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0038": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0039": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0040": {
+   "s": "support",
+   "about": "general",
+   "why": "Thanks the Auditor-General and team for important report work"
+  },
+  "TAS-0041": {
+   "s": "support",
+   "about": "general",
+   "why": "Thanks the audit team and calls the reports critical reading"
+  },
+  "TAS-0042": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0043": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0044": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0045": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0046": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0047": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0048": {
+   "s": "support",
+   "about": "findings",
+   "why": "Says the Auditor-General's findings should not be ignored and deficiencies must be fixed"
+  },
+  "TAS-0049": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0051": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0052": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0054": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0055": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0056": {
+   "s": "attack",
+   "about": "resources",
+   "why": "Downplays funding complaints by pointing to 30 per cent staffing growth in the office"
+  },
+  "TAS-0057": {
+   "s": "support",
+   "about": "resources",
+   "why": "Condemns the cut to the Auditor-General's funding despite the office's request for more"
+  },
+  "TAS-0058": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0059": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0060": {
+   "s": "support",
+   "about": "resources",
+   "why": "Criticises funding that covers only three of six promised performance audits"
+  },
+  "TAS-0061": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0062": {
+   "s": "support",
+   "about": "resources",
+   "why": "Says the Auditor-General does good work and needs much better funding"
+  },
+  "TAS-0063": {
+   "s": "support",
+   "about": "resources",
+   "why": "Notes the Auditor-General lacks money even for three audits"
+  },
+  "TAS-0064": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0065": {
+   "s": "support",
+   "about": "general",
+   "why": "Praises the Auditor-General as direct, clear and precise, and criticises the budget cut"
+  },
+  "TAS-0155": {
+   "s": "support",
+   "about": "resources",
+   "why": "Condemns the $300,000 cut and calls the audit office important and independent"
+  },
+  "TAS-0066": {
+   "s": "support",
+   "about": "findings",
+   "why": "Argues the bailout proves the Auditor-General was right on insolvency"
+  },
+  "TAS-0067": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Minister counters the Auditor-General's TT-Line insolvency opinion by pointing to the board's contrary view"
+  },
+  "TAS-0068": {
+   "s": "support",
+   "about": "findings",
+   "why": "Says the bailout vindicates the Auditor-General's insolvency determination"
+  },
+  "TAS-0069": {
+   "s": "support",
+   "about": "findings",
+   "why": "Criticises the Premier and Treasurer for dismissing the Auditor-General's opinion without explanation"
+  },
+  "TAS-0070": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Treasurer disagrees with the Auditor-General's insolvency pronouncement and calls the solvency issue nonsense"
+  },
+  "TAS-0071": {
+   "s": "support",
+   "about": "findings",
+   "why": "Says the Auditor-General deserves an apology and the finding was reasonable"
+  },
+  "TAS-0072": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Says solvency is not for the Auditor-General and ASIC is not taking the commentary seriously"
+  },
+  "TAS-0073": {
+   "s": "support",
+   "about": "findings",
+   "why": "Criticises the Premier for disagreeing with the Auditor-General's expert opinion that TT-Line is insolvent"
+  },
+  "TAS-0074": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0075": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0076": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0077": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0078": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0079": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0080": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0081": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0082": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0083": {
+   "s": "support",
+   "about": "independence",
+   "why": "Presents the Auditor-General as more independent than a parliamentary committee"
+  },
+  "TAS-0084": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0085": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0086": {
+   "s": "support",
+   "about": "resources",
+   "why": "Calls for adequate funding of the Auditor-General and other integrity bodies"
+  },
+  "TAS-0087": {
+   "s": "support",
+   "about": "independence",
+   "why": "Says the Auditor-General is the independent watchdog and not just another opinion"
+  },
+  "TAS-0088": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0089": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0156": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0090": {
+   "s": "support",
+   "about": "resources",
+   "why": "Says the Auditor-General and other statutory bodies are underfunded"
+  },
+  "TAS-0091": {
+   "s": "support",
+   "about": "findings",
+   "why": "Criticises the Premier for dismissing the Auditor-General's finding on TT-Line"
+  },
+  "TAS-0092": {
+   "s": "support",
+   "about": "resources",
+   "why": "Says audit funding is lowest in Australasia and more would save money"
+  },
+  "TAS-0093": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0094": {
+   "s": "support",
+   "about": "findings",
+   "why": "Calls the Premier disrespectful for dismissing the Auditor-General's view as opinion"
+  },
+  "TAS-0095": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0096": {
+   "s": "support",
+   "about": "findings",
+   "why": "Condemns the Premier's insulting dismissal of the Auditor-General as one man's opinion"
+  },
+  "TAS-0097": {
+   "s": "support",
+   "about": "findings",
+   "why": "Calls the Premier's dismissal of the Auditor-General as one man's opinion disrespectful and wrong"
+  },
+  "TAS-0098": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0157": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0099": {
+   "s": "support",
+   "about": "resources",
+   "why": "Says the Auditor-General lacks resources and access, and oversight is not a cost"
+  },
+  "TAS-0100": {
+   "s": "support",
+   "about": "resources",
+   "why": "Argues for more Auditor-General funding, which is lowest in Australia, to find savings"
+  },
+  "TAS-0101": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0102": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0103": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0104": {
+   "s": "support",
+   "about": "general",
+   "why": "Government thanks the Auditor-General's office for thorough, detailed, comprehensive and candid work"
+  },
+  "TAS-0105": {
+   "s": "support",
+   "about": "general",
+   "why": "Thanks the Auditor-General for work shining a light on governance failings"
+  },
+  "TAS-0106": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0107": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0108": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0109": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0110": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Treasurer professes confidence but rejects the Auditor-General’s TT-Line insolvency finding"
+  },
+  "TAS-0111": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0112": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0113": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0114": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0115": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0116": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0117": {
+   "s": "support",
+   "about": "findings",
+   "why": "Criticises the government for ignoring the Auditor-General’s warnings on MAIB’s weakening balance sheet"
+  },
+  "TAS-0118": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0119": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0120": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0121": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0122": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0123": {
+   "s": "support",
+   "about": "findings",
+   "why": "Criticises the Premier's dismissal of the Auditor-General's finding and stresses the role's seriousness"
+  },
+  "TAS-0124": {
+   "s": "support",
+   "about": "findings",
+   "why": "Sarcastically mocks the government's dismissal of the Auditor-General's TT-Line view"
+  },
+  "TAS-0125": {
+   "s": "support",
+   "about": "findings",
+   "why": "Condemns the Premier's cavalier dismissal of the Auditor-General's finding and defends the role"
+  },
+  "TAS-0126": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0127": {
+   "s": "support",
+   "about": "findings",
+   "why": "Says the government ignored the audit office report finding Health’s funding management fundamentally flawed"
+  },
+  "TAS-0158": {
+   "s": "support",
+   "about": "general",
+   "why": "Calls the Audit Office integral to probity, says findings must not be dismissed, notes cuts"
+  },
+  "TAS-0128": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Premier says the Auditor-General is merely entitled to an opinion that the government may reject"
+  },
+  "TAS-0129": {
+   "s": "support",
+   "about": "findings",
+   "why": "Criticises the government for trusting TT-Line over the Auditor-General's expert insolvency opinion"
+  },
+  "TAS-0130": {
+   "s": "support",
+   "about": "independence",
+   "why": "Presents the Auditor-General as an independent expert whose determination should not be dismissed"
+  },
+  "TAS-0131": {
+   "s": "support",
+   "about": "conduct",
+   "why": "Says challenging the integrity of the credible, professional Auditor-General is absurd"
+  },
+  "TAS-0132": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0133": {
+   "s": "support",
+   "about": "conduct",
+   "why": "Says the Auditor-General's opinion is required by law and informed by decades of experience"
+  },
+  "TAS-0134": {
+   "s": "support",
+   "about": "findings",
+   "why": "Says the Auditor-General's advice should be heeded rather than denied"
+  },
+  "TAS-0135": {
+   "s": "support",
+   "about": "independence",
+   "why": "Stresses the independent Auditor-General's insolvency finding as authoritative"
+  },
+  "TAS-0136": {
+   "s": "attack",
+   "about": "findings",
+   "why": "Treats the Auditor-General's insolvency determination as for the Auditor-General to explain, against board advice"
+  },
+  "TAS-0137": {
+   "s": "support",
+   "about": "general",
+   "why": "Says the Auditor-General does a great job and trusts the office over the company"
+  },
+  "TAS-0138": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0139": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0140": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0141": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0142": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0143": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0147": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0148": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0149": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0150": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0151": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0152": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0159": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0160": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0161": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0162": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0163": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0164": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0165": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0166": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0167": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0168": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0169": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0170": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0171": {
+   "s": "support",
+   "about": "general",
+   "why": "Says the Auditor-General is rightfully looking into water management"
+  },
+  "TAS-0172": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0173": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0174": {
+   "s": "support",
+   "about": "findings",
+   "why": "Says members must take the Auditor-General's report, findings and recommendations seriously"
+  },
+  "TAS-0175": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0176": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0177": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0178": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0179": {
+   "s": "support",
+   "about": "general",
+   "why": "Expresses enormous respect for the Auditor-General and calls the work essential to public confidence"
+  },
+  "TAS-0180": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0181": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0182": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0183": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "TAS-0184": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  }
+ }
+}

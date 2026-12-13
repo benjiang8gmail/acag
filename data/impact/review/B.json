@@ -1,0 +1,462 @@
+{
+ "NSW-0003": {
+  "verdict": "agree"
+ },
+ "SA-0111": {
+  "verdict": "agree"
+ },
+ "VIC-0115": {
+  "verdict": "impact",
+  "t": "notyet",
+  "what": "The member says the Auditor-General's update on the government's progress implementing 2021 recommendations is damning, showing a government rudderless on digital service delivery.",
+  "work": "",
+  "quote": "the Victorian Auditor-General has just tabled a report updating progress on the Victorian government’s progress in implementing the recommendations from a 2021 report, and it is damning stuff",
+  "reason": "Calls the follow-up on implementing the 2021 recommendations damning, i.e. the member says they have not been acted on."
+ },
+ "NT-0021": {
+  "verdict": "agree"
+ },
+ "VIC-0137": {
+  "verdict": "agree"
+ },
+ "WA-0063": {
+  "verdict": "agree"
+ },
+ "WA-0066": {
+  "verdict": "agree"
+ },
+ "QLD-0107": {
+  "verdict": "agree"
+ },
+ "VIC-0103": {
+  "verdict": "agree"
+ },
+ "TAS-0010": {
+  "verdict": "agree"
+ },
+ "VIC-0145": {
+  "verdict": "agree"
+ },
+ "SA-0114": {
+  "verdict": "agree"
+ },
+ "QLD-0100": {
+  "verdict": "agree"
+ },
+ "QLD-0020": {
+  "verdict": "agree"
+ },
+ "ACT-0074": {
+  "verdict": "agree"
+ },
+ "VIC-0179": {
+  "verdict": "agree"
+ },
+ "QLD-0061": {
+  "verdict": "agree"
+ },
+ "VIC-0190": {
+  "verdict": "agree"
+ },
+ "ACT-0025": {
+  "verdict": "agree"
+ },
+ "TAS-0040": {
+  "verdict": "agree"
+ },
+ "NT-0019": {
+  "verdict": "agree"
+ },
+ "VIC-0167": {
+  "verdict": "agree"
+ },
+ "TAS-0079": {
+  "verdict": "agree"
+ },
+ "NSW-0029": {
+  "verdict": "agree"
+ },
+ "NSW-0106": {
+  "verdict": "agree"
+ },
+ "ACT-0022": {
+  "verdict": "agree"
+ },
+ "TAS-0139": {
+  "verdict": "agree"
+ },
+ "NSW-0096": {
+  "verdict": "impact",
+  "t": "scrutiny",
+  "what": "The Greens support a Standing Order 52 order for papers on cybersecurity, saying they take their guidance from the Auditor-General's findings.",
+  "work": "Cyber security insights 2025",
+  "quote": "We take our guidance from the Auditor-General's comments. We need the information because planned or in‑progress cyber-uplift programs and budget constraints were the most common reasons provided for not achieving minimum requirements.",
+  "reason": "Supporter of the SO 52 order for papers says what it is for and grounds its scope in the A-G cyber findings, as NSW-0047/0123 were labelled."
+ },
+ "WA-0017": {
+  "verdict": "agree"
+ },
+ "ACT-0061": {
+  "verdict": "agree"
+ },
+ "NT-0005": {
+  "verdict": "agree"
+ },
+ "WA-0055": {
+  "verdict": "agree"
+ },
+ "QLD-0046": {
+  "verdict": "agree"
+ },
+ "VIC-0106": {
+  "verdict": "agree"
+ },
+ "TAS-0140": {
+  "verdict": "agree"
+ },
+ "VIC-0074": {
+  "verdict": "agree"
+ },
+ "VIC-0266": {
+  "verdict": "agree"
+ },
+ "WA-0045": {
+  "verdict": "agree"
+ },
+ "NT-0008": {
+  "verdict": "agree"
+ },
+ "SA-0002": {
+  "verdict": "agree"
+ },
+ "QLD-0063": {
+  "verdict": "agree"
+ },
+ "QLD-0066": {
+  "verdict": "agree"
+ },
+ "WA-0075": {
+  "verdict": "agree"
+ },
+ "ACT-0027": {
+  "verdict": "agree"
+ },
+ "TAS-0039": {
+  "verdict": "agree"
+ },
+ "SA-0026": {
+  "verdict": "impact",
+  "t": "notyet",
+  "what": "The member says the government has not sorted out the road maintenance contract, which the Auditor-General says the department has not managed correctly.",
+  "work": "",
+  "quote": "Auditor-General over the last 4½ years has consistently referred to that contract as saying it has not been managed correctly by the department. It is had 4½ years to sort this stuff out, but the government has chosen not to.",
+  "reason": "Says the problem the A-G has reported for 4.5 years has not been fixed; same pattern as SA-0006 (notyet)."
+ },
+ "TAS-0100": {
+  "verdict": "agree"
+ },
+ "QLD-0104": {
+  "verdict": "agree"
+ },
+ "VIC-0180": {
+  "verdict": "agree"
+ },
+ "VIC-0069": {
+  "verdict": "agree"
+ },
+ "SA-0106": {
+  "verdict": "agree"
+ },
+ "TAS-0001": {
+  "verdict": "agree"
+ },
+ "VIC-0135": {
+  "verdict": "agree"
+ },
+ "NT-0003": {
+  "verdict": "agree"
+ },
+ "WA-0035": {
+  "verdict": "agree"
+ },
+ "NSW-0048": {
+  "verdict": "agree"
+ },
+ "TAS-0133": {
+  "verdict": "agree"
+ },
+ "NT-0018": {
+  "verdict": "agree"
+ },
+ "TAS-0014": {
+  "verdict": "agree"
+ },
+ "VIC-0187": {
+  "verdict": "agree"
+ },
+ "SA-0112": {
+  "verdict": "agree"
+ },
+ "QLD-0070": {
+  "verdict": "impact",
+  "t": "scrutiny",
+  "what": "The Primary Industries and Resources Committee tabled a report examining Auditor-General Report 14: 2023-24, Queensland's regions 2023.",
+  "work": "Auditor-General Report 14: 2023-24—Queensland's regions 2023",
+  "quote": "Primary Industries and Resources Committee: Report No. 14, 58th Parliament—Examination of Auditor-General Report 14: 2023-24—Queensland’s regions 2023",
+  "reason": "Tabled list includes a committee report examining an A-G report, a committee review; TAS tabled PAC follow-ups are labelled scrutiny."
+ },
+ "VIC-0246": {
+  "verdict": "agree"
+ },
+ "QLD-0103": {
+  "verdict": "agree"
+ },
+ "VIC-0088": {
+  "verdict": "agree"
+ },
+ "ACT-0011": {
+  "verdict": "agree"
+ },
+ "VIC-0082": {
+  "verdict": "agree"
+ },
+ "WA-0028": {
+  "verdict": "agree"
+ },
+ "NSW-0082": {
+  "verdict": "agree"
+ },
+ "VIC-0076": {
+  "verdict": "agree"
+ },
+ "TAS-0132": {
+  "verdict": "agree"
+ },
+ "VIC-0012": {
+  "verdict": "agree"
+ },
+ "QLD-0008": {
+  "verdict": "impact",
+  "t": "scrutiny",
+  "what": "The committee reported on the Auditor-General's review, Preparing for the Brisbane games, and the member speaks to that report.",
+  "work": "Preparing for the Brisbane games",
+  "quote": "I rise to speak on the committee’s report on the Auditor-General’s review, Preparing for the Brisbane games.",
+  "reason": "Names a committee's review of the A-G report, which IMPACT.md lists as scrutiny (QLD labels treat most such take-note speeches as none)."
+ },
+ "WA-0044": {
+  "verdict": "agree"
+ },
+ "ACT-0079": {
+  "verdict": "agree"
+ },
+ "SA-0123": {
+  "verdict": "agree"
+ },
+ "SA-0128": {
+  "verdict": "agree"
+ },
+ "VIC-0259": {
+  "verdict": "agree"
+ },
+ "SA-0072": {
+  "verdict": "agree"
+ },
+ "VIC-0148": {
+  "verdict": "impact",
+  "t": "scrutiny",
+  "what": "A Public Accounts and Estimates Committee report on its inquiry into local government fraud and corruption control, following up two Auditor-General reports, was tabled.",
+  "work": "",
+  "quote": "Public Accounts and Estimates Committee’s Report on the Inquiry into fraud and corruption control in local government: a follow up of two Auditor-General reports",
+  "reason": "Tabled papers include PAEC's follow-up inquiry of two A-G reports; VIC labels that follow-up as scrutiny (VIC-0252 to 0254)."
+ },
+ "TAS-0127": {
+  "verdict": "agree"
+ },
+ "QLD-0069": {
+  "verdict": "agree"
+ },
+ "NSW-0103": {
+  "verdict": "agree"
+ },
+ "ACT-0073": {
+  "verdict": "agree"
+ },
+ "VIC-0234": {
+  "verdict": "agree"
+ },
+ "VIC-0244": {
+  "verdict": "agree"
+ },
+ "NT-0012": {
+  "verdict": "agree"
+ },
+ "QLD-0072": {
+  "verdict": "agree"
+ },
+ "QLD-0029": {
+  "verdict": "impact",
+  "t": "scrutiny",
+  "what": "The Health, Environment and Innovation Committee reported on its consideration of Auditor-General Report 12: 2022-23 on ecotourism in regional Queensland.",
+  "work": "Auditor-General Report 12: 2022-23—Growing ecotourism in regional Queensland",
+  "quote": "the Health, Environment and Innovation Committee’s report titled Consideration of Auditor-General Report 12: 2022-23—Growing ecotourism in regional Queensland",
+  "reason": "Names the committee's consideration (review) of the A-G report, which IMPACT.md lists as scrutiny; QLD-0042 on the same report is scrutiny."
+ },
+ "SA-0023": {
+  "verdict": "agree"
+ },
+ "VIC-0162": {
+  "verdict": "agree"
+ },
+ "WA-0041": {
+  "verdict": "agree"
+ },
+ "NSW-0007": {
+  "verdict": "agree"
+ },
+ "SA-0124": {
+  "verdict": "agree"
+ },
+ "VIC-0078": {
+  "verdict": "agree"
+ },
+ "VIC-0161": {
+  "verdict": "agree"
+ },
+ "TAS-0061": {
+  "verdict": "agree"
+ },
+ "TAS-0042": {
+  "verdict": "agree"
+ },
+ "ACT-0021": {
+  "verdict": "agree"
+ },
+ "WA-0018": {
+  "verdict": "agree"
+ },
+ "VIC-0118": {
+  "verdict": "agree"
+ },
+ "SA-0081": {
+  "verdict": "agree"
+ },
+ "VIC-0032": {
+  "verdict": "agree"
+ },
+ "WA-0081": {
+  "verdict": "agree"
+ },
+ "VIC-0204": {
+  "verdict": "agree"
+ },
+ "VIC-0131": {
+  "verdict": "agree"
+ },
+ "QLD-0095": {
+  "verdict": "agree"
+ },
+ "VIC-0126": {
+  "verdict": "agree"
+ },
+ "SA-0024": {
+  "verdict": "agree"
+ },
+ "TAS-0068": {
+  "verdict": "agree"
+ },
+ "WA-0118": {
+  "verdict": "agree"
+ },
+ "TAS-0119": {
+  "verdict": "impact",
+  "t": "scrutiny",
+  "what": "The Premier's answer reveals the Auditor-General reported the TT-Line matter to ASIC after the time in question, drawing a remark from Ms Finlay.",
+  "work": "",
+  "quote": "the Auditor-General hadn't reported it to the Australian Securities and Investments Commission (ASIC) at that time but I might say as well - Ms Finlay - It's been reported to ASIC? Interesting.",
+  "reason": "The Premier's 'at that time' discloses the A-G's later ASIC referral (Finlay: 'It's been reported to ASIC?'); TAS-0118/0121 label that disclosure scrutiny."
+ },
+ "TAS-0092": {
+  "verdict": "agree"
+ },
+ "SA-0034": {
+  "verdict": "agree"
+ },
+ "ACT-0013": {
+  "verdict": "agree"
+ },
+ "SA-0121": {
+  "verdict": "agree"
+ },
+ "ACT-0063": {
+  "verdict": "agree"
+ },
+ "WA-0001": {
+  "verdict": "agree"
+ },
+ "SA-0046": {
+  "verdict": "agree"
+ },
+ "NSW-0010": {
+  "verdict": "agree"
+ },
+ "SA-0077": {
+  "verdict": "agree"
+ },
+ "WA-0074": {
+  "verdict": "agree"
+ },
+ "ACT-0053": {
+  "verdict": "agree"
+ },
+ "QLD-0098": {
+  "verdict": "agree"
+ },
+ "TAS-0116": {
+  "verdict": "agree"
+ },
+ "WA-0094": {
+  "verdict": "agree"
+ },
+ "VIC-0186": {
+  "verdict": "agree"
+ },
+ "NSW-0071": {
+  "verdict": "agree"
+ },
+ "TAS-0134": {
+  "verdict": "agree"
+ },
+ "QLD-0092": {
+  "verdict": "agree"
+ },
+ "VIC-0153": {
+  "verdict": "agree"
+ },
+ "ACT-0002": {
+  "verdict": "agree"
+ },
+ "ACT-0006": {
+  "verdict": "agree"
+ },
+ "TAS-0002": {
+  "verdict": "agree"
+ },
+ "TAS-0154": {
+  "verdict": "agree"
+ },
+ "NSW-0019": {
+  "verdict": "agree"
+ },
+ "SA-0042": {
+  "verdict": "agree"
+ },
+ "NT-0016": {
+  "verdict": "agree"
+ },
+ "VIC-0112": {
+  "verdict": "agree"
+ },
+ "QLD-0105": {
+  "verdict": "agree"
+ }
+}

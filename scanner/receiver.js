@@ -6,7 +6,8 @@ const fs = require('fs');
 const path = require('path');
 
 const port = Number(process.argv[2] || 8765);
-const outDir = path.join(__dirname, '..', 'data', 'raw');
+// Set HANSARD_RAW to write a partial scan somewhere else, so it can't overwrite the full one.
+const outDir = process.env.HANSARD_RAW || path.join(__dirname, '..', 'data', 'raw');
 fs.mkdirSync(outDir, { recursive: true });
 
 const cors = {

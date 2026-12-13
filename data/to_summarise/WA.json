@@ -1,5 +1,365 @@
 [
  {
+  "id": "WA-0165",
+  "date": "2026-11-26",
+  "chamber": "Legislative Council",
+  "debate": "Italy and Sweden—Deputy Premier's visit",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Michelle Boylan",
+  "mentions": 1,
+  "passage": "(2) If the report has not been tabled, will the Deputy Premier now table it? (3) If no to (2), will she undertake to comply with section 82 of the Financial Management Act 2006 so that the Auditor General can report on whether her decision is reasonable and appropriate? (4) If no to (3), is the Deputy Premier aware that the house has the power to order the production of the report?"
+ },
+ {
+  "id": "WA-0166",
+  "date": "2026-11-26",
+  "chamber": "Legislative Council",
+  "debate": "Landgate—Shared Location Information Platform",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Neil Thomson",
+  "mentions": 1,
+  "passage": "(3) Will the minister now table the preliminary written briefings? (4) If no to (3), will the minister comply with section 82 of the Financial Management Act 2006 so the Auditor General can report on whether the decision is reasonable and appropriate? Hon Dan Caddy replied: I thank the member for some notice of the question. I answer on behalf of the minister representing the Minister for Planning and Lands."
+ },
+ {
+  "id": "WA-0167",
+  "date": "2026-11-25",
+  "chamber": "Legislative Council",
+  "debate": "Landgate—Shared land information platform",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Neil Thomson",
+  "mentions": 1,
+  "passage": "(4) Can the minister table any written briefings he received from Landgate on 12 and 13 November 2026? (5) If no to (4), will the minister undertake to immediately comply with section 82 of the Financial Management Act 2006 so that the Auditor General can report on whether the decision is reasonable and appropriate? Hon Jackie Jarvis replied: I thank the honourable member for some notice of the question. The following response has been provided by the Minister for Planning and Lands."
+ },
+ {
+  "id": "WA-0168",
+  "date": "2026-11-25",
+  "chamber": "Legislative Council",
+  "debate": "Standing Committee on Estimates and Financial Operations",
+  "proceeding": "Committees – Report",
+  "speaker": "Hon Steve Martin",
+  "mentions": 1,
+  "passage": "The Procedure Policy states: If a Minister decides not to provide certain information, the Minister should advise each House of Parliament and the Auditor General, as required by section 82 of the Financial Management Act 2006 . Paragraph 3.21 states:"
+ },
+ {
+  "id": "WA-0169",
+  "date": "2026-11-25",
+  "chamber": "Legislative Council",
+  "debate": "Water—Perth groundwater bottling",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Jess Beckerling",
+  "mentions": 1,
+  "passage": "(3) What is the total volume of water being extracted for bottled water use in WA per annum, by region? (4) What actions are the minister and the Department of Water and Environmental Regulation undertaking to address the findings of the 2025 Auditor General's report released on 11 June 2025? The President : That seemed to have a fairly lengthy set of questions there, honourable member. We will see whether the Minister for the Environment is able to answer."
+ },
+ {
+  "id": "WA-0170",
+  "date": "2026-11-24",
+  "chamber": "Legislative Council",
+  "debate": "Landgate—Shared land information platform",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Neil Thomson",
+  "mentions": 3,
+  "passage": "1242. Hon Neil Thomson to the minister representing the Minister for Planning and Lands: I refer to the recent reported security breach involving Landgate's shared land information platform (SLIP) and the Auditor General's previous warnings concerning information security weaknesses. (1) On what date was the minister first briefed on the security vulnerabilities affecting SLIP, including those identified by the Auditor General? (2) What specific actions did the minister direct or request following those warnings to ensure that sensitive government and personal information was adequately protected? (3) Did the minister receive assurances from Landgate that the Auditor General's recommendations had been fully implemented and, if so, on what date? (4) Was the minister subsequently advised of any outstanding security vulnerabilities or delays in implementing those recommendations?"
+ },
+ {
+  "id": "WA-0171",
+  "date": "2026-11-24",
+  "chamber": "Legislative Council",
+  "debate": "Landgate—Shared land information platform",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Samantha Rowe",
+  "mentions": 2,
+  "passage": "I thank the honourable member for some notice of the question. I provide the following answer on behalf of the minister representing the Minister for Planning and Lands. (1)–(5) The Auditor General's report on— Hon Neil Thomson interjected. Hon Samantha Rowe : I thank the honourable member for some notice of the question. The following answer has been provided by the minister representing the Minister for Planning and Lands. (1)–(5) The Auditor General's report, Contaminated Sites—Application Systems , assessed the application system used by the Department of Water and Environmental Regulation to support its management of contaminated sites assessments. These audit findings relate to user access management configuration for DWER's restricted contaminated sites datasets housed on SLIP. …"
+ },
+ {
+  "id": "WA-0172",
+  "date": "2026-11-24",
+  "chamber": "Legislative Council",
+  "debate": "Landgate—Shared Land Information Platform",
+  "proceeding": "Statements – Statement",
+  "speaker": "Hon Neil Thomson",
+  "mentions": 3,
+  "passage": "… I want to clarify for the house that the answer that the minister representing the Minister for Planning and Lands gave provided the impression that the assessment by the Auditor General was of a different system to the one that had the security breach. I think that is simply wrong. I think the answer that has been given is quite misleading. Whether that is intentional, I do not know, but it needs to be clarified. The Auditor General did a report on the Department of Water and Environmental Regulation's contaminated sites system in September. It raised serious concerns about the weak security systems that were put in place under this shared land information platform. Those datasets go onto the shared land information platform. Members would think the minister would be alerted by that enough to say, \"Okay, Landgate.\" Landgate has come back and said it is going to replace the system in two years. There is a heading there by the Auditor General that says \"Landgate could better protect access to DWER's restricted dataset in SLIP\" with a whole section about the failures of that SLIP system. The first time the minister heard anything about the security systems was 12 November. What did the minister do? I think that still needs to be responded to by the minister. I think the response given was either intentionally confounding or was simply wrong. …"
+ },
+ {
+  "id": "WA-0173",
+  "date": "2026-11-24",
+  "chamber": "Legislative Council",
+  "debate": "Landgate—Shared Land Information Platform",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Philip Scott",
+  "mentions": 1,
+  "passage": "(4) Why did it take several days for Landgate to notify customers? (5) Have security and authentication measures for accessing SLIP been altered since the release of the Auditor General's report in September? (6) Will this incident bring forward the decommissioning of SLIP, which currently has a timeframe of June 2028?"
+ },
+ {
+  "id": "WA-0174",
+  "date": "2026-11-24",
+  "chamber": "Legislative Council",
+  "debate": "Landgate—Shared Land Information Platform",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Jackie Jarvis",
+  "mentions": 1,
+  "passage": "(5) The Auditor General report relates to specific audit findings concerning user access management configuration for DWER's restricted contaminated sites datasets. The 12 November incident concerned a vulnerability in the third-party identity management system supporting SLIP. These are separate matters: the audit findings did not relate to the vulnerability involved in the 12 November incident. (6)"
+ },
+ {
+  "id": "WA-0175",
+  "date": "2026-11-19",
+  "chamber": "Legislative Council",
+  "debate": "Courts system—Pritchard review",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Nick Goiran",
+  "mentions": 1,
+  "passage": "(4) Will the Attorney General now table the report? (5) If no to (4), will the Attorney General undertake to comply with section 82 of the Financial Management Act 2006 prior to the house rising for 2026 so that the Auditor General can assess whether withholding the report from Parliament after all this time remains remotely reasonable and appropriate? Hon Dan Caddy replied: I thank the Leader of the Opposition for some notice of the question."
+ },
+ {
+  "id": "WA-0176",
+  "date": "2026-11-19",
+  "chamber": "Legislative Council",
+  "debate": "Road Trauma Trust Account",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Julie Freeman",
+  "mentions": 2,
+  "passage": "1234. Hon Julie Freeman to the parliamentary secretary representing the Minister for Road Safety: I refer to the Auditor General's October 2023 report Management of the Road Trauma Trust Account, which made recommendations to improve the governance, allocation and evaluation of Road Trauma Trust Account funding. (1) Has the Road Safety Commission assessed whether the reforms have addressed the deficiencies identified by the Auditor General and, if so, will the assessment be tabled? (2) Since the introduction of the RTTA program evaluation framework, what percentage of completed RTTA-funded projects have been evaluated?"
+ },
+ {
+  "id": "WA-0177",
+  "date": "2026-11-18",
+  "chamber": "Legislative Assembly",
+  "debate": "Child protection—Government performance",
+  "proceeding": "Motions – Motion",
+  "speaker": "Mr Shane Love",
+  "mentions": 8,
+  "passage": "… Again, we hear talk about investments and changes being made, but making these plans and making announcements does not actually get results on the ground, as we know. We looked further into some of the history of the department's reviews and what was going on. We see that in June 2024, the Auditor General examined the department's earlier intervention and family support strategy. It found that, despite years of plans, expenditures, announcements and delivery, the department could not adequately demonstrate whether its efforts to prevent children entering the child protection system were actually working. In March 2025, another Auditor General report exposed serious deficiencies in the department's child protection case management system, known as Assist. This system was relied upon by thousands of staff to investigate, assess and monitor the children at risk. The Auditor General found that it was a flawed system with weaknesses in information management and data quality that could impede the department's ability to support vulnerable children. The government's planned replacement was not expected until 2028. In November 2025, yet another Auditor General's report raised serious concerns about Western Australia's progress in implementing the National Principles for Child Safe Organisations. The Auditor General found that the department had taken a fragmented approach, failed to establish an overarching implementation plan and could not properly account for the progress it had made. Let us step back and reconsider that the 2023 agency capability review of the Department of Communities identified a fundamental deficiency in governance, accountability and the department's ability to implement any reforms. In 2024, the Auditor General found that the department could not demonstrate whether its early intervention strategy was achieving intended outcomes. Again, in March 20"
+ },
+ {
+  "id": "WA-0178",
+  "date": "2026-11-18",
+  "chamber": "Legislative Assembly",
+  "debate": "Child protection—Government performance",
+  "proceeding": "Motions – Motion",
+  "speaker": "Mrs Kirrilee Warr",
+  "mentions": 3,
+  "passage": "… We heard the minister talk about the turnaround time and how quickly she reacted to this issue, but I question that. I have questioned that before in this place. In his contribution, the member for Mid-West talked about the very system that underpins the work these people do. It was raised by the Auditor General, and I have a copy of the outstanding media statement that underpinned the report that dropped into this place in March 2025. The heading is \"Child protection information system not fit for purpose, putting the privacy and safety of vulnerable children at risk\". It was one of the very first sessions with the Auditor General that I attended as a member of Parliament and I gasped. It was shocking. We heard from the Auditor General that the systems underpinning the very complex work that we acknowledge happens in child protection were failing. They had not just been failing in 2025; they had been failing for years and years. The minister stood in this place and talked about the turnaround time, but I would like her to address this one thing. …"
+ },
+ {
+  "id": "WA-0179",
+  "date": "2026-11-18",
+  "chamber": "Legislative Assembly",
+  "debate": "Main Roads—Auditor General report",
+  "proceeding": "Questions without notice",
+  "speaker": "Ms Sandra Brewer",
+  "mentions": 2,
+  "passage": "Main Roads—Auditor General report 784. Ms Sandra Brewer to the Minister for Transport and Major Infrastructure: 784. Ms Sandra Brewer to the Minister for Transport and Major Infrastructure: Last week's alarming report by the Auditor General, titled Managing Fraud and Corruption Risks in Main Roads' Alliance Projects, found that a Main Roads contractor was directly involved in a decision-making process that gave more than $30 million in taxpayer-funded contracts to a company linked to it. (1) Given this serious failure of best practice and the significant sum of taxpayer money, will the minister identify the companies involved to this house?"
+ },
+ {
+  "id": "WA-0180",
+  "date": "2026-11-18",
+  "chamber": "Legislative Assembly",
+  "debate": "Main Roads—Auditor General report",
+  "proceeding": "Questions without notice",
+  "speaker": "Ms Rita Saffioti",
+  "mentions": 5,
+  "passage": "Ms Rita Saffioti replied: (1)–(2) I refer to the Auditor General's report released last week—the first forensic audit of this type ever conducted by the Auditor General. After two years and thousands of documents, what did it find? It found no evidence of corruption, fraud— Mr Lachlan Hunter interjected. The Speaker : Member for Cottesloe! Member for Cottesloe, you have asked the question; please listen to the response. Ms Rita Saffioti : As I said, the Auditor General found no evidence of fraud, corruption or exploitation— Several members interjected. … The Speaker : Members! Minister, thank you. Member for Cottesloe, I am calling you for the third time. Please do not interject. Ms Rita Saffioti : The report on the Auditor General's first-ever forensic investigation into fraud, corruption and exploitation found no evidence of fraud, corruption or exploitation. If the member has issues, she can refer them to any agency. Mr Adam Hort interjected. The Speaker : Member for Kalamunda, I am going to call you for the first time. I have asked you not to interject. Ms Rita Saffioti : The Auditor General found no evidence of fraud, corruption or exploitation after two years and a million dollars' worth of investigations. 785. Ms Sandra Brewer to the Minister for Transport and Major Infrastructure:"
+ },
+ {
+  "id": "WA-0181",
+  "date": "2026-11-18",
+  "chamber": "Legislative Council",
+  "debate": "Mental health—Hospitals",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Philip Scott",
+  "mentions": 1,
+  "passage": "(1) What is the minister's response to the vote of no confidence? (2) Given the vote of no confidence, and the Auditor General's view that the Mental Health Commission has no credible plan to deliver the mental health transformation program, will the government replace the commissioner? …"
+ },
+ {
+  "id": "WA-0182",
+  "date": "2026-11-18",
+  "chamber": "Legislative Council",
+  "debate": "Mental health—Hospitals",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Dr Katrina Stratton",
+  "mentions": 2,
+  "passage": "… To date, this has included many new and expanded initiatives backed by our $235 million investment to directly support the implementation of this program. The Mental Health Commission has accepted and is progressing actions to support the implementation of the Office of the Auditor General's report recommendations. Many of the recommendations are complex and ongoing. A staged approach was an explicit finding of the taskforce, recognising that foundational reforms must be established ahead of implementing longer term recommendations. This applies to recommendation 13, in which the model of care has been developed and new initiatives have started to be implemented as outlined in the Auditor General's report."
+ },
+ {
+  "id": "WA-0183",
+  "date": "2026-11-18",
+  "chamber": "Legislative Council",
+  "debate": "Select Committee into Land Development and Planning in Western Australia",
+  "proceeding": "Committees – Report",
+  "speaker": "Hon Anthony Spagnolo",
+  "mentions": 1,
+  "passage": "… It does not mean the government has the authority to do whatever it wants and work out the details later. It does not make commercial risk disappear. Winning elections does not mean that the planning frameworks around Burswood do not matter anymore. It does not make the role of the Auditor General disappear either. There are costs. Winning elections does not make taxpayers' money free. It does not make cost blowouts cost less. They still matter. There is one piece of evidence that, for me, captured the whole problem. It was when the director general responsible for delivery was asked how the project had been assessed against existing planning frameworks. The response, and this is quoted in the report, was:"
+ },
+ {
+  "id": "WA-0184",
+  "date": "2026-11-17",
+  "chamber": "Legislative Council",
+  "debate": "Civil Liability Amendment (Child Sexual Abuse Actions) Bill 2025",
+  "proceeding": "Bills – Second reading",
+  "speaker": "Hon Michelle Hofmann",
+  "mentions": 3,
+  "passage": "This is quite critical because we want to make sure that the victim-survivors in Western Australia are not disadvantaged simply because the abuse happened in Western Australia rather than in a different jurisdiction. In that same month, we also saw a report by the WA Auditor General: WA's Progress to Implement the National Principles for Child Safe Organisations (arising from the Royal Commission into Institutional Responses to Child Sexual Abuse). The Auditor General expressed disappointment in WA's slow progress in implementing the royal commission's recommendations. Nearly eight years after a commitment to implement the national principles for child safe organisations, the Auditor General noted that Western Australia still did not have legislation mandating compliance and key oversight arrangements remain incomplete. The audit also found that Western Australia remains one of only two Australian jurisdictions yet to establish both the legislative framework and the independent oversight necessary to support compliance with those national principles. …"
+ },
+ {
+  "id": "WA-0185",
+  "date": "2026-11-17",
+  "chamber": "Legislative Council",
+  "debate": "Commissioner for Children and Young People—Independent review—Children with harmful sexual behaviours in residential care",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Nick Goiran",
+  "mentions": 1,
+  "passage": "… (1) Is the minister aware that section 82 of the Financial Management Act 2006 requires a minister who decides not to provide Parliament with information concerning the conduct or operation of an agency to give written notice of the decision including reasons to both houses of Parliament and the Auditor General within 14 days? (2) Having failed to comply with the law, will the minister now take remedial action and immediately table the briefing note?"
+ },
+ {
+  "id": "WA-0186",
+  "date": "2026-11-17",
+  "chamber": "Legislative Council",
+  "debate": "Maylands Amateur Boat Building Yard—Contaminated site—Auditor General report",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Michelle Hofmann",
+  "mentions": 2,
+  "passage": "Maylands Amateur Boat Building Yard—Contaminated site—Auditor General report 1172. Hon Michelle Hofmann to the Minister for the Environment: 1172. Hon Michelle Hofmann to the Minister for the Environment: I refer to the Auditor General's Assessment of Contaminated Sites performance audit report, which identifies an oil spill in March 2013 from a site on public land close to homes, recreational areas and the Swan River, with concerns about heavy metals, hydrocarbons and hazardous chemicals. (1) Will the minister identify the site?"
+ },
+ {
+  "id": "WA-0187",
+  "date": "2026-11-17",
+  "chamber": "Legislative Council",
+  "debate": "Maylands Amateur Boat Building Yard—Contaminated site—Auditor General report",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Matthew Swinbourn",
+  "mentions": 1,
+  "passage": "I thank the member for some notice of the question. I note that the question was submitted on 22 October 2026 and the answer was correct as of that date. (1)–(4) The case study site referred to in the Auditor General's report is part of the premises of the Maylands Amateur Boat Building Yard, comprising lots 568 and 569, Hardey Road, Maylands. The site is classified under the Contaminated Sites Act 2003 as \"possibly contaminated—investigation required\". …"
+ },
+ {
+  "id": "WA-0188",
+  "date": "2026-11-12",
+  "chamber": "Legislative Council",
+  "debate": "Child protection—West Pilbara Plan",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Nick Goiran",
+  "mentions": 1,
+  "passage": "… (2) If no to (1), will the minister undertake to comply with section 82 of the Financial Management Act 2006 on or before 26 November 2026, so that the Auditor General can assess whether the decision not to provide the information to Parliament is reasonable and appropriate? (3) If no to (2), why not?"
+ },
+ {
+  "id": "WA-0189",
+  "date": "2026-11-12",
+  "chamber": "Legislative Assembly",
+  "debate": "Equal Opportunity Bill 2026",
+  "proceeding": "Bills – Consideration in detail",
+  "speaker": "Mr Lachlan Hunter",
+  "mentions": 1,
+  "passage": "… The Attorney General is a very smart man. He knows that. In Western Australia, someone can be a member of whatever union they want. They can engage in union activity. Look at John Setka and his activities. Look at the Construction, Forestry, Mining and Energy Union. Look at the Auditor General's report that was handed down the other day around fraud and corruption risks. They exist within Main Roads Western Australia. Look at what is going on in Victoria at the moment. Big-build projects are before a royal commission because of the union activity. I fear this infection from Victoria will come in to the state of Western Australia. The Fremantle Traffic Bridge went $366 million over budget. …"
+ },
+ {
+  "id": "WA-0190",
+  "date": "2026-11-12",
+  "chamber": "Legislative Council",
+  "debate": "Main Roads—Auditor General report",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Steve Martin",
+  "mentions": 2,
+  "passage": "1133. Hon Steve Martin to the minister representing the Minister for Transport and Major Infrastructure: I refer to the Auditor General's report tabled on 11 November 2026 finding that Main Roads \"did not appropriately manage fraud and corruption risks\" on $2.4 billion worth of transport projects, \"unnecessarily exposing the state to the risk of fraud, contractor exploitation and financial loss\". (1) Noting the minister's response in the other place on 11 November that the report \"identified no evidence of exploitation, fraud or corruption\", does the minister acknowledge that the Auditor General's report states multiple times that the purpose of the report was not to identify actual instances of fraud or corruption? …"
+ },
+ {
+  "id": "WA-0191",
+  "date": "2026-11-12",
+  "chamber": "Legislative Council",
+  "debate": "Police Amendment (Compensation Scheme) Bill 2025",
+  "proceeding": "Bills – Committee of the whole",
+  "speaker": "Hon Nick Goiran",
+  "mentions": 1,
+  "passage": "… I have been saying on the record for a long period of time that it is very undesirable to have a situation in our state where a commissioner is asked to reapply for their position five years after being first appointed. A more satisfactory position that ensures independence is that which we see with the Auditor General, where a person gets appointed for one term of tenure and then cannot be reappointed. That is the type of spirit we are trying to bring with this particular proposal. We ask that members support it. Hon Matthew Swinbourn : As indicated in my second reading reply, we do not support this amendment. We do not consider it to be a necessary measure to ensure the competence and integrity of assessors. …"
+ },
+ {
+  "id": "WA-0192",
+  "date": "2026-11-11",
+  "chamber": "Legislative Assembly",
+  "debate": "Cook government—Business costs",
+  "proceeding": "Motions – Motion",
+  "speaker": "Ms Libby Mettam",
+  "mentions": 1,
+  "passage": "… I refer to the Fremantle Traffic Bridge. Its original estimated cost was $280 million. Yes, it was delivered ahead of time, but the cost went up to an eyewatering $596 million. The Bunbury Outer Ring Road was costed at $852 million but that amount subsequently increased to $1.46 billion. The Auditor General has highlighted these serious concerns, particularly cost blowouts on IT projects. Western Australians are entitled to ask where the accountability is. These are extraordinary cost increases. Yet when it comes to providing permanent tax relief to the small businesses that generate employment and economic activity, suddenly Labor becomes concerned about the cost. …"
+ },
+ {
+  "id": "WA-0193",
+  "date": "2026-11-11",
+  "chamber": "Legislative Assembly",
+  "debate": "Cook government—Business costs",
+  "proceeding": "Motions – Motion",
+  "speaker": "Mr Lachlan Hunter",
+  "mentions": 4,
+  "passage": "… Western Australia came seventh for cost and regulation, sixth on payroll tax, sixth on property taxes and charges and sixth on retail trading hours. Let me talk about each of those and how small and family businesses in the state of Western Australia are performing. I raised today in question time the Auditor General's scathing findings on cost and regulation in the report, Managing Fraud and Corruption Risks in Main Roads' Alliance Projects. When family businesses, particularly in regional Western Australia, want to get ahead and employ people, they have to put up with the projects and the cost blowouts that are coming under this Deputy Premier and this government when it comes to doing business in Western Australia. … We must go to this report, Managing Fraud and Corruption Risks in Main Roads' Alliance Projects. We had an astounding admission today during question time from the Deputy Premier, who said that this was a glowing report for Main Roads. Let us go back to the pages on which the Auditor General finds and has been pulling out corruption and fraud living within this government's own agencies. I quote for the Treasurer, who is listening attentively and will hopefully get out the highlighter where what she said during question time was utterly incorrect. Page 3 states: … key controls to prevent, detect and respond to fraud and corruption were either absent or poorly implemented. …"
+ },
+ {
+  "id": "WA-0194",
+  "date": "2026-11-11",
+  "chamber": "Legislative Council",
+  "debate": "Environment—Contaminated sites",
+  "proceeding": "Questions without notice",
+  "speaker": "Hon Rob Horstman",
+  "mentions": 1,
+  "passage": "1116. Hon Rob Horstman to the Minister for the Environment: I refer to the Auditor General's Assessment of Contaminated Sites report released on 30 September, which identified significant shortcomings in the Department of Water and Environmental Regulation's management of contaminated sites. (1) As at 11 November 2026, how many sites are formally classified as contaminated under the Contaminated Sites Act 2003 in each of the following local government areas:"
+ },
+ {
+  "id": "WA-0195",
+  "date": "2026-11-11",
+  "chamber": "Legislative Assembly",
+  "debate": "Main Roads—Auditor General report",
+  "proceeding": "Questions without notice",
+  "speaker": "Mr Lachlan Hunter",
+  "mentions": 4,
+  "passage": "Main Roads—Auditor General report 736. Mr Lachlan Hunter to the Minister for Transport and Major Infrastructure: 736. Mr Lachlan Hunter to the Minister for Transport and Major Infrastructure: I refer to today's damning Auditor General's report exposing serious fraud and corruption risks across $2.4 billion of Main Roads projects. On the very same— Several members interjected. … The Speaker : Members! Minister! Members! Member for Central Wheatbelt, yes, the question was interrupted too much. Please start again. Mr Lachlan Hunter : Thank you, Mr Speaker. I refer to today's damning Auditor General's report exposing serious fraud and corruption risks across $2.4 billion— … The Speaker : Members! Sorry. Members of the government, thank you. Mr Lachlan Hunter : I refer to today's damning Auditor General report exposing serious fraud and corruption risks across $2.4 billion of Main Roads Western Australia projects. On the very same day, the Construction, Forestry, Mining and Energy Union construction boss, John Setka, was expelled following allegations he diverted $3.3 million in union funds. …"
+ },
+ {
+  "id": "WA-0196",
+  "date": "2026-11-11",
+  "chamber": "Legislative Assembly",
+  "debate": "Main Roads—Auditor General report",
+  "proceeding": "Questions without notice",
+  "speaker": "Ms Rita Saffioti",
+  "mentions": 8,
+  "passage": "Mr Lachlan Hunter : The corruption one. Ms Rita Saffioti : The one where the Auditor General in her report said that she did not find any evidence of exploitation, corruption or fraud? Is that the one? The Auditor General's report? Is that the one? Mr Lachlan Hunter interjected. Ms Rita Saffioti : It is on page 10. This is the first time the Auditor General has done a two-year forensic audit of corruption and fraud in an agency. … The Speaker : Member for Central Wheatbelt, I am calling you for the second time. Ms Rita Saffioti : It is the first time the Auditor General has done this type of forensic audit. It states: Our forensic and data analytics activities, primarily focused on identifying indicators of fraud and undeclared conflicts of interest, did not identify evidence sufficient to conclude that fraud or exploitation had occurred. That is the Auditor General's report. It is a two-year analysis that is greater than anything ever done across the public sector. Mr Shane Love interjected. … Ms Rita Saffioti : It is on page 14. The Main Roads analytics system identified too many issues and it needs to cut those down. It identified 60,000 potential issues. The report said that its system should not be identifying so many issues because only some of them needed correction. … Ms Rita Saffioti replied: I will just quote the Auditor General's report again! Several members interjected."
+ },
+ {
+  "id": "WA-0197",
+  "date": "2026-11-11",
+  "chamber": "Legislative Council",
+  "debate": "Rail Freight System (Acquisition and Reorganisation) Bill 2026",
+  "proceeding": "Bills – Third reading",
+  "speaker": "Hon Rod Caddies",
+  "mentions": 1,
+  "passage": "… We saw what happened last time when leases were kept hidden from this Parliament and from the people of Western Australia, and it took years before we could even see what was in those lease agreements. The Auditor General herself said that things were promised in that lease agreement that were not actually put in the lease, so I do not have any faith in giving this government freedom, with a blank cheque, to run away and just negotiate this stuff in private. I definitely will be voting against this bill and our party does not support it. Thank you. Division"
+ },
+ {
+  "id": "WA-0198",
+  "date": "2026-11-10",
+  "chamber": "Legislative Council",
+  "debate": "Rail Freight System (Acquisition and Reorganisation) Bill 2026",
+  "proceeding": "Bills – Second reading",
+  "speaker": "Hon Julie Freeman",
+  "mentions": 4,
+  "passage": "… That was the policy environment in which the Western Australian Government made the decision to restructure the state-owned Westrail business. At the time, the rail freight system carried significant debt, which was estimated by the Auditor General at around $1 billion owed to the Western Australian Treasury Corporation and the Commonwealth. That was a lot more money in the 1990s than $1 billion is today. There were also substantial capital requirements to maintain and upgrade the network, including replacing a significant proportion of the timber sleepers and managing access to an increasing number of third-party entities to those lines. … The state retained public ownership of the infrastructure and regulatory control over matters such as track standards, capacity and service continuity. It is important that we acknowledge that the decision did deliver benefits at the time. In 2013, the Auditor General's report Management of the Rail Freight Network Lease: Twelve Years Down the Track found that many of the original objectives of the lease had been achieved, including removing government from the operation of the freight network, reducing the associated costs and paying down debt. It also found that freight volumes had increased and that the condition of key parts of the network had improved. …"
+ },
+ {
+  "id": "WA-0199",
+  "date": "2026-11-10",
+  "chamber": "Legislative Council",
+  "debate": "Rail Freight System (Acquisition and Reorganisation) Bill 2026",
+  "proceeding": "Bills – Second reading",
+  "speaker": "Hon Jackie Jarvis",
+  "mentions": 4,
+  "passage": "… This bill looks to improve the current situation. I will go over how government control will improve the current situation. There are limitations in the current lease arrangements—everyone knows that. As we have heard, this was examined previously by the Auditor General in 2013 and a parliamentary inquiry established by the Economics and Industry Standing Committee in 2014. Any future arrangements will be informed by those findings, including appropriate mechanisms for the state to oversee the network in the long-term public interest. Government control will give a range of benefits, and it will allow us as a state to take a strategic long-term approach to our freight rail network. … That work is publicly available and is one of the reference points that the state is taking into account. There have been lots of questions about accountability arrangements. The state has established governance and accountability arrangements, and they continue to apply. That includes independent scrutiny by the Auditor General. There has been lots of talk of a \"blank cheque\" and how we can know this is good value for money if we do not release the amount and we do not know what we are negotiating with. Let me be very clear: this is a commercial transaction with a private counterparty. Like other major state asset transactions, it is being conducted under a formal governance framework. … Hon Steve Martin : Does it relate to information from the 2013 Auditor General's report? Hon Jackie Jarvis : There is no specifically contemplated circumstance at present, but a possible example would be if the state's financial accounting consultants, engaged for the purpose of assisting with reorganisation, wish to consult with the Auditor General, who is essentially the auditor of the Public Transport Authority, about the PTA's past annual accounts, this provision will permit the Auditor General to "
+ },
+ {
+  "id": "WA-0200",
+  "date": "2026-11-10",
+  "chamber": "Legislative Council",
+  "debate": "Rail Freight System (Acquisition and Reorganisation) Bill 2026",
+  "proceeding": "Bills – Committee of the whole",
+  "speaker": "Hon Steve Martin",
+  "mentions": 1,
+  "passage": "Hon Jackie Jarvis : By interjection, it is. Hon Steve Martin : Does it relate to information from the 2013 Auditor General's report? Hon Jackie Jarvis : There is no specifically contemplated circumstance at present, but a possible example would be if the state's financial accounting consultants, engaged for the purpose of assisting with reorganisation, wish to consult with the Auditor General, who is essentially the auditor of the Public Transport Authority, about the PTA's past annual accounts, this provision will permit the Auditor General to respond to a request for consultation."
+ },
+ {
   "id": "WA-0001",
   "date": "2026-10-22",
   "chamber": "Legislative Council",

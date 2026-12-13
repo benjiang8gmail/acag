@@ -1,0 +1,26 @@
+{
+  "reviewed": 30,
+  "findings": [
+    {
+      "id": "CTH-0475",
+      "field": "summary",
+      "severity": "meaning",
+      "problem": "In the extract the ANAO's 'same observation' follows 'She made the point that it requires both' (a head of constitutional power and a statute); the summary instead attributes to the ANAO the claim that the Commonwealth funds programs lacking that basis, and calls the author a legal scholar, which the extract does not say.",
+      "fix": "Said the Commonwealth has persisted in funding programs with little, if any, discernible relationship to a head of constitutional power and a statute, citing an author's point that spending requires both, which the ANAO has also observed."
+    },
+    {
+      "id": "CTH-0480",
+      "field": "summary",
+      "severity": "overstated",
+      "problem": "The extract says the ANAO finding identified gaps in Defence's ability to articulate how it removes users across all employment types in a timely manner; the summary turns this into gaps in removing users.",
+      "fix": "Said the 2023-24 ANAO audit found outstanding user access management issues, including gaps in Defence's ability to articulate how it removes users across all employment types in a timely manner, and described the principles of project Trident, including working closely with the ANAO."
+    },
+    {
+      "id": "CTH-0463",
+      "field": "summary",
+      "severity": "minor",
+      "problem": "The summary is 46 words; SUMMARIES.md sets 45 words as the limit.",
+      "fix": "Said a full audit costing about $20,000 10 years ago costs $140,000 a year since the state government took it over under the Audit Office, plus about $40,000 for an audit risk and improvement committee, calling it death by a thousand knives for smaller councils."
+    }
+  ]
+}

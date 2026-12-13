@@ -1,0 +1,475 @@
+{
+ "items": {
+  "NSW-0001": {
+   "t": "none"
+  },
+  "NSW-0002": {
+   "t": "none"
+  },
+  "NSW-0003": {
+   "t": "none"
+  },
+  "NSW-0004": {
+   "t": "none"
+  },
+  "NSW-0005": {
+   "t": "none"
+  },
+  "NSW-0006": {
+   "t": "none"
+  },
+  "NSW-0109": {
+   "t": "none"
+  },
+  "NSW-0007": {
+   "t": "none"
+  },
+  "NSW-0110": {
+   "t": "none"
+  },
+  "NSW-0008": {
+   "t": "none"
+  },
+  "NSW-0111": {
+   "t": "none"
+  },
+  "NSW-0009": {
+   "t": "none"
+  },
+  "NSW-0112": {
+   "t": "none"
+  },
+  "NSW-0010": {
+   "t": "none"
+  },
+  "NSW-0011": {
+   "t": "law",
+   "what": "Dr McGirr said the Rural Fires bill will resolve the red fleet asset issue that the Auditor-General's work uncovered.",
+   "work": "",
+   "quote": "I acknowledge that this work came to light because of an anomaly uncovered by the work of the Auditor-General that led to identification of the red fleet as being part of local government's asset base."
+  },
+  "NSW-0012": {
+   "t": "none"
+  },
+  "NSW-0013": {
+   "t": "change",
+   "what": "The member said the Auditor-General later forced the University of Wollongong to revise its 2020 financial statements to disclose a $169 million expense.",
+   "work": "",
+   "quote": "The Auditor-General later forced the University of Wollongong to revise its 2020 financial statements to disclose a previously hidden $169 million expense related to that termination."
+  },
+  "NSW-0113": {
+   "t": "none"
+  },
+  "NSW-0114": {
+   "t": "none"
+  },
+  "NSW-0115": {
+   "t": "none"
+  },
+  "NSW-0014": {
+   "t": "none"
+  },
+  "NSW-0015": {
+   "t": "scrutiny",
+   "what": "The Public Accountability and Works Committee reported on government use of consulting services, following the Auditor-General's report on consultants.",
+   "work": "NSW Government agencies' use of consultants",
+   "quote": "the Public Accountability and Works Committee's report into the New South Wales Government's use and management of consulting services, which followed the then NSW Auditor-General Margaret Crawford's report"
+  },
+  "NSW-0016": {
+   "t": "none"
+  },
+  "NSW-0017": {
+   "t": "accepted",
+   "what": "The member said Transport for NSW has taken on board the Auditor-General's recommendations and promised it will not do it again.",
+   "work": "Regional Roads Fund",
+   "quote": "Transport for NSW said it has taken on board the Auditor‑General's recommendations and promised that it will not do it again"
+  },
+  "NSW-0018": {
+   "t": "none"
+  },
+  "NSW-0019": {
+   "t": "none"
+  },
+  "NSW-0020": {
+   "t": "none"
+  },
+  "NSW-0021": {
+   "t": "none"
+  },
+  "NSW-0022": {
+   "t": "none"
+  },
+  "NSW-0023": {
+   "t": "none"
+  },
+  "NSW-0024": {
+   "t": "none"
+  },
+  "NSW-0025": {
+   "t": "none"
+  },
+  "NSW-0116": {
+   "t": "none"
+  },
+  "NSW-0117": {
+   "t": "none"
+  },
+  "NSW-0118": {
+   "t": "none"
+  },
+  "NSW-0119": {
+   "t": "none"
+  },
+  "NSW-0120": {
+   "t": "none"
+  },
+  "NSW-0121": {
+   "t": "none"
+  },
+  "NSW-0026": {
+   "t": "none"
+  },
+  "NSW-0027": {
+   "t": "none"
+  },
+  "NSW-0028": {
+   "t": "none"
+  },
+  "NSW-0029": {
+   "t": "none"
+  },
+  "NSW-0030": {
+   "t": "none"
+  },
+  "NSW-0031": {
+   "t": "none"
+  },
+  "NSW-0032": {
+   "t": "none"
+  },
+  "NSW-0033": {
+   "t": "none"
+  },
+  "NSW-0034": {
+   "t": "accepted",
+   "what": "The member said the NSW Reconstruction Authority has committed to implementing all of the Auditor-General's recommendations.",
+   "work": "the Auditor-General's report on the operation of the Resilient Homes Program",
+   "quote": "the NSW Reconstruction Authority has committed to implementing all of the Auditor-General's recommendations"
+  },
+  "NSW-0035": {
+   "t": "none"
+  },
+  "NSW-0036": {
+   "t": "none"
+  },
+  "NSW-0037": {
+   "t": "none"
+  },
+  "NSW-0122": {
+   "t": "none"
+  },
+  "NSW-0038": {
+   "t": "none"
+  },
+  "NSW-0039": {
+   "t": "none"
+  },
+  "NSW-0040": {
+   "t": "none"
+  },
+  "NSW-0041": {
+   "t": "none"
+  },
+  "NSW-0042": {
+   "t": "none"
+  },
+  "NSW-0043": {
+   "t": "none"
+  },
+  "NSW-0044": {
+   "t": "scrutiny",
+   "what": "The member called for papers on the Regional Roads Fund, saying it needs further investigation after the Auditor-General’s report lifted the hood on it.",
+   "work": "Regional Roads Fund",
+   "quote": "The Auditor-General's report lifted the hood on it, and it needs further investigation, hence this call for papers."
+  },
+  "NSW-0045": {
+   "t": "none"
+  },
+  "NSW-0046": {
+   "t": "none"
+  },
+  "NSW-0047": {
+   "t": "scrutiny",
+   "what": "The member supported the Standing Order 52 call for papers on the Regional Roads Fund, citing the Auditor-General's findings.",
+   "work": "",
+   "quote": "I support the motion calling for papers moved by my colleague the Hon. Scott Barrett."
+  },
+  "NSW-0048": {
+   "t": "none"
+  },
+  "NSW-0123": {
+   "t": "scrutiny",
+   "what": "The member supported the call for papers on the Regional Roads Fund, citing concern about the Audit Office investigation report.",
+   "work": "",
+   "quote": "supports this call for papers. We too are concerned about the Audit Office investigation report into this facility."
+  },
+  "NSW-0049": {
+   "t": "none"
+  },
+  "NSW-0050": {
+   "t": "none"
+  },
+  "NSW-0051": {
+   "t": "none"
+  },
+  "NSW-0052": {
+   "t": "none"
+  },
+  "NSW-0053": {
+   "t": "none"
+  },
+  "NSW-0054": {
+   "t": "none"
+  },
+  "NSW-0055": {
+   "t": "none"
+  },
+  "NSW-0056": {
+   "t": "none"
+  },
+  "NSW-0057": {
+   "t": "none"
+  },
+  "NSW-0058": {
+   "t": "none"
+  },
+  "NSW-0059": {
+   "t": "none"
+  },
+  "NSW-0060": {
+   "t": "none"
+  },
+  "NSW-0061": {
+   "t": "none"
+  },
+  "NSW-0062": {
+   "t": "none"
+  },
+  "NSW-0063": {
+   "t": "none"
+  },
+  "NSW-0124": {
+   "t": "law",
+   "what": "Ms Mihailuk said her bill directly implements both recommendations of the Audit Office report on the Local Small Commitments Allocation program.",
+   "work": "Local Small Commitments Allocation program",
+   "quote": "my bill, which predates the release of that Audit Office report, directly implements both recommendations."
+  },
+  "NSW-0064": {
+   "t": "none"
+  },
+  "NSW-0065": {
+   "t": "none"
+  },
+  "NSW-0066": {
+   "t": "none"
+  },
+  "NSW-0067": {
+   "t": "none"
+  },
+  "NSW-0125": {
+   "t": "none"
+  },
+  "NSW-0068": {
+   "t": "none"
+  },
+  "NSW-0126": {
+   "t": "none"
+  },
+  "NSW-0069": {
+   "t": "notyet",
+   "what": "The member said the Government has done nothing since the Auditor-General asked it to update the Grants Administration Guide.",
+   "work": "the Auditor-General's June report on grants administration",
+   "quote": "The Government has done nothing since the request from the Auditor-General for the Government to update its Grants Administration Guide."
+  },
+  "NSW-0070": {
+   "t": "none"
+  },
+  "NSW-0071": {
+   "t": "none"
+  },
+  "NSW-0072": {
+   "t": "none"
+  },
+  "NSW-0073": {
+   "t": "none"
+  },
+  "NSW-0074": {
+   "t": "none"
+  },
+  "NSW-0075": {
+   "t": "none"
+  },
+  "NSW-0076": {
+   "t": "none"
+  },
+  "NSW-0077": {
+   "t": "none"
+  },
+  "NSW-0078": {
+   "t": "none"
+  },
+  "NSW-0127": {
+   "t": "none"
+  },
+  "NSW-0079": {
+   "t": "none"
+  },
+  "NSW-0080": {
+   "t": "scrutiny",
+   "what": "The Public Accounts Committee conducted an inquiry into an Auditor-General report on land claims.",
+   "work": "the Auditor-General's report on land claims",
+   "quote": "Recently the Public Accounts Committee conducted an inquiry into a report of the Auditor-General on land claims currently in place in New South Wales."
+  },
+  "NSW-0081": {
+   "t": "none"
+  },
+  "NSW-0082": {
+   "t": "none"
+  },
+  "NSW-0083": {
+   "t": "law",
+   "what": "Mr Farlow said the Government is responding to the Audit Office report through the Fines Legislation Amendment Bill.",
+   "work": "Audit Office report on Revenue NSW hardship assistance",
+   "quote": "Given the timing of the report of the Audit Office of NSW, it is quite clear that the Government is responding to that commentary via this bill."
+  },
+  "NSW-0084": {
+   "t": "none"
+  },
+  "NSW-0085": {
+   "t": "none"
+  },
+  "NSW-0086": {
+   "t": "law",
+   "what": "Mr Tudehope said the Fines Legislation Amendment Bill seeks to address issues in the Auditor-General's report, from which it appears to emanate.",
+   "work": "",
+   "quote": "seeks to address a number of the issues that were raised in the Auditor-General's report, from which the bill appears to emanate"
+  },
+  "NSW-0128": {
+   "t": "none"
+  },
+  "NSW-0129": {
+   "t": "none"
+  },
+  "NSW-0087": {
+   "t": "none"
+  },
+  "NSW-0088": {
+   "t": "none"
+  },
+  "NSW-0130": {
+   "t": "none"
+  },
+  "NSW-0131": {
+   "t": "none"
+  },
+  "NSW-0089": {
+   "t": "none"
+  },
+  "NSW-0090": {
+   "t": "none"
+  },
+  "NSW-0132": {
+   "t": "law",
+   "what": "The Minister said the bill delivers on previously unactioned recommendations of the Audit Office of New South Wales, among others.",
+   "work": "",
+   "quote": "previously unactioned recommendations from the Edwards coronial inquiry and the Audit Office of New South Wales"
+  },
+  "NSW-0091": {
+   "t": "none"
+  },
+  "NSW-0092": {
+   "t": "none"
+  },
+  "NSW-0093": {
+   "t": "none"
+  },
+  "NSW-0094": {
+   "t": "law",
+   "what": "Ms Aitchison said the Terrorism and Other Legislation Amendment Bill reflects recommendations of the Auditor-General's 2022 audit on police responses to domestic violence.",
+   "work": "2022 performance audit on police responses to domestic violence",
+   "quote": "The legislation also reflects the recommendations of the coronial inquest into the deaths of John, Jack and Jennifer Edwards released in April 2021, as well as the Auditor-General's 2022 performance audit on police responses to domestic violence."
+  },
+  "NSW-0133": {
+   "t": "law",
+   "what": "Ms Catley said the bill delivers on previously unactioned recommendations of the Audit Office of New South Wales, among others.",
+   "work": "",
+   "quote": "previously unactioned recommendations from the Edwards coronial inquiry and the Audit Office of New South Wales"
+  },
+  "NSW-0095": {
+   "t": "none"
+  },
+  "NSW-0096": {
+   "t": "scrutiny",
+   "what": "The Greens supported an order for papers on agency cybersecurity, taking their guidance from the Auditor-General's findings.",
+   "work": "Cyber security insights 2025",
+   "quote": "We take our guidance from the Auditor-General's comments. We need the information because planned or in‑progress cyber-uplift programs and budget constraints were the most common reasons provided for not achieving minimum requirements."
+  },
+  "NSW-0134": {
+   "t": "none"
+  },
+  "NSW-0135": {
+   "t": "none"
+  },
+  "NSW-0097": {
+   "t": "none"
+  },
+  "NSW-0098": {
+   "t": "none"
+  },
+  "NSW-0099": {
+   "t": "none"
+  },
+  "NSW-0100": {
+   "t": "none"
+  },
+  "NSW-0136": {
+   "t": "none"
+  },
+  "NSW-0101": {
+   "t": "none"
+  },
+  "NSW-0102": {
+   "t": "none"
+  },
+  "NSW-0103": {
+   "t": "none"
+  },
+  "NSW-0137": {
+   "t": "law",
+   "what": "Ms Petinos said the Government is scrambling to address the Audit Office report, with bill amendments expanding the Hardship Review Board's membership.",
+   "work": "Audit Office report on Revenue NSW hardship assistance",
+   "quote": "Given the timing of the report of the Audit Office of New South Wales, it is quite clear that the Government is now scrambling to address this exposure."
+  },
+  "NSW-0138": {
+   "t": "none"
+  },
+  "NSW-0104": {
+   "t": "none"
+  },
+  "NSW-0105": {
+   "t": "none"
+  },
+  "NSW-0106": {
+   "t": "none"
+  },
+  "NSW-0107": {
+   "t": "none"
+  },
+  "NSW-0108": {
+   "t": "none"
+  },
+  "NSW-0139": {
+   "t": "none"
+  }
+ }
+}

@@ -1,0 +1,503 @@
+{
+ "about": "Settled decisions on the version 3.1 review of the 442 Commonwealth committee records: each finding in A.p01.json to A.p15.json, decided against the Hansard extract by a reader who wrote neither the labels nor the findings.",
+ "decisions": [
+  {
+   "id": "CTH-0208",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The witness says \"together with my colleagues from RMIT, we actually went straight to the Auditor-General\", so the speaker went too, and the 34-word fix says so."
+  },
+  {
+   "id": "CTH-0210",
+   "field": "ag",
+   "verdict": "accept",
+   "note": "\"The Auditor-General here has found that we would need another 22,000 homes by 2036 just to hold that\" follows \"In Victoria it's about 3 per cent\", so the extract points to Victoria's Auditor-General, another jurisdiction for a Commonwealth record."
+  },
+  {
+   "id": "CTH-0214",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The speaker is Tim Watts (Gellibrand, ALP), a member who recalls sitting on the JCPAA and says \"As you say\" to a witness, so \"the witness\" is wrong and \"the member\" is right."
+  },
+  {
+   "id": "CTH-0217",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The 7 am question is about \"it\", while the senator says the Valdez report request is \"at least six months outstanding\" and \"your government is refusing to provide a copy of this report\", so the current summary misreads the extract and the fix follows it."
+  },
+  {
+   "id": "CTH-0223",
+   "field": "impact",
+   "verdict": "accept",
+   "note": "The senator says \"The Auditor-General recommended you write a plan, and the department agreed only in principle\", a member saying the agency agreed to the recommendation, which is accepted (as CTH-0510 is labelled for the same agreement), and the quote is exact."
+  },
+  {
+   "id": "CTH-0232",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The extract says travel \"was not approved as per your departmental guidelines\", and the 41-word fix restores the qualifier the current summary dropped."
+  },
+  {
+   "id": "CTH-0234",
+   "field": "stance",
+   "verdict": "accept",
+   "note": "The official says \"I know this language has been used in an ANAO report, but the position is really that the revenue that we collect really reflects the cost of doing business\", disputing the audit's characterisation, which the committee rule makes attack."
+  },
+  {
+   "id": "CTH-0236",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The minister offers meeting \"the previous auditor-general about how you acquit election commitments ... to make sure that we followed every single bit of advice\" as the evidence for \"We have followed the rules\", so the Auditor-General's advice makes the point rather than being an aside."
+  },
+  {
+   "id": "CTH-0239",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The minister says the framework was about \"a particular subset of work across the APS—the pieces of work that we've been very clear should be done by public servants\", so \"a subset of core Public Service work\" misstates it and the fix is faithful."
+  },
+  {
+   "id": "CTH-0245",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The answer is about having \"received copies of them\", the draft process and the first publication on 14 June 2024, without arguing from findings, so Report tabled or noted applies ahead of Passing reference."
+  },
+  {
+   "id": "CTH-0254",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "Besides the \"partly effective\" finding, the ANAO officer explains section 19 reports, the \"annual audit work program\" and topic selection, and the committee rule puts the work program under Office, powers or funding, which comes first in the order."
+  },
+  {
+   "id": "CTH-0263",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "\"There is an interesting ANAO report that supports that\" sits between two \"…\" breaks, so it can't be tied to the remark about respect, and the fix keeps them separate."
+  },
+  {
+   "id": "CTH-0284",
+   "field": "impact",
+   "verdict": "accept",
+   "note": "The official says \"We have signed off our shared risk register. We have committed to revise and review our memorandum of understanding ... and so work is well under way on implementation of these recommendations\", a specific governance change credited to the ANAO recommendations, so change comes before accepted, and the 38-word quote is exact."
+  },
+  {
+   "id": "CTH-0288",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The acting commissioner said \"We would also need to consider the application of section 45 of the NACC Act\", not that it applies, and the fix reports it that way."
+  },
+  {
+   "id": "CTH-0292",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The chair gives Defence notice of questions \"about the ANAO audits to strengthen governance of AUKUS and sovereign industry programs\", a procedural step about reports, which SUMMARIES.md labels Report tabled or noted."
+  },
+  {
+   "id": "CTH-0294",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The senator cites what \"Legal Aid NSW noted\" in submissions, mentioning \"I think, the ANAO audit of Services Australia\" only as one venue, so no ANAO finding is used and it is a passing reference."
+  },
+  {
+   "id": "CTH-0301",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The member said \"Can I amend my request. I asked you to go back to 2017\" and asked instead for the liability \"for as long as you've been doing the job\", so the fix reports the amended request."
+  },
+  {
+   "id": "CTH-0302",
+   "field": "impact",
+   "verdict": "accept",
+   "note": "The secretary says \"We worked closely with the ANAO to work to a reduced set of performance measures\" and that the shift is visible now, crediting a specific change to work with the ANAO (as CTH-0383 is labelled), and the quote is exact."
+  },
+  {
+   "id": "CTH-0310",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The ANAO officer also explains \"we do undertake quite a big body of work to determine which topics are on the program\", the work program, which the committee rule puts under Office, powers or funding ahead of Cites audit findings."
+  },
+  {
+   "id": "CTH-0312",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The senator asks the ANAO \"What's the next piece of work that you will do that will tell us that?\", discussing a possible future audit, so Seeks audit or referral comes first in the order."
+  },
+  {
+   "id": "CTH-0314",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The extract gives \"the figure which HCF offered this morning of around 43 per cent\" in a separate passage, so the fix's \"HCF's figure of around 43 per cent\" keeps the number and its source exact."
+  },
+  {
+   "id": "CTH-0314",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The witness answers with \"It's based on a figure from the Australian National Audit Office, which looked at the operation of the age pension\", using an audit office figure to answer, which is Cites audit findings."
+  },
+  {
+   "id": "CTH-0315",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The November 2025 report and \"The Auditor General estimated ... 44.7 per cent\" sit either side of a \"…\", so the fix reports them separately rather than saying the report made the estimate."
+  },
+  {
+   "id": "CTH-0324",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The clause about the Commonwealth breaks off (\"so that the Commonwealth, which is—\") and the subject of \"we obviously maintain a close eye on what our asset base is\" is the council, with \"probably more scrutiny\", which the fix reflects."
+  },
+  {
+   "id": "CTH-0324",
+   "field": "ag",
+   "verdict": "accept",
+   "note": "The council CEO's only link between \"the Commonwealth\" and \"the Auditor-General's office\" is a broken-off clause, so the extract doesn't say which Auditor-General is meant."
+  },
+  {
+   "id": "CTH-0325",
+   "field": "stance",
+   "verdict": "accept",
+   "note": "The witness says that without \"the fast implementation, the quick implementation, of the Australian National Audit Office recommendations\" CHSP will deteriorate, which says the recommendations must be implemented, support under STANCE.md (as CTH-0084)."
+  },
+  {
+   "id": "CTH-0327",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The extract says \"One opportunity might be what auditors-general do, which is to publish insight reports\", offering their existing practice as a model, so the current summary reverses it and the fix is faithful."
+  },
+  {
+   "id": "CTH-0328",
+   "field": "stance",
+   "verdict": "accept",
+   "note": "Beyond describing the steps being taken, the official says the ANAO report \"had some very good recommendations\", which speaks well of the office's work, so support (as CTH-0229)."
+  },
+  {
+   "id": "CTH-0333",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The Auditor-General offers to \"present or submit for tabling\" an opening statement and describes what Report No. 12 of 2025-26 \"examined\", giving no finding or recommendation, so Report tabled or noted fits rather than Cites audit findings."
+  },
+  {
+   "id": "CTH-0343",
+   "field": "stance",
+   "verdict": "accept",
+   "note": "Besides \"we agree with those recommendations\", the official says \"one of the helpful things out of the audit was that it does have this sharper focus on the fact that there are shared risks\", which speaks well of the audit, so support."
+  },
+  {
+   "id": "CTH-0344",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The opening statement gives the program's budget share and \"The audit's objective\" but no finding or recommendation, so under the committee rule it is Report tabled or noted, not Cites audit findings."
+  },
+  {
+   "id": "CTH-0353",
+   "field": "stance",
+   "verdict": "accept",
+   "note": "Defence \"welcomes the examination provided by the Australian National Audit Office\" and \"views the audit process as an important opportunity to improve future capability acquisition\", which speaks well of the office's work beyond accepting the recommendations, so support."
+  },
+  {
+   "id": "CTH-0358",
+   "field": "impact",
+   "verdict": "accept",
+   "note": "The only step named is \"We've reviewed our ASDEFCON contracting suite\", which confirmed they \"all currently align\" with payment terms, so no specific change is stated and \"taken some steps based on the ANAO recommendations\" is implementing them, which is accepted, and the quote is exact."
+  },
+  {
+   "id": "CTH-0360",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The member's only reference asks the witness about \"submitting the Auditor-General's report that you had there before to the committee\", a committee step about a report, so Report tabled or noted comes before Passing reference."
+  },
+  {
+   "id": "CTH-0364",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The senator says \"if this committee has made an error of judgement\" and \"I, in particular, but also others, might choose to provide a little bit more caution\", so the current firm \"it would be more cautious\" overstates and the 44-word fix is faithful."
+  },
+  {
+   "id": "CTH-0367",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "\"I didn't read that particular report\" comes in separate answers after a \"…\" and doesn't say which report, so tying it to the Auditor-General's report guesses the question, which the fix avoids."
+  },
+  {
+   "id": "CTH-0374",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The witness hedges (\"I think the QAO actually did some work around that ... I'm not sure, and I'd have to take that on notice\"), and the fix reports the claim as an uncertain one."
+  },
+  {
+   "id": "CTH-0383",
+   "field": "impact",
+   "verdict": "accept",
+   "note": "The current quote leaves out \"It was basically work we did with the Audit Office\", the sentence that credits the office, and the extended 32-word quote is exact and continuous."
+  },
+  {
+   "id": "CTH-0386",
+   "field": "impact",
+   "verdict": "accept",
+   "note": "The official only says \"We certainly have noted the findings of the ANAO report\" and that the already-mentioned \"refresh of target 3 under the national agreement\" addresses methodology issues, without crediting the refresh to the ANAO, so no impact is stated."
+  },
+  {
+   "id": "CTH-0396",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The extract gives the title \"Defence's Collins class submarines life of type extension—planning and implementation\" and pairs it with \"recent media\", and the fix keeps both exactly."
+  },
+  {
+   "id": "CTH-0398",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The senator opens with the motion that \"called on the ANAO to reinstate the major projects report\", a request for audit work, so Seeks audit or referral comes first, as for the version 3.0 MPR motions CTH-0111 and CTH-0117."
+  },
+  {
+   "id": "CTH-0409",
+   "field": "stance",
+   "verdict": "accept",
+   "note": "The Inspector-General says \"I certainly don't have the expertise of ANAO, but I take it very seriously when they say that there's insufficient evidence-based planning\", presenting the office as authoritative, which is support on findings."
+  },
+  {
+   "id": "CTH-0420",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The senator uses \"Not just the Victorian auditor-general had a problem with this project\" as evidence that the project was \"clearly problematic\", using an audit office's view to make a point rather than as an aside."
+  },
+  {
+   "id": "CTH-0428",
+   "field": "impact",
+   "verdict": "accept",
+   "note": "Turning to \"the implementation of the recommendations\", the senator says \"I believe you'd committed to the development of a three-year forward work plan\", a member saying the agency promised a step implementing them, so accepted applies, and the 39-word quote is exact."
+  },
+  {
+   "id": "CTH-0429",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The senator asks the ANAO what share of \"that $425 billion\" it has \"oversight of to audit\" and \"did the ANAO change the report?\", questions about the office itself, which come before Cites audit findings."
+  },
+  {
+   "id": "CTH-0433",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "\"It is not a commentary on where capability stands\" and \"The report would have been addressed to the chancellor\" are separated by a \"…\", so the fix stops treating them as one claim about the report."
+  },
+  {
+   "id": "CTH-0436",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The CEO reminds the committee that the ANAO \"has, for the past year, been conducting a performance audit on our management of this contract\", an audit under way, which is Seeks audit or referral as for CTH-0526 and CTH-0527."
+  },
+  {
+   "id": "CTH-0441",
+   "field": "stance",
+   "verdict": "accept",
+   "note": "The official says \"it was a very thorough report\" and \"we very much appreciate the work that the ANAO did\", praise with a reason that STANCE.md counts as support."
+  },
+  {
+   "id": "CTH-0444",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The official discusses \"an ANAO audit which has not yet been finalised and tabled\" and its effect on public discussion, an audit under way, which is Seeks audit or referral ahead of Passing reference."
+  },
+  {
+   "id": "CTH-0450",
+   "field": "impact",
+   "verdict": "accept",
+   "note": "The senator says \"You have said that you accepted them in full, I believe\" about the ANAO's six recommendations, a member saying the agency accepted them, so accepted applies, and the quote is exact."
+  },
+  {
+   "id": "CTH-0458",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The chair said six to 10 per cent of transactions \"are fraudulent or have an element of fraud in them\", and the 42-word fix restores the qualifier."
+  },
+  {
+   "id": "CTH-0475",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The ANAO's \"same observation\" follows \"She made the point that it requires both\", and the extract never calls the author a legal scholar, so the fix's attribution is the faithful one."
+  },
+  {
+   "id": "CTH-0480",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The finding was about \"gaps in Defence's ability to articulate how we remove users across all employment types in a timely manner\", not gaps in removing users, and the fix restores it."
+  },
+  {
+   "id": "CTH-0463",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The current summary is 46 words, over the 45-word limit, and the fix keeps the extract's $20,000, $140,000 and $40,000 figures in exactly 45 words."
+  },
+  {
+   "id": "CTH-0497",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The Auditor-General describes \"The primary risks identified by the ANAO for the NDIS\", so saying the audits \"found\" the outpacing turns a risk into a finding, and the fix keeps the risk framing."
+  },
+  {
+   "id": "CTH-0503",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The extract says the report found deficiencies \"including some concerns that royalties payable were not being accurately calculated\", and the fix keeps \"concerns that\" rather than presenting them as established."
+  },
+  {
+   "id": "CTH-0510",
+   "field": "stance",
+   "verdict": "accept",
+   "note": "The member says \"The ANAO quite sensibly recommended\" a plan, criticises Health for having \"pushed back\", and presses for \"the ANAO's findings\" to be \"used and taken forward\", which is support on findings."
+  },
+  {
+   "id": "CTH-0528",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The whole answer is about the team \"supporting their analysis, as you'd expect in the ordinary course of supporting audit activity\" for an ANAO audit under way, which is Seeks audit or referral as CTH-0526 and CTH-0527 on the same audit are labelled."
+  },
+  {
+   "id": "CTH-0532",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The official answers by characterising the report (\"The audit office is a very specific report ... The text does refer to the Dreadnought program\"), using the report to answer rather than mentioning it in passing."
+  },
+  {
+   "id": "CTH-0540",
+   "field": "sector",
+   "verdict": "accept",
+   "note": "The senator asks about a key audit matter \"in relation to the 2024-25 financial statements\", and SUMMARIES.md puts financial statements under Finance and budget."
+  },
+  {
+   "id": "CTH-0536",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The extract has only \"No, that is not correct. That is not what the ANAO says\" after a \"…\", so saying the ANAO was claimed to say \"otherwise\" guesses the question, which the fix avoids."
+  },
+  {
+   "id": "CTH-0556",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The senator says \"I'd also like to table the formal demand\" after an earlier cut-off attempt, and the extract doesn't show it was tabled, so \"Sought to table\" is accurate."
+  },
+  {
+   "id": "CTH-0557",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The extract says the report \"stated that the department informed the minister that\" the process \"carries some risk of extending the timeframes\", and the fix keeps the department's advice instead of making it the report's own assessment."
+  },
+  {
+   "id": "CTH-0564",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "\"In line with ANAO recommendations around funding a program\" refers to the tied programs' reporting requirements, while \"the quantum of funding\" comes after a \"…\", so the fix stops joining them."
+  },
+  {
+   "id": "CTH-0567",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The official says \"The ANAO was helpful, again, in steering towards risk based, but it's the program we are already on\", and the fix keeps the qualifier the current summary dropped."
+  },
+  {
+   "id": "CTH-0570",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The quoted passage says \"Its ability to effectively implement the Integrity Strategy is undermined\", not the strategy itself, and the fix says so."
+  },
+  {
+   "id": "CTH-0572",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The extract describes the report as \"into the management and oversight of compliance activities within the Child Care Subsidy program\", and the fix restores \"management and\"."
+  },
+  {
+   "id": "CTH-0582",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The extract never says the matter involves payments, page 143 comes after a \"…\", and the senator's stated reason is that \"an offhand mention in the Treasury's financial reporting is not the most prompt or transparent way\", which the fix follows."
+  },
+  {
+   "id": "CTH-0584",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The official says \"I haven't had those discussions with the ANAO\" and \"we have not had those conversations with the ANAO—or I have not\", so the fix limits it to the official."
+  },
+  {
+   "id": "CTH-0602",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The senator asks how \"you or by extension your office became aware\" without naming the Secretary, and \"this is specifically about spending money unlawfully\" is the senator's framing, which the fix reports as said."
+  },
+  {
+   "id": "CTH-0603",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The speaker is listed only as \"Chief Executive Officer\" and the extract mentions \"the Northern Land Council's full council\" but names no organisation of its own, so \"the organisation\" is safer than \"the corporation\"."
+  },
+  {
+   "id": "CTH-0609",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The senator asks \"It would normally be your role as the ANAO to provide advice ... Is that correct?\", talking about the office's role, which comes before Cites audit findings, as for CTH-0571."
+  },
+  {
+   "id": "CTH-0611",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The extract says \"the Commonwealth procurement practices\" and \"the fear of an ANAO audit\", and the chair adds \"There's a reason they're brakes\", and the fix keeps those terms."
+  },
+  {
+   "id": "CTH-0613",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The senator says \"I was going to ask how similar this is to the failed New South Wales system ... so thank you for clarifying that\", so they didn't ask, and the fix attributes \"failed\" to the senator."
+  },
+  {
+   "id": "CTH-0620",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The chair says \"the role of the committee and the Auditor-General is to work out what's gone on\", talking about the Auditor-General's role, which comes before Report tabled or noted."
+  },
+  {
+   "id": "CTH-0622",
+   "field": "summary",
+   "verdict": "accept",
+   "note": "The Auditor-General said the number alone \"doesn't provide a full and fully meaningful assessment\" and added \"It is a valid indicator\", and the 44-word fix keeps both."
+  },
+  {
+   "id": "CTH-0622",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The Auditor-General also talks about the office's own reporting (\"We produce our reports and then table them in the parliament, and there is a different process for the defence committee\"), which puts Office, powers or funding first, as for CTH-0628."
+  },
+  {
+   "id": "CTH-0625",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The senator asks how many staff work \"on the ANAO compliance\" and \"what's the point of this process\" given \"the manpower that is involved in both the ANAO and Defence working on this report\", which is about the office's work and resources, not a passing mention."
+  },
+  {
+   "id": "CTH-0629",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The senator asks whether the MPR should be \"simpler and shorter\" and how \"the MPRs compare with other jurisdictions\", the design of the office's own report, which is Office, powers or funding as in the version 3.0 decision on CTH-0026."
+  },
+  {
+   "id": "CTH-0630",
+   "field": "kind",
+   "verdict": "accept",
+   "note": "The ANAO officer's whole answer is about how \"we engage with other supreme audit institutions—in this case, the UK and the US—on the Major Projects Report\", the office's own work rather than a passing mention."
+  },
+  {
+   "id": "CTH-0317",
+   "field": "stance",
+   "verdict": "accept",
+   "note": "The office attacked is a state office, which the extract names or places, so the note names it."
+  },
+  {
+   "id": "CTH-0318",
+   "field": "stance",
+   "verdict": "accept",
+   "note": "The office attacked is a state office, which the extract names or places, so the note names it."
+  },
+  {
+   "id": "CTH-0463",
+   "field": "stance",
+   "verdict": "accept",
+   "note": "The office attacked is a state office, which the extract names or places, so the note names it."
+  }
+ ]
+}

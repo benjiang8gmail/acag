@@ -1,0 +1,56 @@
+{
+  "reviewed": 30,
+  "findings": [
+    {
+      "id": "CTH-0223",
+      "field": "impact",
+      "severity": "label",
+      "problem": "The senator states that the department agreed in principle to the Auditor-General's recommendation to write a plan; IMPACT.md counts an agency agreeing to a recommendation, as a member says so, as accepted.",
+      "fix": {
+        "t": "accepted",
+        "what": "The senator said the department agreed only in principle to the Auditor-General's recommendation to write an implementation plan.",
+        "work": "",
+        "quote": "The Auditor-General recommended you write a plan, and the department agreed only in principle."
+      }
+    },
+    {
+      "id": "CTH-0232",
+      "field": "summary",
+      "severity": "overstated",
+      "problem": "The extract says travel 'was not approved as per your departmental guidelines'; dropping the qualifier turns a finding about approval under the guidelines into travel not being approved at all.",
+      "fix": "Asked about growth in standard costs, and cited the ANAO finding that more than 50 per cent of domestic staff travel was not approved as per departmental guidelines and 58 per cent had no travel request, asking whether it was investigated."
+    },
+    {
+      "id": "CTH-0234",
+      "field": "stance",
+      "severity": "label",
+      "problem": "The official says 'I know this language has been used in an ANAO report, but the position is really that the revenue that we collect really reflects the cost of doing business', which disputes the audit's characterisation; STANCE.md makes an official disputing an audit finding attack.",
+      "fix": {
+        "s": "attack",
+        "about": "findings",
+        "why": "Official disputes ANAO report language, saying biosecurity revenue reflects the cost of doing business"
+      }
+    },
+    {
+      "id": "CTH-0236",
+      "field": "kind",
+      "severity": "label",
+      "problem": "The minister uses the previous auditor-general's advice on acquitting election commitments as the evidence that the government followed the rules; that is the point of the remarks, not an aside.",
+      "fix": "Cites audit findings"
+    },
+    {
+      "id": "CTH-0239",
+      "field": "summary",
+      "severity": "minor",
+      "problem": "The extract says the framework was about 'a particular subset of work across the APS', the work that should be done by public servants; the summary says it covered a subset of core Public Service work, which reverses the relationship.",
+      "fix": "Said the strategic commissioning framework dealt with a subset of APS work that should be done by public servants, disagreed with the ANAO's analysis, and suggested the ANAO took a different view of what constitutes core Public Service work."
+    },
+    {
+      "id": "CTH-0245",
+      "field": "kind",
+      "severity": "label",
+      "problem": "The remarks are about receiving copies of the ANAO reports, when drafts were provided and when the first was published, without arguing from findings; that is the subject of the answer, not a passing mention.",
+      "fix": "Report tabled or noted"
+    }
+  ]
+}

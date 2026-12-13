@@ -1,0 +1,76 @@
+{
+ "NSW": {
+  "previous": 108,
+  "rescanned": 138,
+  "matched": 107,
+  "officeMentionsAdded": 38,
+  "newRecords": 31,
+  "newMentions": 41,
+  "fromNewTranscripts": 0,
+  "unmatchedRescanned": [],
+  "unmatchedPrevious": 1
+ },
+ "VIC": {
+  "previous": 258,
+  "rescanned": 268,
+  "matched": 258,
+  "officeMentionsAdded": 89,
+  "newRecords": 8,
+  "newMentions": 10,
+  "fromNewTranscripts": 0,
+  "unmatchedRescanned": [
+   "2026-03-18 Legislative Assembly | International Women’s Day | Richard Riordan | 1 (1 AG)",
+   "2026-02-04 Legislative Assembly | Australia Day | Brad Rowswell | 1 (1 AG)"
+  ],
+  "unmatchedPrevious": 0
+ },
+ "QLD": {
+  "previous": 79,
+  "rescanned": 109,
+  "matched": 79,
+  "officeMentionsAdded": 30,
+  "newRecords": 29,
+  "newMentions": 42,
+  "fromNewTranscripts": 0,
+  "unmatchedRescanned": [
+   "2026-10-15 Legislative Assembly | Health, Environment and Innovation Committee | Miss Doolan | 1 (1 AG)"
+  ],
+  "unmatchedPrevious": 0
+ },
+ "TAS": {
+  "previous": 147,
+  "rescanned": 152,
+  "matched": 144,
+  "officeMentionsAdded": 38,
+  "newRecords": 6,
+  "newMentions": 13,
+  "fromNewTranscripts": 0,
+  "unmatchedRescanned": [
+   "2026-08-13 Legislative Council | Answer to Question - Ashley Youth Detention Centre - Auditor-General Recommendations - Update | Mr Duigan | 1 (1 AG)",
+   "2026-08-12 Legislative Council | Ashley Youth Detention Centre - Auditor-General Recommendations - Update | Mr Duigan | 1 (1 AG)"
+  ],
+  "unmatchedPrevious": 3
+ },
+ "ACT": {
+  "previous": 67,
+  "rescanned": 79,
+  "matched": 67,
+  "officeMentionsAdded": 6,
+  "newRecords": 12,
+  "newMentions": 20,
+  "fromNewTranscripts": 9,
+  "unmatchedRescanned": [],
+  "unmatchedPrevious": 0
+ },
+ "NT": {
+  "previous": 23,
+  "rescanned": 23,
+  "matched": 23,
+  "officeMentionsAdded": 0,
+  "newRecords": 0,
+  "newMentions": 0,
+  "fromNewTranscripts": 0,
+  "unmatchedRescanned": [],
+  "unmatchedPrevious": 0
+ }
+}

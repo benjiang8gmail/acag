@@ -1,0 +1,133 @@
+{
+ "failed": [],
+ "tally": [
+  {
+   "date": "2026-10-27",
+   "name": "LC Tuesday 27 October 2026.docx",
+   "chamber": "Legislative Council",
+   "total": 5,
+   "records": 5,
+   "paragraphs": 1085
+  },
+  {
+   "date": "2026-10-28",
+   "name": "LC Wednesday 28 October 2026.docx",
+   "chamber": "Legislative Council",
+   "total": 5,
+   "records": 5,
+   "paragraphs": 969
+  },
+  {
+   "date": "2026-10-28",
+   "name": "HA Wednesday 28 October 2026.docx",
+   "chamber": "House of Assembly",
+   "total": 8,
+   "records": 8,
+   "paragraphs": 2312
+  },
+  {
+   "date": "2026-10-29",
+   "name": "LC Thursday 29 October 2026.docx",
+   "chamber": "Legislative Council",
+   "total": 0,
+   "records": 0,
+   "paragraphs": 1129
+  },
+  {
+   "date": "2026-10-29",
+   "name": "HA Thursday 29 October 2026.docx",
+   "chamber": "House of Assembly",
+   "total": 0,
+   "records": 0,
+   "paragraphs": 1250
+  },
+  {
+   "date": "2026-11-17",
+   "name": "LC Tuesday 17 November 2026.docx",
+   "chamber": "Legislative Council",
+   "total": 10,
+   "records": 10,
+   "paragraphs": 1182
+  },
+  {
+   "date": "2026-11-17",
+   "name": "HA Tuesday 17 November 2026.docx",
+   "chamber": "House of Assembly",
+   "total": 0,
+   "records": 0,
+   "paragraphs": 1009
+  },
+  {
+   "date": "2026-11-18",
+   "name": "HA Wednesday 18 November 2026.docx",
+   "chamber": "House of Assembly",
+   "total": 1,
+   "records": 1,
+   "paragraphs": 1543
+  },
+  {
+   "date": "2026-11-18",
+   "name": "LC Wednesday 18 November 2026.docx",
+   "chamber": "Legislative Council",
+   "total": 63,
+   "records": 63,
+   "paragraphs": 870
+  },
+  {
+   "date": "2026-11-19",
+   "name": "LC Thursday 19 November 2026.docx",
+   "chamber": "Legislative Council",
+   "total": 38,
+   "records": 38,
+   "paragraphs": 750
+  },
+  {
+   "date": "2026-11-19",
+   "name": "HA Thursday 19 November 2026.docx",
+   "chamber": "House of Assembly",
+   "total": 5,
+   "records": 5,
+   "paragraphs": 1431
+  },
+  {
+   "date": "2026-11-24",
+   "name": "LC Tuesday 24 November 2026.docx",
+   "chamber": "Legislative Council",
+   "total": 2,
+   "records": 2,
+   "paragraphs": 913
+  },
+  {
+   "date": "2026-11-24",
+   "name": "HA Tuesday 24 November 2026.docx",
+   "chamber": "House of Assembly",
+   "total": 6,
+   "records": 6,
+   "paragraphs": 1200
+  },
+  {
+   "date": "2026-11-25",
+   "name": "HA Wednesday 25 November 2026.docx",
+   "chamber": "House of Assembly",
+   "total": 11,
+   "records": 11,
+   "paragraphs": 1460
+  },
+  {
+   "date": "2026-11-26",
+   "name": "HA Thursday 26 November 2026.docx",
+   "chamber": "House of Assembly",
+   "total": 2,
+   "records": 2,
+   "paragraphs": 1162
+  },
+  {
+   "date": "2026-11-27",
+   "name": "QC Friday 27 November 2026.docx",
+   "chamber": "Legislative Council",
+   "total": 0,
+   "records": 0,
+   "paragraphs": 25
+  }
+ ]
+}

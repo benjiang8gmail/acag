@@ -210,7 +210,7 @@ function scanDay(pages) {
       if (/^(papers|documents)$/i.test(r.title)) { r.speaker = null; r.electorate = null; }
       const key = r.speaker ? surnameKey(r.speaker) : null;
       const same = index.filter((s) => s.date === d.date && s.chamber === d.chamber && (!key || (s.speaker && surnameKey(s.speaker) === key)));
-      const anchorText = (r.passage.match(/.{0,30}auditors?[\s-]*generals?.{0,30}/i) || [''])[0].replace(/…/g, '').trim();
+      const anchorText = (r.passage.match(/.{0,30}(?:auditors?[\s-]*generals?|audit\s+office|VAGO).{0,30}/i) || [''])[0].replace(/…/g, '').trim();
       const hit = same.find((s) => norm(s.title) === norm(r.title) && anchorText && norm(s.text).includes(norm(anchorText))) || same.find((s) => anchorText && norm(s.text).includes(norm(anchorText))) || same.find((s) => norm(s.title) === norm(r.title));
       const m = key ? members[key] : null;
       all.push({

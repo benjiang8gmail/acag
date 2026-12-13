@@ -1,40 +1,5 @@
 [
  {
-  "jur": "NSW",
-  "date": "2026-09-15",
-  "title": "Auditor-General",
-  "mentions": 1,
-  "text": "Auditor-General Reports"
- },
- {
-  "jur": "NSW",
-  "date": "2026-08-04",
-  "title": "Auditor-General",
-  "mentions": 1,
-  "text": "Auditor-General Reports"
- },
- {
-  "jur": "NSW",
-  "date": "2026-06-23",
-  "title": "Auditor-General",
-  "mentions": 1,
-  "text": "Auditor-General Reports"
- },
- {
-  "jur": "NSW",
-  "date": "2026-05-26",
-  "title": "Auditor-General",
-  "mentions": 1,
-  "text": "Auditor-General Reports"
- },
- {
-  "jur": "NSW",
-  "date": "2026-05-14",
-  "title": "Auditor-General",
-  "mentions": 1,
-  "text": "Auditor-General Reports"
- },
- {
   "jur": "VIC",
   "date": "2026-09-23",
   "title": "Victorian Auditor-General’s Office",
@@ -141,6 +106,13 @@
  },
  {
   "jur": "QLD",
+  "date": "2026-08-27",
+  "title": "Queensland Audit Office",
+  "mentions": 1,
+  "text": "Queensland Audit Office"
+ },
+ {
+  "jur": "QLD",
   "date": "2026-06-04",
   "title": "Portfolio Committees, Reporting Dates and Referral of Auditor-General’s Report",
   "mentions": 1,
@@ -214,49 +186,49 @@
   "date": "2026-10-29",
   "title": "Auditor-General's Report",
   "mentions": 2,
-  "text": "Auditor-General's Report In committee."
+  "text": "Auditor-General's Report … In committee."
  },
  {
   "jur": "SA",
   "date": "2026-10-28",
   "title": "Auditor-General's Report",
   "mentions": 2,
-  "text": "Auditor-General's Report In committee."
+  "text": "Auditor-General's Report … In committee."
  },
  {
   "jur": "SA",
   "date": "2026-10-27",
   "title": "Auditor-General's Report",
   "mentions": 2,
-  "text": "Auditor-General's Report The Hon. A. KOUTSANTONIS (West Torrens—Treasurer, Minister for Energy and Mining, Minister for Public Sector) (16:27): I move:"
+  "text": "Auditor-General's Report … The Hon. A. KOUTSANTONIS (West Torrens—Treasurer, Minister for Energy and Mining, Minister for Public Sector) (16:27): I move:"
  },
  {
   "jur": "SA",
   "date": "2026-10-15",
   "title": "Auditor-General's Report",
   "mentions": 2,
-  "text": "Auditor-General's Report The Hon. K.A. HILDYARD (Reynell—Minister for Human Services, Minister for Seniors and Ageing Well, Minister for Women) (15:45): I move:"
+  "text": "Auditor-General's Report … The Hon. K.A. HILDYARD (Reynell—Minister for Human Services, Minister for Seniors and Ageing Well, Minister for Women) (15:45): I move:"
  },
  {
   "jur": "SA",
   "date": "2025-11-11",
   "title": "Auditor-General's Report",
   "mentions": 2,
-  "text": "Auditor-General's Report Debate resumed."
+  "text": "Auditor-General's Report … Debate resumed."
  },
  {
   "jur": "SA",
   "date": "2025-11-11",
   "title": "Auditor-General's Report",
   "mentions": 2,
-  "text": "Auditor-General's Report The Hon. K.J. MAHER (Deputy Premier, Minister for Aboriginal Affairs, Attorney-General, Minister for Industrial Relations and Public Sector, Special Minister of State) (15:26): I move:"
+  "text": "Auditor-General's Report … The Hon. K.J. MAHER (Deputy Premier, Minister for Aboriginal Affairs, Attorney-General, Minister for Industrial Relations and Public Sector, Special Minister of State) (15:26): I move:"
  },
  {
   "jur": "SA",
   "date": "2025-11-11",
   "title": "Auditor-General's Report",
   "mentions": 2,
-  "text": "Auditor-General's Report In committee."
+  "text": "Auditor-General's Report … In committee."
  },
  {
   "jur": "TAS",

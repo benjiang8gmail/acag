@@ -1,6 +1,6 @@
 {
  "jur": "SA",
- "overview": "Mentions were mostly members citing Auditor-General reports in debate. Report 9 of 2025 supplied state debt figures in November 2025. Report 7 of 2026 prompted questions on North Adelaide Golf Course consultancies, T2D and hydrogen turbines, mainly in question time and the Auditor-General's Report examinations of 27 to 29 October 2026. The Government Advertising Bill proposed an Auditor-General approval role. Road maintenance, a rural industry fund and Coober Pedy council also drew on audit findings, and several reports were tabled.",
+ "overview": "Mentions were mostly members citing Auditor-General reports in debate. Report 9 of 2025 supplied state debt figures in November 2025. Report 7 of 2026 prompted questions on North Adelaide Golf Course consultancies, T2D and hydrogen turbines, mainly in question time and the Auditor-General's Report examinations of 27 to 29 October 2026; the 10 November examinations turned to Education assets, child protection contracts, ReturnToWorkSA and drought support. The Government Advertising Bill proposed an Auditor-General approval role. Road maintenance, a rural industry fund and Coober Pedy council also drew on audit findings, and several reports were tabled.",
  "issues": [
   {
    "label": "North Adelaide Golf Course consultancy procurement",
@@ -13,7 +13,10 @@
     "SA-0045",
     "SA-0046",
     "SA-0050",
-    "SA-0051"
+    "SA-0051",
+    "SA-0134",
+    "SA-0135",
+    "SA-0140"
    ]
   },
   {
@@ -37,6 +40,7 @@
     "SA-0105",
     "SA-0106",
     "SA-0112",
+    "SA-0137",
     "SA-0113"
    ]
   },
@@ -59,12 +63,13 @@
     "SA-0111",
     "SA-0113",
     "SA-0130",
-    "SA-0131"
+    "SA-0131",
+    "SA-0162"
    ]
   },
   {
    "label": "Government Advertising Bill and Auditor-General's powers",
-   "note": "Debate on a bill giving the Auditor-General breach investigation and pre-election approval powers, which the government opposed; also special investigations and Joint Parliamentary Service access.",
+   "note": "Debate on a bill giving the Auditor-General breach and pre-election advertising powers, which the government opposed; also special investigations, access to records and existing scrutiny powers.",
    "ids": [
     "SA-0009",
     "SA-0010",
@@ -76,7 +81,9 @@
     "SA-0029",
     "SA-0073",
     "SA-0089",
-    "SA-0107"
+    "SA-0107",
+    "SA-0142",
+    "SA-0154"
    ]
   },
   {
@@ -189,6 +196,29 @@
     "SA-0129"
    ],
    "gist": "House of Assembly committee examination of the 2024-25 Auditor-General's Report: SA Housing Trust maintenance backlog and IT controls, child protection expenses and payments, and CFS PPC cleaning compliance, with some findings said to be repeated from earlier years."
+  },
+  {
+   "ids": [
+    "SA-0143",
+    "SA-0144",
+    "SA-0145",
+    "SA-0146",
+    "SA-0147",
+    "SA-0148"
+   ],
+   "gist": "Committee examination of ministers on the Auditor-General's 2025-26 Report, with the Chair keeping questions to the report. Members cited findings on Education's asset information strategy, maintenance autoapprovals and child protection spending; ministers said the Auditor-General acknowledged improvements and that a $126 million budget comparison ignored funding adjustments."
+  },
+  {
+   "ids": [
+    "SA-0149",
+    "SA-0150",
+    "SA-0151",
+    "SA-0152",
+    "SA-0153",
+    "SA-0154",
+    "SA-0155"
+   ],
+   "gist": "Committee of the Whole examination of ministers on the Auditor-General's annual report. Members asked about ReturnToWorkSA's premium rate, Victims of Crime Fund payroll, Voice entity audits, drought support, CreateSA and a QRIDA agreement; ministers took questions on notice, and one said the agreement did not limit the Auditor-General's powers."
   }
  ],
  "items": {
@@ -403,9 +433,9 @@
    "ag": "Home"
   },
   "SA-0036": {
-   "summary": "Responded to the Auditor-General's finding that the Department of State Development had not defined how often to monitor SmartyGrants vendor security controls, describing the cloud-based grants system as used since 2022 and holding sensitive applicant information.",
+   "summary": "Responded to the Auditor-General's finding that the Department of State Development had not defined how often to monitor SmartyGrants vendor security controls, saying the system holds sensitive applicant information and the Audit Office of South Australia recommended a security risk assessment.",
    "kind": "Cites audit findings",
-   "sector": "Other",
+   "sector": "Major projects and procurement",
    "ag": "Home"
   },
   "SA-0037": {
@@ -925,8 +955,8 @@
    "ag": "Home"
   },
   "SA-0123": {
-   "summary": "Moved to refer the Auditor-General's 2024-25 report to a Committee of the Whole for one hour of questions, then said the Victims of Crime Fund held $195 million at 31 October 2025, with significant National Redress Scheme calls on it.",
-   "kind": "Report tabled or noted",
+   "summary": "Moved to refer the Auditor-General's 2024-25 report to a Committee of the Whole, said the Victims of Crime Fund held $195 million at 31 October 2025, and said the audit office found no errors in court leave management but recommended systematising judges' leave.",
+   "kind": "Cites audit findings",
    "sector": "Justice and police",
    "ag": "Home"
   },
@@ -976,6 +1006,198 @@
    "summary": "Auditor-General's Report 9 of 2025, State finances: insights on the 2025-26 Budget, tabled in the Legislative Council, listed with a joint inspection report on the Adelaide Youth Training Centre.",
    "kind": "Report tabled or noted",
    "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "SA-0132": {
+   "summary": "Lists papers tabled as Reports, 2025-26, naming the Audit Office of South Australia and the Australian Energy Market Commission.",
+   "kind": "Report tabled or noted",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "SA-0133": {
+   "summary": "Lists papers tabled as Annual Reports 2025-26, naming the Audit Office of South Australia and Infrastructure SA.",
+   "kind": "Report tabled or noted",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "SA-0134": {
+   "summary": "Cited the Auditor-General's Report on the LIV Golf project, quoting its finding that standard safeguards around business cases were set aside for the $45 million project, and called it an extraordinary indictment of the government.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "SA-0135": {
+   "summary": "Said the Auditor-General's Report showed the government approved a series of contracts below the disclosure threshold, a practice the Auditor-General has said is of significant concern, and argued the government is concealing facts.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "SA-0136": {
+   "summary": "Asked why a toilet block with identified asbestos at Yorketown Area School remains on the minor works program, noting an earlier question asked during the Auditor-General's Report examination.",
+   "kind": "Passing reference",
+   "sector": "Education and training",
+   "ag": "Home"
+  },
+  "SA-0137": {
+   "summary": "Said the opposition was backing away from claims that the Auditor-General made an accusation, and said the project is under some pressure while the government holds contractors to the budgeted number.",
+   "kind": "Passing reference",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "SA-0138": {
+   "summary": "Began an answer on aged-care restrictive practices by noting the member had asked about this area during the examination of the Auditor-General's Report.",
+   "kind": "Passing reference",
+   "sector": "Community and social services",
+   "ag": "Home"
+  },
+  "SA-0139": {
+   "summary": "Answered, on advice, that the Auditor-General's report referenced 35 sites holding SASIF funds over $3 million at 31 December 2025, and gave Audit Office of South Australia-based counts of auto-approved jobs: 134 in Bragg and 555 in Narungga.",
+   "kind": "Cites audit findings",
+   "sector": "Education and training",
+   "ag": "Home"
+  },
+  "SA-0140": {
+   "summary": "Cited the Auditor-General's October findings that work on the $45 million North Adelaide Golf Course redevelopment began before the primary construction contract was signed, and asked about value for money and assurances on procurement deficiencies.",
+   "kind": "Cites audit findings",
+   "sector": "Major projects and procurement",
+   "ag": "Home"
+  },
+  "SA-0141": {
+   "summary": "Said the Auditor-General reported the Construction Industry Training Board held $59.4 million at 31 December 2025, including $48.8 million with Funds SA, and questioned why funds accumulate instead of supporting training.",
+   "kind": "Cites audit findings",
+   "sector": "Education and training",
+   "ag": "Home"
+  },
+  "SA-0142": {
+   "summary": "Argued against a select committee, saying the Auditor-General, the ICAC, SA Police and other bodies already cover the matters raised, and called the proposal grandstanding.",
+   "kind": "Passing reference",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "SA-0143": {
+   "summary": "Opened the committee examination of the Report of the Auditor-General 2025-26, reminded members questions must reference the report, and said a Coroner's inquest was not part of the Auditor-General's reference.",
+   "kind": "Report tabled or noted",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "SA-0144": {
+   "summary": "Referred to the Auditor-General's opinion letter dated 23 September 2026 and the financial statements for the year ended 30 June 2026, including income from fees and charges, while questioning The Hon. M.E. Brown.",
+   "kind": "Cites audit findings",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "SA-0145": {
+   "summary": "Said the committee was there to examine the Auditor-General's Report and that questions about SAPOL were straying a little from it.",
+   "kind": "Passing reference",
+   "sector": "Justice and police",
+   "ag": "Home"
+  },
+  "SA-0146": {
+   "summary": "Asked why Education is yet to establish an asset information strategy and guidelines, citing Part C page 59 and saying the Auditor-General first alerted the department to the issue in 2020.",
+   "kind": "Cites audit findings",
+   "sector": "Education and training",
+   "ag": "Home"
+  },
+  "SA-0147": {
+   "summary": "Said the department and Ventia had implemented strategies that significantly reduced autoapprovals, and that the Auditor-General acknowledged these improvements.",
+   "kind": "Cites audit findings",
+   "sector": "Education and training",
+   "ag": "Home"
+  },
+  "SA-0148": {
+   "summary": "Cited the Auditor-General's Report on contractual arrangements and its encouragement of market testing, said the SA Audit Office also recognised benefits of longer contracts with NGOs, and claimed the $126 million budget comparison ignores funding adjustments.",
+   "kind": "Cites audit findings",
+   "sector": "Community and social services",
+   "ag": "Home"
+  },
+  "SA-0149": {
+   "summary": "Moved that the Auditor-General's annual report for the year ended 30 June 2026 go to a Committee of the Whole, and said, on advice, that ReturnToWorkSA acted consistently with the Auditor-General's recommendation on the average premium rate.",
+   "kind": "Cites audit findings",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "SA-0150": {
+   "summary": "Asked whether questions on the Auditor-General's Report could go to another minister, then referred to Report 7 of 2026, Part A: Executive summary, to ask about the South Australian Drought Loan Scheme and drought support package.",
+   "kind": "Cites audit findings",
+   "sector": "Other",
+   "ag": "Home"
+  },
+  "SA-0151": {
+   "summary": "Asked about the Auditor-General's concerns over review of Victims of Crime Fund payroll costs, why Voice entity audits were not in the annual report, and the report's figure of 1.8 per cent of the announced $200 million disbursed to farmers.",
+   "kind": "Cites audit findings",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "SA-0152": {
+   "summary": "Asked why ReturnToWorkSA excludes GST and work health and safety fees from its average premium rate calculation and who authorised that, saying the Auditor-General has identified it as an issue.",
+   "kind": "Cites audit findings",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "SA-0153": {
+   "summary": "Asked, citing page 40 and Part C page 287 of the Auditor-General's reports, about the transfer of CreateSA between departments and additional staff for the Cultural Institutions Storage Facility and A Place to Create initiatives.",
+   "kind": "Cites audit findings",
+   "sector": "Other",
+   "ag": "Home"
+  },
+  "SA-0154": {
+   "summary": "Said the Auditor-General has statutory powers under the Public Finance Act, disputed the characterisation of the QRIDA memorandum of understanding finding, and said PIRSA is asking QRIDA to vary it to confirm the Auditor-General's access.",
+   "kind": "Office, powers or funding",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "SA-0155": {
+   "summary": "Concluded the examination of the Auditor-General's Report after The Hon. E.S. Bourke agreed to provide information.",
+   "kind": "Report tabled or noted",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "SA-0156": {
+   "summary": "Said grant programs administered by ORSR are subject to an annual audit by the Audit Office of South Australia, providing further assurance on compliance with governance requirements.",
+   "kind": "Passing reference",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "SA-0157": {
+   "summary": "Replied to an estimates question that, for the Audit Office of South Australia, spending on consultants and contractors, including the vendor, total cost and nature of work, will be detailed in annual reports published by agencies.",
+   "kind": "Office, powers or funding",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "SA-0158": {
+   "summary": "Replied to an estimates question about the Audit Office of South Australia, saying marketing activity reports and annual media expenditure are proactively disclosed on the DPC website and pointing to a table of budgeted communication and promotion staffing.",
+   "kind": "Office, powers or funding",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "SA-0159": {
+   "summary": "Replied that the Audit Office of South Australia does not administer grant programs or funds and does not make grants.",
+   "kind": "Office, powers or funding",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "SA-0160": {
+   "summary": "Replied to an estimates question that the Audit Office of South Australia has made $0 in executive termination payments since 1 July 2025, and referred to executive appointments made and positions abolished since then.",
+   "kind": "Office, powers or funding",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "SA-0161": {
+   "summary": "Opened the estimates committee's examination of budget lines including the Audit Office of South Australia, with the Premier appearing, and later declared the examination of its proposed payments closed.",
+   "kind": "Passing reference",
+   "sector": "Integrity and governance",
+   "ag": "Home"
+  },
+  "SA-0162": {
+   "summary": "Said only one of 28 government agencies spent within its means this financial year, the audit office, and that the agencies blew their budgets by a combined $1.3 billion.",
+   "kind": "Passing reference",
+   "sector": "Finance and budget",
+   "ag": "Home"
+  },
+  "SA-0163": {
+   "summary": "Lists the Audit Office of South Australia among the 2024-25 reports tabled in the Legislative Council.",
+   "kind": "Report tabled or noted",
+   "sector": "Integrity and governance",
    "ag": "Home"
   }
  }

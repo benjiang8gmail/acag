@@ -1,0 +1,635 @@
+{
+ "jur": "QLD",
+ "items": {
+  "QLD-0081": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0082": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0083": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0001": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0002": {
+   "s": "support",
+   "about": "findings",
+   "why": "Applauds the Queensland Audit Office's call for games transparency and calls its comments prescient"
+  },
+  "QLD-0003": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0004": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0005": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0006": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0007": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0008": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0009": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0010": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0011": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0012": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0084": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0013": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0085": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0086": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0087": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0088": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0089": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0014": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0015": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0016": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0018": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0019": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0020": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0021": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0022": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0023": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0024": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0090": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0025": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0026": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0027": {
+   "s": "support",
+   "about": "findings",
+   "why": "Calls the Auditor-General's ecotourism report excellent and congratulates the Auditor-General"
+  },
+  "QLD-0028": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0029": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0030": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0031": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0032": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0033": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0034": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0091": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0092": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0093": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0094": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0095": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0035": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0036": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0037": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0038": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0039": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0040": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0041": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0042": {
+   "s": "support",
+   "about": "general",
+   "why": "Thanks the Auditor-General and staff for independent work on public sector performance"
+  },
+  "QLD-0043": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0044": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0045": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0046": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0047": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0048": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0096": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0049": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0050": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0051": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0052": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0053": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0097": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0054": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0098": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0055": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0056": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0099": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0057": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0100": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0101": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0102": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0058": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0059": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0060": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0061": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0103": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0062": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0063": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0104": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0064": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0065": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0066": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0105": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0106": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0067": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0107": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0108": {
+   "s": "support",
+   "about": "independence",
+   "why": "Wants victim data sent to the Queensland Audit Office as genuinely independent and honest"
+  },
+  "QLD-0068": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0069": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0070": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0071": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0072": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0073": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0074": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0075": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0076": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0077": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0078": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0079": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0109": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0080": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0110": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0111": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0112": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0113": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0114": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0115": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0116": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0117": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0118": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0119": {
+   "s": "support",
+   "about": "general",
+   "why": "Says the Auditor-General provides an important check and balance on government and public sector spending"
+  },
+  "QLD-0120": {
+   "s": "support",
+   "about": "findings",
+   "why": "Says the Auditor-General's report provides valuable guidance for delivering the games with accountability"
+  },
+  "QLD-0121": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0122": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0123": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0124": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0125": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0126": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "QLD-0127": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  }
+ }
+}

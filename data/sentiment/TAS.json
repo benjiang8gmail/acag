@@ -735,6 +735,36 @@
    "s": "neutral",
    "who": "",
    "what": ""
+  },
+  "TAS-0153": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "TAS-0154": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "TAS-0155": {
+   "s": "attack",
+   "who": "government",
+   "what": "Cut of apparently $300,000 to Tasmanian Audit Office, roughly halving planned performance audits"
+  },
+  "TAS-0156": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "TAS-0157": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "TAS-0158": {
+   "s": "attack",
+   "who": "government",
+   "what": "Audit Office funding cut after interim Budget with further cuts over forward Estimates"
   }
  },
  "themes": {

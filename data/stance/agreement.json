@@ -1,0 +1,11 @@
+{
+ "n": 272,
+ "design": "All 136 first-read attack and support labels plus 136 random neutral ones, shuffled; second reader blind to the first labels",
+ "agree": 91.5,
+ "kappa": 0.84,
+ "attackConfirmed": "7 of 7",
+ "supportConfirmed": "110 of 129",
+ "neutralConfirmed": "132 of 136",
+ "opposite": 0,
+ "note": "A second, independent AI reader labelled 272 contributions without seeing the first labels: every attack and support from the first read, plus 136 random neutral ones. They gave the same label 92% of the time (kappa 0.84). All 7 attacks were confirmed, and the differences were almost all support against neutral. Each difference was then decided against the extract."
+}

@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-11-19",
+  "chamber": "Legislative Assembly",
+  "debate": "State Development, Infrastructure and Works Committee",
+  "ids": [
+   "QLD-0112",
+   "QLD-0113",
+   "QLD-0114",
+   "QLD-0115",
+   "QLD-0116",
+   "QLD-0117",
+   "QLD-0118",
+   "QLD-0119",
+   "QLD-0120",
+   "QLD-0121",
+   "QLD-0122"
+  ]
+ },
+ {
+  "date": "2026-10-29",
+  "chamber": "Legislative Assembly",
+  "debate": "Breach Bail, Go to Jail and Other Legislation Amendment Bill",
+  "ids": [
+   "QLD-0081",
+   "QLD-0082",
+   "QLD-0083"
+  ]
+ },
+ {
   "date": "2026-10-29",
   "chamber": "Legislative Assembly",
   "debate": "State Development, Infrastructure and Works Committee",
@@ -15,6 +43,19 @@
    "QLD-0009",
    "QLD-0010",
    "QLD-0011"
+  ]
+ },
+ {
+  "date": "2026-10-27",
+  "chamber": "Legislative Assembly",
+  "debate": "Breach Bail, Go to Jail and Other Legislation Amendment Bill",
+  "ids": [
+   "QLD-0013",
+   "QLD-0085",
+   "QLD-0086",
+   "QLD-0087",
+   "QLD-0088",
+   "QLD-0089"
   ]
  },
  {
@@ -38,7 +79,8 @@
    "QLD-0021",
    "QLD-0022",
    "QLD-0023",
-   "QLD-0024"
+   "QLD-0024",
+   "QLD-0090"
   ]
  },
  {
@@ -52,7 +94,10 @@
    "QLD-0031",
    "QLD-0032",
    "QLD-0033",
-   "QLD-0034"
+   "QLD-0034",
+   "QLD-0091",
+   "QLD-0092",
+   "QLD-0093"
   ]
  },
  {
@@ -89,7 +134,8 @@
   "ids": [
    "QLD-0059",
    "QLD-0060",
-   "QLD-0061"
+   "QLD-0061",
+   "QLD-0103"
   ]
  }
 ]

@@ -1,6 +1,6 @@
 <title>Auditor-General in Hansard: sentiment</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Every mention of an Auditor-General in the Hansard of Australia's six states and two territories, summarised, marked as attack, praise or neutral, and linked to the original record.">
+<meta name="description" content="Every mention of an Auditor-General in the Hansard of the Commonwealth Parliament and Australia's six states and two territories, summarised, marked as attack, praise or neutral, and linked to the original record.">
 <style>/*__FONTS__*/</style>
 <style>
 /* Layout: a parliamentary reading room. Masthead, one sticky filter row, the figures and heat table,
@@ -150,7 +150,7 @@ tfoot th { color: var(--ink); }
 .sheet-num { text-align: right; flex: none; }
 .sheet-num b { display: block; font-size: 24px; line-height: 1.05; font-weight: 700; }
 .sheet-num span { font-size: 12px; color: var(--ink-3); }
-.spark { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2px; align-items: end; height: 26px; }
+.spark { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 2px; align-items: end; height: 26px; }
 .spark i { display: block; background: var(--accent); border-radius: 2px 2px 0 0; min-height: 1px; opacity: .85; }
 .spark-axis { display: flex; justify-content: space-between; font-size: 11px; color: var(--ink-3); margin-top: 1px; }
 .issues { display: grid; gap: 4px; padding: 0; margin: 0; list-style: none; }
@@ -173,6 +173,7 @@ tfoot th { color: var(--ink); }
 .date { color: var(--ink-2); font-weight: 500; font-variant-numeric: tabular-nums; }
 .chamber::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 5px; background: var(--lower); }
 .chamber.upper::before { background: var(--upper); border-radius: 50%; }
+.chamber.joint::before { background: linear-gradient(90deg, var(--lower) 50%, var(--upper) 50%); }
 .debate h3 { font-size: 16px; font-weight: 600; line-height: 1.3; margin-top: 3px; overflow-wrap: anywhere; }
 .proc { font-size: 13px; color: var(--ink-3); }
 .gist { margin-top: 6px; padding: 7px 10px; background: var(--surface-2); border-radius: 5px; font-size: 14px; }
@@ -276,7 +277,7 @@ table.sent td.n, table.sent td.net { white-space: nowrap; }
 <!--BODY-->
 <header class="mast">
   <div class="wrap">
-    <div class="eyebrow">Australian state and territory parliaments</div>
+    <div class="eyebrow">Australian Commonwealth, state and territory parliaments</div>
     <h1>Auditor-General in Hansard</h1>
     <p id="lede"></p>
     <nav class="jump" aria-label="Sections">
@@ -311,20 +312,20 @@ table.sent td.n, table.sent td.net { white-space: nowrap; }
       <div class="panel hero">
         <div><div class="hero-num" id="k-mentions"></div><div class="hero-label" id="k-mentions-l"></div></div>
         <div class="tiles">
-          <div><div class="tile-v" id="k-turns"></div><div class="tile-l">Member contributions</div></div>
+          <div><div class="tile-v" id="k-turns"></div><div class="tile-l">Contributions</div></div>
           <div><div class="tile-v" id="k-debates"></div><div class="tile-l">Debates</div></div>
-          <div><div class="tile-v" id="k-days"></div><div class="tile-l">Sitting days with a mention</div></div>
+          <div><div class="tile-v" id="k-days"></div><div class="tile-l">Days with a mention</div></div>
         </div>
       </div>
       <div class="panel national">
-        <h3>The year in brief <span class="ai-tag">AI summary</span></h3>
+        <h3>In brief <span class="ai-tag">AI summary</span></h3>
         <div id="national"></div>
       </div>
     </div>
   </section>
 
   <section id="sentiment" aria-labelledby="h-sent">
-    <div class="section-head"><h2 id="h-sent">Sentiment</h2><p>How members used each reference to an Auditor-General. Numbers follow your filters, and each member contribution counts once.</p></div>
+    <div class="section-head"><h2 id="h-sent">Sentiment</h2><p>How members used each reference to an Auditor-General. Numbers follow your filters, and each contribution counts once.</p></div>
     <div class="sent-grid">
       <div class="panel sent-panel">
         <div class="sent-tiles" id="s-tiles"></div>
@@ -365,7 +366,7 @@ table.sent td.n, table.sent td.net { white-space: nowrap; }
   </section>
 
   <section id="states" aria-labelledby="h-states">
-    <div class="section-head"><h2 id="h-states">By jurisdiction</h2><p>Select an issue to filter the record to the contributions behind it. Numbers follow your filters; the written summaries cover the full 12 months.</p></div>
+    <div class="section-head"><h2 id="h-states">By jurisdiction</h2><p>Select an issue to filter the record to the contributions behind it. Numbers follow your filters; the written summaries cover the whole period.</p></div>
     <div class="sheets" id="sheets"></div>
   </section>
 
@@ -404,14 +405,16 @@ table.sent td.n, table.sent td.net { white-space: nowrap; }
   const JMAP = Object.fromEntries(JUR.map((j) => [j.code, j]));
   const MONTHS = DATA.months;
   const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  const MENTION = /\bauditors?[\s ]*[-‐‑‒–—]?[\s ]*generals?\b/gi;
+  const MENTION = /\bauditors?[\s ]*[-‐‑‒–—]?[\s ]*generals?\b|\b(?<!internal[\s\u00a0]+)audit[\s\u00a0]+office\b|\b(?:VAGO|QAO|ANAO)\b/gi;
   const $ = (id) => document.getElementById(id);
   const fmt = (n) => n.toLocaleString('en-AU');
   const plural = (n, s, p) => `${fmt(n)} ${n === 1 ? s : p || s + 's'}`;
   const nice = (d) => { const [y, m, day] = d.split('-'); return `${Number(day)} ${MON[Number(m) - 1]} ${y}`; };
   const monthLabel = (m) => { const [y, mo] = m.split('-'); return `${MON[Number(mo) - 1]} ${y}`; };
   const debateKey = (r) => `${r.j}|${r.d}|${r.c}|${r.t}`;
-  const isUpper = (c) => /council/i.test(c || '');
+  const isUpper = (c) => /council|senate/i.test(c || '');
+  // Commonwealth joint committees sit with members of both houses, so they are neither.
+  const houseOf = (c) => (/^joint committee$/i.test(c || '') ? 'joint' : isUpper(c) ? 'upper' : 'lower');
 
   function h(tag, props, ...kids) {
     const e = document.createElement(tag);
@@ -444,7 +447,7 @@ table.sent td.n, table.sent td.net { white-space: nowrap; }
       if (state.ag && r.ag !== state.ag) return false;
       if (state.sent && !skip.sent && r.sn !== state.sent) return false;
       if (state.who && !skip.who && r.who !== state.who) return false;
-      if (state.house && (state.house === 'upper') !== isUpper(r.c)) return false;
+      if (state.house && houseOf(r.c) !== state.house) return false;
       if (state.from && r.d < state.from) return false;
       if (state.to && r.d > state.to) return false;
       if (state.issue && !state.issue.ids.has(r.id)) return false;
@@ -661,7 +664,7 @@ table.sent td.n, table.sent td.net { white-space: nowrap; }
   function renderThemes() {
     const j = state.jur ? JMAP[state.jur] : null;
     const src = j ? DATA.sentiment.jurisdictions[j.code] : DATA.sentiment.national;
-    $('themes-scope').textContent = j ? j.name : 'All eight parliaments. Select a jurisdiction for its own list.';
+    $('themes-scope').textContent = j ? j.name : `All ${JUR.length} parliaments. Select a jurisdiction for its own list.`;
     const list = (id, word, items) => {
       $(id).replaceChildren(...(items.length ? items.map((t) => {
         const pressed = state.issue && state.issue.theme && state.issue.label === t.label && state.issue.jur === state.jur;
@@ -784,7 +787,7 @@ table.sent td.n, table.sent td.net { white-space: nowrap; }
           h('div', { class: 'debate-meta' },
             h('span', { class: 'jur', title: JMAP[r.j].name, text: r.j }),
             h('span', { class: 'date', text: nice(r.d) }),
-            h('span', { class: `chamber ${isUpper(r.c) ? 'upper' : ''}`, text: r.c }),
+            h('span', { class: `chamber ${houseOf(r.c) === 'lower' ? '' : houseOf(r.c)}`, text: r.c }),
             d.turns.length > 1 ? h('span', { text: `${plural(d.mentions, 'mention')} by ${d.turns.length} speakers` }) : null),
           h('h3', { text: r.t }),
           r.p ? h('div', { class: 'proc', text: r.p }) : null,
@@ -810,7 +813,7 @@ table.sent td.n, table.sent td.net { white-space: nowrap; }
     if (state.kind) bits.push(state.kind);
     if (state.sector) bits.push(state.sector);
     if (state.ag) bits.push(`${state.ag} Auditor-General`);
-    if (state.house) bits.push(state.house === 'upper' ? 'Upper houses' : 'Lower or single houses');
+    if (state.house) bits.push({ upper: 'Upper houses', lower: 'Lower or single houses', joint: 'Joint committees' }[state.house]);
     if (state.from || state.to) bits.push(`${state.from ? nice(state.from) : 'start'} to ${state.to ? nice(state.to) : 'end'}`);
     if (state.q) bits.push(`“${state.q}”`);
     const s = $('status');
@@ -859,7 +862,7 @@ table.sent td.n, table.sent td.net { white-space: nowrap; }
   fillSelect('f-sector', 'All policy areas', DATA.sectors);
   fillSelect('f-sent', 'All sentiment', SENT.map((s) => [s.key, `${s.label} (${s.colour})`]));
   fillSelect('f-who', 'Any target', WHO.map((w) => [w.key, `Target: ${w.label}`]));
-  fillSelect('f-house', 'All houses', [['lower', 'Lower or single houses'], ['upper', 'Upper houses']]);
+  fillSelect('f-house', 'All houses', [['lower', 'Lower or single houses'], ['upper', 'Upper houses'], ['joint', 'Joint committees']]);
   $('f-from').min = $('f-to').min = DATA.window.from;
   $('f-from').max = $('f-to').max = DATA.window.to;
 
@@ -916,7 +919,7 @@ table.sent td.n, table.sent td.net { white-space: nowrap; }
   $('foot').textContent = DATA.footer;
   renderScale();
 
-  // Every load starts on All jurisdictions and the full 12 months. Filters aren't kept in the address, and an old "#NSW" is cleared.
+  // Every load starts on All jurisdictions and the whole period. Filters aren't kept in the address, and an old "#NSW" is cleared.
   if (JMAP[(location.hash || '').slice(1).toUpperCase()]) { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { /* Some viewers block URL changes; the filters are unaffected. */ } }
   render();
   $('status').hidden = !hasFilters();

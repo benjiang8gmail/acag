@@ -1,0 +1,2167 @@
+{
+ "items": {
+  "CTH-0001": {
+   "t": "none"
+  },
+  "CTH-0002": {
+   "t": "none"
+  },
+  "CTH-0003": {
+   "t": "none"
+  },
+  "CTH-0004": {
+   "t": "none"
+  },
+  "CTH-0005": {
+   "t": "none"
+  },
+  "CTH-0006": {
+   "t": "none"
+  },
+  "CTH-0007": {
+   "t": "none"
+  },
+  "CTH-0008": {
+   "t": "none"
+  },
+  "CTH-0009": {
+   "t": "none"
+  },
+  "CTH-0192": {
+   "t": "none"
+  },
+  "CTH-0193": {
+   "t": "none"
+  },
+  "CTH-0194": {
+   "t": "none"
+  },
+  "CTH-0010": {
+   "t": "none"
+  },
+  "CTH-0195": {
+   "t": "none"
+  },
+  "CTH-0011": {
+   "t": "none"
+  },
+  "CTH-0012": {
+   "t": "none"
+  },
+  "CTH-0013": {
+   "t": "none"
+  },
+  "CTH-0014": {
+   "t": "none"
+  },
+  "CTH-0196": {
+   "t": "none"
+  },
+  "CTH-0197": {
+   "t": "none"
+  },
+  "CTH-0198": {
+   "t": "none"
+  },
+  "CTH-0199": {
+   "t": "none"
+  },
+  "CTH-0200": {
+   "t": "none"
+  },
+  "CTH-0201": {
+   "t": "change",
+   "what": "The ANAO said its audits, with JCPAA inquiries, contributed to 2024 changes to the Commonwealth Grants Rules and Principles.",
+   "work": "ANAO audit reports on grant programs",
+   "quote": "The audits, together with the JCPAA inquiries, contributed to the 2024 changes made to what are now known as the Commonwealth Grants Rules and Principles."
+  },
+  "CTH-0202": {
+   "t": "none"
+  },
+  "CTH-0203": {
+   "t": "none"
+  },
+  "CTH-0204": {
+   "t": "accepted",
+   "what": "Treasury said it accepted an ANAO recommendation and is working on implementing it.",
+   "work": "",
+   "quote": "Treasury has accepted that recommendation, and we're working on implementing it."
+  },
+  "CTH-0205": {
+   "t": "none"
+  },
+  "CTH-0206": {
+   "t": "none"
+  },
+  "CTH-0207": {
+   "t": "none"
+  },
+  "CTH-0208": {
+   "t": "none"
+  },
+  "CTH-0209": {
+   "t": "none"
+  },
+  "CTH-0210": {
+   "t": "none"
+  },
+  "CTH-0211": {
+   "t": "none"
+  },
+  "CTH-0212": {
+   "t": "none"
+  },
+  "CTH-0213": {
+   "t": "none"
+  },
+  "CTH-0214": {
+   "t": "none"
+  },
+  "CTH-0215": {
+   "t": "none"
+  },
+  "CTH-0216": {
+   "t": "accepted",
+   "what": "The Defence secretary said the department accepted the ANAO's recommendations and worked to make improvements.",
+   "work": "",
+   "quote": "We have accepted their recommendations and have worked to undertake improvements."
+  },
+  "CTH-0217": {
+   "t": "none"
+  },
+  "CTH-0218": {
+   "t": "none"
+  },
+  "CTH-0219": {
+   "t": "none"
+  },
+  "CTH-0220": {
+   "t": "change",
+   "what": "The department said steps were taken, following the ANAO review's findings, to improve information given to independent decision-makers.",
+   "work": "the ANAO review",
+   "quote": "a range of steps have been taken to support quality, enhanced process work to ensure that information is complete before it is provided to an independent decision-maker"
+  },
+  "CTH-0015": {
+   "t": "none"
+  },
+  "CTH-0221": {
+   "t": "none"
+  },
+  "CTH-0222": {
+   "t": "none"
+  },
+  "CTH-0223": {
+   "t": "accepted",
+   "what": "The senator said the department agreed only in principle to the Auditor-General's recommendation to write an implementation plan.",
+   "work": "",
+   "quote": "The Auditor-General recommended you write a plan, and the department agreed only in principle."
+  },
+  "CTH-0016": {
+   "t": "none"
+  },
+  "CTH-0224": {
+   "t": "none"
+  },
+  "CTH-0225": {
+   "t": "none"
+  },
+  "CTH-0226": {
+   "t": "none"
+  },
+  "CTH-0227": {
+   "t": "none"
+  },
+  "CTH-0228": {
+   "t": "none"
+  },
+  "CTH-0229": {
+   "t": "accepted",
+   "what": "The department secretary said the department agreed with all the ANAO recommendations and began addressing them before the report arrived.",
+   "work": "the ANAO report on cost recovery administration",
+   "quote": "We have agreed with all the ANAO recommendations. We started addressing them well before the ANAO report landed with us in the middle of the year."
+  },
+  "CTH-0230": {
+   "t": "none"
+  },
+  "CTH-0231": {
+   "t": "change",
+   "what": "The department said it implemented a rolling program of activity-based costings at business process level, as the ANAO recommended.",
+   "work": "the ANAO's recommendation to assess costs at business process level",
+   "quote": "We have now implemented a process where we have a rolling program of activity-based costings to go and assess at that business process level."
+  },
+  "CTH-0232": {
+   "t": "none"
+  },
+  "CTH-0233": {
+   "t": "none"
+  },
+  "CTH-0234": {
+   "t": "none"
+  },
+  "CTH-0235": {
+   "t": "none"
+  },
+  "CTH-0236": {
+   "t": "none"
+  },
+  "CTH-0237": {
+   "t": "none"
+  },
+  "CTH-0238": {
+   "t": "none"
+  },
+  "CTH-0239": {
+   "t": "none"
+  },
+  "CTH-0240": {
+   "t": "none"
+  },
+  "CTH-0241": {
+   "t": "none"
+  },
+  "CTH-0242": {
+   "t": "none"
+  },
+  "CTH-0243": {
+   "t": "accepted",
+   "what": "The Registrar said the office agreed to the ANAO audit recommendation to conduct an evaluation program, which has not yet been done.",
+   "work": "the ANAO audit report",
+   "quote": "We haven't done an evaluation. We have agreed to the recommendation of the ANAO audit report to conduct an evaluation program."
+  },
+  "CTH-0244": {
+   "t": "none"
+  },
+  "CTH-0017": {
+   "t": "none"
+  },
+  "CTH-0245": {
+   "t": "none"
+  },
+  "CTH-0246": {
+   "t": "none"
+  },
+  "CTH-0247": {
+   "t": "none"
+  },
+  "CTH-0248": {
+   "t": "accepted",
+   "what": "Services Australia said one recommendation is implemented and closed, and four are on track for the end of the calendar year.",
+   "work": "",
+   "quote": "We've implemented and formally closed one recommendation, and the four remaining recommendations are on track and expected to be implemented by the end of this calendar year"
+  },
+  "CTH-0249": {
+   "t": "none"
+  },
+  "CTH-0250": {
+   "t": "change",
+   "what": "The Attorney-General's Department said the lobbying code was updated on 28 February 2022 following the 2020 ANAO audit of the code.",
+   "work": "the 2020 ANAO audit of the code",
+   "quote": "Following the 2020 ANAO audit of the code, the code was updated on 28 February 2022. Those updates enhanced the code's transparency objective and improved its practical operation"
+  },
+  "CTH-0251": {
+   "t": "none"
+  },
+  "CTH-0252": {
+   "t": "none"
+  },
+  "CTH-0253": {
+   "t": "accepted",
+   "what": "The member said Services Australia responded to both ANAO reports by saying it would undertake work to address the recommendations.",
+   "work": "ANAO reports No. 38 of 2023-24 and No. 12 of 2025-26",
+   "quote": "Services Australia responded to both that report and the later report that was described by Mr Goodwin there, saying it would undertake work to address the recommendations."
+  },
+  "CTH-0254": {
+   "t": "none"
+  },
+  "CTH-0255": {
+   "t": "none"
+  },
+  "CTH-0256": {
+   "t": "none"
+  },
+  "CTH-0257": {
+   "t": "none"
+  },
+  "CTH-0258": {
+   "t": "none"
+  },
+  "CTH-0259": {
+   "t": "accepted",
+   "what": "The secretary said the department keeps a register of ANAO findings and works on closing them out.",
+   "work": "",
+   "quote": "We consistently take the ANAO's feedback into account and, where they make specific findings, we keep a register of them and work on closing them out."
+  },
+  "CTH-0260": {
+   "t": "none"
+  },
+  "CTH-0261": {
+   "t": "accepted",
+   "what": "The department said it receives updates from Snowy on how it is implementing the findings of the ANAO audit.",
+   "work": "the ANAO audit of Snowy",
+   "quote": "that includes receiving updates from them on how they're implementing the findings of that ANAO audit that you referred to."
+  },
+  "CTH-0262": {
+   "t": "accepted",
+   "what": "The department said Snowy Hydro accepted four ANAO recommendations and one in part, with an implementation plan expected by the end of 2026.",
+   "work": "the ANAO report on Snowy",
+   "quote": "Snowy Hydro has accepted four of the ANAO recommendations, and one accepted in part, and is working on an implementation plan to address the issues that were identified by the ANAO report"
+  },
+  "CTH-0263": {
+   "t": "none"
+  },
+  "CTH-0264": {
+   "t": "none"
+  },
+  "CTH-0265": {
+   "t": "none"
+  },
+  "CTH-0266": {
+   "t": "none"
+  },
+  "CTH-0267": {
+   "t": "none"
+  },
+  "CTH-0268": {
+   "t": "none"
+  },
+  "CTH-0269": {
+   "t": "change",
+   "what": "The department centralised its cyber risk register and is reviewing 104 historical risk assessments after the issue raised by the ANAO.",
+   "work": "",
+   "quote": "This is the issue that the ANAO was raising with us. They've now identified that and are in the process of reviewing those historical risk assessments."
+  },
+  "CTH-0270": {
+   "t": "none"
+  },
+  "CTH-0271": {
+   "t": "money",
+   "what": "The department said it received budget funding for the PICR cyber resilience program as a result of the ANAO review.",
+   "work": "the ANAO review into cybersecurity and information management",
+   "quote": "As a result of that, the department was successful in the budget round in receiving funding to be able to uplift information across the PCN"
+  },
+  "CTH-0272": {
+   "t": "none"
+  },
+  "CTH-0273": {
+   "t": "none"
+  },
+  "CTH-0274": {
+   "t": "none"
+  },
+  "CTH-0275": {
+   "t": "none"
+  },
+  "CTH-0276": {
+   "t": "none"
+  },
+  "CTH-0277": {
+   "t": "none"
+  },
+  "CTH-0278": {
+   "t": "none"
+  },
+  "CTH-0279": {
+   "t": "none"
+  },
+  "CTH-0280": {
+   "t": "accepted",
+   "what": "The senator said Treasury has accepted all the recommendations of the ANAO audit of the HAFF.",
+   "work": "the ANAO audit of the HAFF",
+   "quote": "Given that the scope of the audit considered the design and delivery of the HAFF—we understand that Treasury's accepted all the recommendations"
+  },
+  "CTH-0281": {
+   "t": "none"
+  },
+  "CTH-0282": {
+   "t": "accepted",
+   "what": "The ANAO officer said Treasury agreed to all five recommendations from the audit of the HAFF.",
+   "work": "Auditor-General Report No. 3, Department of the Treasury's design and delivery of the Housing Australia Future Fund and the National Housing Accord Facility",
+   "quote": "There were five recommendations to Treasury related to governance, risk management and performance measurement and reporting. Treasury agreed to all the recommendations."
+  },
+  "CTH-0283": {
+   "t": "none"
+  },
+  "CTH-0284": {
+   "t": "change",
+   "what": "Treasury said it signed off a shared risk register and committed to revising its memorandum of understanding to implement the ANAO recommendations.",
+   "work": "the ANAO report into Treasury's design and delivery of the HAFF",
+   "quote": "We have signed off our shared risk register. We have committed to revise and review our memorandum of understanding by the end of the calendar year, and so work is well under way on implementation of these recommendations."
+  },
+  "CTH-0285": {
+   "t": "change",
+   "what": "The Department of Finance said changes to the grants rules were implemented in response to the JCPAA inquiry and ANAO audits.",
+   "work": "ANAO audits of grants",
+   "quote": "A range of changes were implemented, and they responded to both that JCPAA inquiry and also some ANAO audits that had happened around the same time."
+  },
+  "CTH-0286": {
+   "t": "none"
+  },
+  "CTH-0287": {
+   "t": "none"
+  },
+  "CTH-0288": {
+   "t": "change",
+   "what": "The acting commissioner said it is aware of changes in recent years to strengthen arrangements and deal with issues from ANAO audits.",
+   "work": "ANAO audits",
+   "quote": "we are aware that there's been some changes over the last couple of years to strengthen and deal with particular issues that have come up through ANAO audits."
+  },
+  "CTH-0289": {
+   "t": "none"
+  },
+  "CTH-0290": {
+   "t": "none"
+  },
+  "CTH-0291": {
+   "t": "none"
+  },
+  "CTH-0292": {
+   "t": "none"
+  },
+  "CTH-0293": {
+   "t": "none"
+  },
+  "CTH-0294": {
+   "t": "none"
+  },
+  "CTH-0295": {
+   "t": "none"
+  },
+  "CTH-0296": {
+   "t": "none"
+  },
+  "CTH-0018": {
+   "t": "none"
+  },
+  "CTH-0019": {
+   "t": "accepted",
+   "what": "The government says it has delivered reforms addressing the recommendations of the reviews, including the ANAO performance audit.",
+   "work": "the Australian National Audit Office performance audit in 2024",
+   "quote": "we've already delivered a number of reforms to address the recommendations of these reviews"
+  },
+  "CTH-0020": {
+   "t": "none"
+  },
+  "CTH-0021": {
+   "t": "none"
+  },
+  "CTH-0022": {
+   "t": "none"
+  },
+  "CTH-0023": {
+   "t": "none"
+  },
+  "CTH-0024": {
+   "t": "none"
+  },
+  "CTH-0025": {
+   "t": "none"
+  },
+  "CTH-0026": {
+   "t": "change",
+   "what": "The committee chose not to continue the Major Projects Report after the Auditor-General suggested it was not serving the parliament adequately.",
+   "work": "",
+   "quote": "The request, or the advice, of not proceeding with the MPR did not originate from the committee; it originated from the Auditor-General."
+  },
+  "CTH-0027": {
+   "t": "law",
+   "what": "The government says the carbon credits bill strengthens the scheme as the reviews, including the ANAO, recommended.",
+   "work": "",
+   "quote": "Instead, they recommended strengthening it, and that's exactly what this legislation does."
+  },
+  "CTH-0028": {
+   "t": "none"
+  },
+  "CTH-0029": {
+   "t": "none"
+  },
+  "CTH-0030": {
+   "t": "none"
+  },
+  "CTH-0031": {
+   "t": "none"
+  },
+  "CTH-0032": {
+   "t": "none"
+  },
+  "CTH-0033": {
+   "t": "none"
+  },
+  "CTH-0297": {
+   "t": "none"
+  },
+  "CTH-0298": {
+   "t": "none"
+  },
+  "CTH-0299": {
+   "t": "none"
+  },
+  "CTH-0300": {
+   "t": "none"
+  },
+  "CTH-0301": {
+   "t": "none"
+  },
+  "CTH-0302": {
+   "t": "change",
+   "what": "The Department of Veterans' Affairs said it worked closely with the ANAO to adopt a reduced set of performance measures.",
+   "work": "",
+   "quote": "We worked closely with the ANAO to work to a reduced set of performance measures that more accurately and directly got to key performance metrics of the department"
+  },
+  "CTH-0303": {
+   "t": "none"
+  },
+  "CTH-0304": {
+   "t": "notyet",
+   "what": "The department said the war graves program has had recurring qualified audit findings since 2021-22 owing to data limitations.",
+   "work": "qualified audit findings on the war graves program",
+   "quote": "The war graves program has been subject to recurring qualified audit findings since 2021-22. This is due to data limitations."
+  },
+  "CTH-0305": {
+   "t": "none"
+  },
+  "CTH-0306": {
+   "t": "none"
+  },
+  "CTH-0034": {
+   "t": "none"
+  },
+  "CTH-0035": {
+   "t": "accepted",
+   "what": "The committee welcomes evidence that entities accepted the seriousness of ANAO-identified issues and are taking steps toward remediation.",
+   "work": "Commonwealth financial statements audits",
+   "quote": "entities have accepted the seriousness of issues identified by the ANAO, and are taking active steps toward remediation"
+  },
+  "CTH-0036": {
+   "t": "none"
+  },
+  "CTH-0037": {
+   "t": "none"
+  },
+  "CTH-0038": {
+   "t": "none"
+  },
+  "CTH-0039": {
+   "t": "none"
+  },
+  "CTH-0040": {
+   "t": "none"
+  },
+  "CTH-0307": {
+   "t": "none"
+  },
+  "CTH-0308": {
+   "t": "none"
+  },
+  "CTH-0309": {
+   "t": "none"
+  },
+  "CTH-0310": {
+   "t": "none"
+  },
+  "CTH-0311": {
+   "t": "none"
+  },
+  "CTH-0312": {
+   "t": "none"
+  },
+  "CTH-0313": {
+   "t": "change",
+   "what": "The NDIA's crackdown on fraud phase 1 brought changes, some needed because previous ANAO reports or the payment compliance report had called them out.",
+   "work": "ANAO report on payment compliance",
+   "quote": "some of those changes were necessary because they either had been called out in previous ANAO reports or were pointed to by the ANAO report on payment compliance"
+  },
+  "CTH-0041": {
+   "t": "none"
+  },
+  "CTH-0042": {
+   "t": "none"
+  },
+  "CTH-0043": {
+   "t": "none"
+  },
+  "CTH-0044": {
+   "t": "none"
+  },
+  "CTH-0045": {
+   "t": "scrutiny",
+   "what": "The committee recommended the Northern Land Council report back on progress responding to legislative breaches reported by the ANAO.",
+   "work": "Audit Report No. 24 (2017-18)",
+   "quote": "the Northern Land Council report back to the Committee on progress in responding to the two significant legislative breaches reported by the Australian National Audit Office (ANAO)"
+  },
+  "CTH-0046": {
+   "t": "none"
+  },
+  "CTH-0047": {
+   "t": "none"
+  },
+  "CTH-0048": {
+   "t": "none"
+  },
+  "CTH-0314": {
+   "t": "none"
+  },
+  "CTH-0315": {
+   "t": "none"
+  },
+  "CTH-0316": {
+   "t": "none"
+  },
+  "CTH-0317": {
+   "t": "none"
+  },
+  "CTH-0318": {
+   "t": "none"
+  },
+  "CTH-0319": {
+   "t": "none"
+  },
+  "CTH-0320": {
+   "t": "none"
+  },
+  "CTH-0321": {
+   "t": "none"
+  },
+  "CTH-0322": {
+   "t": "none"
+  },
+  "CTH-0323": {
+   "t": "money",
+   "what": "The Commonwealth, following the Auditor-General's advice, ran more rigorous analyses of service levels, and small providers had to repay large amounts of grant funding.",
+   "work": "",
+   "quote": "the Commonwealth government, following the Auditor-General's advice, provided more rigorous analyses of service levels, which led to a small providers like the shire having to pay large amounts of their grant funding back to the Commonwealth"
+  },
+  "CTH-0324": {
+   "t": "none"
+  },
+  "CTH-0325": {
+   "t": "none"
+  },
+  "CTH-0049": {
+   "t": "none"
+  },
+  "CTH-0050": {
+   "t": "none"
+  },
+  "CTH-0051": {
+   "t": "none"
+  },
+  "CTH-0052": {
+   "t": "none"
+  },
+  "CTH-0053": {
+   "t": "none"
+  },
+  "CTH-0054": {
+   "t": "none"
+  },
+  "CTH-0055": {
+   "t": "none"
+  },
+  "CTH-0326": {
+   "t": "none"
+  },
+  "CTH-0056": {
+   "t": "none"
+  },
+  "CTH-0057": {
+   "t": "none"
+  },
+  "CTH-0058": {
+   "t": "none"
+  },
+  "CTH-0059": {
+   "t": "none"
+  },
+  "CTH-0060": {
+   "t": "none"
+  },
+  "CTH-0327": {
+   "t": "none"
+  },
+  "CTH-0061": {
+   "t": "none"
+  },
+  "CTH-0328": {
+   "t": "accepted",
+   "what": "A department official said the ANAO report's recommendations on understanding and modelling demand and supply are active steps the department is taking.",
+   "work": "",
+   "quote": "had some very good recommendations around better understanding your demand and being able to better model your supply and demand in those areas. They are all the active steps we are taking."
+  },
+  "CTH-0062": {
+   "t": "scrutiny",
+   "what": "Senator David Pocock moved an order for production of documents referenced in an Auditor-General report on the Future Fit Program.",
+   "work": "Auditor-General's report on the Future Fit Program",
+   "quote": "copies of: (a) all documents referenced in Auditor-General's report no."
+  },
+  "CTH-0063": {
+   "t": "none"
+  },
+  "CTH-0064": {
+   "t": "none"
+  },
+  "CTH-0065": {
+   "t": "none"
+  },
+  "CTH-0066": {
+   "t": "none"
+  },
+  "CTH-0329": {
+   "t": "none"
+  },
+  "CTH-0330": {
+   "t": "none"
+  },
+  "CTH-0331": {
+   "t": "none"
+  },
+  "CTH-0332": {
+   "t": "none"
+  },
+  "CTH-0333": {
+   "t": "scrutiny",
+   "what": "The JCPAA inquiry into the management of client privacy heard the Auditor-General present Report No. 12 of 2025-26 on Services Australia.",
+   "work": "Auditor-General Report No. 12 of 2025-26: Managing the privacy of client information in Services Australia",
+   "quote": "Auditor-General Report No. 12 of 2025-26 : Managing the privacy of client information in Services Australia examined the effectiveness of Services Australia's management of the privacy of client information."
+  },
+  "CTH-0334": {
+   "t": "none"
+  },
+  "CTH-0335": {
+   "t": "none"
+  },
+  "CTH-0336": {
+   "t": "none"
+  },
+  "CTH-0337": {
+   "t": "none"
+  },
+  "CTH-0338": {
+   "t": "none"
+  },
+  "CTH-0339": {
+   "t": "accepted",
+   "what": "The Attorney-General's Department agreed to the two audit recommendations relevant to its Privacy Act responsibilities.",
+   "work": "ANAO audit of Services Australia",
+   "quote": "We, as the department, agreed to the two audit recommendations that were relevant to our responsibilities under the Privacy Act"
+  },
+  "CTH-0340": {
+   "t": "none"
+  },
+  "CTH-0341": {
+   "t": "none"
+  },
+  "CTH-0342": {
+   "t": "none"
+  },
+  "CTH-0343": {
+   "t": "accepted",
+   "what": "The Department of Social Services said it agrees with the ANAO report recommendations on the age pension.",
+   "work": "",
+   "quote": "As you would have seen from the report, we agree with those recommendations."
+  },
+  "CTH-0344": {
+   "t": "scrutiny",
+   "what": "The JCPAA inquiry into the administration of the Age Pension heard the Auditor-General describe the ANAO audit of DSS and Services Australia.",
+   "work": "ANAO audit of the administration of the age pension",
+   "quote": "The ANAO conducted the audit to provide assurance to the parliament on the Department of Social Services's, or DSS's, and Services Australia's administration of the program."
+  },
+  "CTH-0345": {
+   "t": "accepted",
+   "what": "Services Australia said elements of the work are completed or commenced and it agreed to the ANAO audit recommendation.",
+   "work": "",
+   "quote": "A number of elements of that work have either been completed or commenced. We have agreed to and taken on board the ANAO audit recommendation in relation to that."
+  },
+  "CTH-0346": {
+   "t": "none"
+  },
+  "CTH-0347": {
+   "t": "none"
+  },
+  "CTH-0348": {
+   "t": "none"
+  },
+  "CTH-0349": {
+   "t": "change",
+   "what": "Services Australia said that since the ANAO report it has been undertaking activities to identify and engage with specific customers.",
+   "work": "ANAO report on the age pension",
+   "quote": "Since the ANAO report—and it was highlighted in some parts—the agency has been undertaking a range of activities to identify and engage with specific customers."
+  },
+  "CTH-0350": {
+   "t": "none"
+  },
+  "CTH-0351": {
+   "t": "none"
+  },
+  "CTH-0352": {
+   "t": "none"
+  },
+  "CTH-0353": {
+   "t": "accepted",
+   "what": "Defence said it has agreed to both ANAO recommendations and is committed to implementing them.",
+   "work": "Auditor-General's report on Land 400 Phase 3",
+   "quote": "Defence has agreed to both recommendations and is committed to implementing them."
+  },
+  "CTH-0354": {
+   "t": "none"
+  },
+  "CTH-0355": {
+   "t": "none"
+  },
+  "CTH-0356": {
+   "t": "none"
+  },
+  "CTH-0357": {
+   "t": "none"
+  },
+  "CTH-0358": {
+   "t": "accepted",
+   "what": "Defence said it has taken steps based on the ANAO recommendations, including reviewing its ASDEFCON contracting suite against government payment terms.",
+   "work": "",
+   "quote": "We've just taken some steps based on the ANAO recommendations. We've reviewed our ASDEFCON contracting suite"
+  },
+  "CTH-0359": {
+   "t": "none"
+  },
+  "CTH-0360": {
+   "t": "none"
+  },
+  "CTH-0067": {
+   "t": "none"
+  },
+  "CTH-0068": {
+   "t": "none"
+  },
+  "CTH-0069": {
+   "t": "none"
+  },
+  "CTH-0070": {
+   "t": "none"
+  },
+  "CTH-0071": {
+   "t": "none"
+  },
+  "CTH-0072": {
+   "t": "scrutiny",
+   "what": "Senator Pocock gave notice of a motion for the minister to table documents referenced in an Auditor-General report.",
+   "work": "an Auditor-General's report",
+   "quote": "copies of: (a) all documents referenced in Auditor-General's report no."
+  },
+  "CTH-0073": {
+   "t": "none"
+  },
+  "CTH-0074": {
+   "t": "none"
+  },
+  "CTH-0075": {
+   "t": "none"
+  },
+  "CTH-0076": {
+   "t": "none"
+  },
+  "CTH-0077": {
+   "t": "none"
+  },
+  "CTH-0078": {
+   "t": "none"
+  },
+  "CTH-0361": {
+   "t": "none"
+  },
+  "CTH-0362": {
+   "t": "none"
+  },
+  "CTH-0079": {
+   "t": "scrutiny",
+   "what": "The government response to the Joint Committee of Public Accounts and Audit report on its inquiry into Auditor-General reports was tabled.",
+   "work": "Auditor General's Reports 33, 47, 48 (2019-20) and 5 and 8 (2020-21)",
+   "quote": "Australian Government response to the Joint Committee of Public Accounts and Audit report No. 486 Regulatory Activities—Inquiry into Auditor General's Reports 33, 47, 48 (2019-20) and 5 and 8 (2020-21)"
+  },
+  "CTH-0363": {
+   "t": "none"
+  },
+  "CTH-0364": {
+   "t": "none"
+  },
+  "CTH-0080": {
+   "t": "none"
+  },
+  "CTH-0081": {
+   "t": "none"
+  },
+  "CTH-0082": {
+   "t": "none"
+  },
+  "CTH-0365": {
+   "t": "none"
+  },
+  "CTH-0083": {
+   "t": "none"
+  },
+  "CTH-0084": {
+   "t": "accepted",
+   "what": "The member says the government has accepted the Auditor-General's recommendations on the Commonwealth Home Support Program.",
+   "work": "the Auditor-General's audit into the Commonwealth Home Support Program",
+   "quote": "The government has accepted those recommendations, but the committee is saying that they need to be implemented immediately"
+  },
+  "CTH-0085": {
+   "t": "none"
+  },
+  "CTH-0086": {
+   "t": "accepted",
+   "what": "Senator Gallagher believes Snowy 2.0 has accepted most of the ANAO report's recommendations.",
+   "work": "the ANAO report on Snowy 2.0",
+   "quote": "Snowy 2.0 has accepted, I think, the vast majority of those recommendations."
+  },
+  "CTH-0087": {
+   "t": "none"
+  },
+  "CTH-0088": {
+   "t": "none"
+  },
+  "CTH-0089": {
+   "t": "none"
+  },
+  "CTH-0366": {
+   "t": "none"
+  },
+  "CTH-0367": {
+   "t": "none"
+  },
+  "CTH-0368": {
+   "t": "none"
+  },
+  "CTH-0369": {
+   "t": "none"
+  },
+  "CTH-0370": {
+   "t": "none"
+  },
+  "CTH-0371": {
+   "t": "none"
+  },
+  "CTH-0372": {
+   "t": "none"
+  },
+  "CTH-0373": {
+   "t": "none"
+  },
+  "CTH-0374": {
+   "t": "none"
+  },
+  "CTH-0375": {
+   "t": "none"
+  },
+  "CTH-0376": {
+   "t": "none"
+  },
+  "CTH-0377": {
+   "t": "none"
+  },
+  "CTH-0378": {
+   "t": "none"
+  },
+  "CTH-0379": {
+   "t": "none"
+  },
+  "CTH-0380": {
+   "t": "none"
+  },
+  "CTH-0381": {
+   "t": "none"
+  },
+  "CTH-0382": {
+   "t": "none"
+  },
+  "CTH-0383": {
+   "t": "change",
+   "what": "The Department of Education reviewed its KPIs and a number changed, after work with the Audit Office on whether they assessed its work.",
+   "work": "",
+   "quote": "We actually reviewed a range of our KPIs, so you'll notice a number of KPIs have changed as a result of that. It was basically work we did with the Audit Office"
+  },
+  "CTH-0384": {
+   "t": "change",
+   "what": "The Department of Education said it has been progressively reviewing its KPIs in response to feedback from the Audit Office.",
+   "work": "",
+   "quote": "we have been focusing on reviewing our KPIs progressively to make sure they best represent measures of performance for the department. Again as the secretary said, we've been responding to feedback from the Audit Office about that."
+  },
+  "CTH-0385": {
+   "t": "none"
+  },
+  "CTH-0386": {
+   "t": "none"
+  },
+  "CTH-0387": {
+   "t": "none"
+  },
+  "CTH-0388": {
+   "t": "none"
+  },
+  "CTH-0090": {
+   "t": "none"
+  },
+  "CTH-0389": {
+   "t": "none"
+  },
+  "CTH-0091": {
+   "t": "none"
+  },
+  "CTH-0390": {
+   "t": "none"
+  },
+  "CTH-0391": {
+   "t": "none"
+  },
+  "CTH-0392": {
+   "t": "none"
+  },
+  "CTH-0393": {
+   "t": "none"
+  },
+  "CTH-0394": {
+   "t": "none"
+  },
+  "CTH-0395": {
+   "t": "none"
+  },
+  "CTH-0396": {
+   "t": "none"
+  },
+  "CTH-0397": {
+   "t": "none"
+  },
+  "CTH-0398": {
+   "t": "none"
+  },
+  "CTH-0399": {
+   "t": "none"
+  },
+  "CTH-0400": {
+   "t": "none"
+  },
+  "CTH-0401": {
+   "t": "none"
+  },
+  "CTH-0402": {
+   "t": "none"
+  },
+  "CTH-0403": {
+   "t": "none"
+  },
+  "CTH-0092": {
+   "t": "none"
+  },
+  "CTH-0404": {
+   "t": "none"
+  },
+  "CTH-0405": {
+   "t": "none"
+  },
+  "CTH-0406": {
+   "t": "none"
+  },
+  "CTH-0407": {
+   "t": "none"
+  },
+  "CTH-0408": {
+   "t": "none"
+  },
+  "CTH-0409": {
+   "t": "none"
+  },
+  "CTH-0093": {
+   "t": "none"
+  },
+  "CTH-0410": {
+   "t": "none"
+  },
+  "CTH-0411": {
+   "t": "none"
+  },
+  "CTH-0412": {
+   "t": "none"
+  },
+  "CTH-0413": {
+   "t": "none"
+  },
+  "CTH-0414": {
+   "t": "none"
+  },
+  "CTH-0415": {
+   "t": "none"
+  },
+  "CTH-0416": {
+   "t": "none"
+  },
+  "CTH-0417": {
+   "t": "none"
+  },
+  "CTH-0418": {
+   "t": "none"
+  },
+  "CTH-0094": {
+   "t": "none"
+  },
+  "CTH-0095": {
+   "t": "law",
+   "what": "The member says the NDIS bill takes up the findings of the Audit Office's work on fraud and control.",
+   "work": "the Audit Office's work on fraud and control in the scheme",
+   "quote": "It also takes up the advice of the NDIS Provider and Worker Registration Taskforce and the findings of the Audit Office's work on fraud and control in the scheme."
+  },
+  "CTH-0096": {
+   "t": "none"
+  },
+  "CTH-0097": {
+   "t": "none"
+  },
+  "CTH-0098": {
+   "t": "none"
+  },
+  "CTH-0099": {
+   "t": "none"
+  },
+  "CTH-0100": {
+   "t": "none"
+  },
+  "CTH-0101": {
+   "t": "none"
+  },
+  "CTH-0427": {
+   "t": "none"
+  },
+  "CTH-0429": {
+   "t": "none"
+  },
+  "CTH-0430": {
+   "t": "none"
+  },
+  "CTH-0431": {
+   "t": "none"
+  },
+  "CTH-0432": {
+   "t": "none"
+  },
+  "CTH-0433": {
+   "t": "none"
+  },
+  "CTH-0434": {
+   "t": "none"
+  },
+  "CTH-0435": {
+   "t": "none"
+  },
+  "CTH-0419": {
+   "t": "none"
+  },
+  "CTH-0420": {
+   "t": "none"
+  },
+  "CTH-0102": {
+   "t": "none"
+  },
+  "CTH-0103": {
+   "t": "law",
+   "what": "The member says the reforms in the NDIS bill draw on the ANAO's 2019 report on fraud control.",
+   "work": "the Australian National Audit Office's 2019 report on the scheme's fraud control program",
+   "quote": "draw on the Independent Review into the National Disability Insurance Scheme conducted in 2023; the NDIS Provider and Worker Registration Taskforce completed in 2024; the Australian National Audit Office's 2019 report on the scheme's fraud control program"
+  },
+  "CTH-0104": {
+   "t": "none"
+  },
+  "CTH-0421": {
+   "t": "none"
+  },
+  "CTH-0422": {
+   "t": "none"
+  },
+  "CTH-0423": {
+   "t": "none"
+  },
+  "CTH-0424": {
+   "t": "none"
+  },
+  "CTH-0425": {
+   "t": "none"
+  },
+  "CTH-0426": {
+   "t": "none"
+  },
+  "CTH-0428": {
+   "t": "accepted",
+   "what": "The senator believed the office had committed to a three-year forward work plan for property works in implementing the ANAO recommendations.",
+   "work": "",
+   "quote": "I turn to the ANAO report and the implementation of the recommendations. I think we discussed this last time you were here. I believe you'd committed to the development of a three-year forward work plan for anticipated property works"
+  },
+  "CTH-0634": {
+   "t": "none"
+  },
+  "CTH-0436": {
+   "t": "none"
+  },
+  "CTH-0437": {
+   "t": "accepted",
+   "what": "The Tiwi Land Council's interim chief executive said all recommendations from the ANAO report have been operationalised.",
+   "work": "the ANAO report",
+   "quote": "We're proud to say that all of the recommendations from the ANAO report have been operationalised."
+  },
+  "CTH-0438": {
+   "t": "none"
+  },
+  "CTH-0439": {
+   "t": "none"
+  },
+  "CTH-0440": {
+   "t": "none"
+  },
+  "CTH-0441": {
+   "t": "accepted",
+   "what": "The acting deputy secretary said the department has undertaken the ANAO's recommendations and is continuing to strengthen procurement arrangements.",
+   "work": "the ANAO's findings and recommendations",
+   "quote": "we very much appreciate the ANAO's findings and their recommendations that we've undertaken, and we are continuing to work to strengthen our internal arrangements and practices around procurements"
+  },
+  "CTH-0442": {
+   "t": "change",
+   "what": "The department delayed the procurement while it considered the ANAO audit's findings and best practice.",
+   "work": "the ANAO audit",
+   "quote": "There was a delay while we considered those findings and made sure that we were actually using best practice."
+  },
+  "CTH-0443": {
+   "t": "none"
+  },
+  "CTH-0444": {
+   "t": "none"
+  },
+  "CTH-0445": {
+   "t": "none"
+  },
+  "CTH-0446": {
+   "t": "accepted",
+   "what": "The department's secretary said it has accepted all six ANAO recommendations.",
+   "work": "",
+   "quote": "The department has accepted all six recommendations of the ANAO."
+  },
+  "CTH-0447": {
+   "t": "none"
+  },
+  "CTH-0448": {
+   "t": "none"
+  },
+  "CTH-0449": {
+   "t": "change",
+   "what": "The assistant secretary said the department amended its internal guidance material during the audit.",
+   "work": "",
+   "quote": "Through the course of the audit, very recently, we've amended our internal guidance material."
+  },
+  "CTH-0450": {
+   "t": "accepted",
+   "what": "The senator said PM&C had said it accepted the ANAO's six recommendations in full.",
+   "work": "the recent ANAO audit of operations of FOI requests",
+   "quote": "Could you just describe those and tell me what the time line is for PM&C to implement those recommendations? You have said that you accepted them in full, I believe."
+  },
+  "CTH-0451": {
+   "t": "none"
+  },
+  "CTH-0452": {
+   "t": "accepted",
+   "what": "The assistant secretary said the department accepts the ANAO's six recommendations, which go to recordkeeping.",
+   "work": "",
+   "quote": "There are six recommendations for the entity, and we accept those."
+  },
+  "CTH-0105": {
+   "t": "none"
+  },
+  "CTH-0453": {
+   "t": "none"
+  },
+  "CTH-0454": {
+   "t": "none"
+  },
+  "CTH-0455": {
+   "t": "none"
+  },
+  "CTH-0456": {
+   "t": "none"
+  },
+  "CTH-0457": {
+   "t": "none"
+  },
+  "CTH-0458": {
+   "t": "scrutiny",
+   "what": "The chair said the committee's inquiry into NDIS administration follows the Auditor-General's reports and recommendations.",
+   "work": "the Auditor-General's reports",
+   "quote": "We are also acknowledging that there are improvements to be made—otherwise we wouldn't be here—off the back of the Auditor-General's reports and recommendations."
+  },
+  "CTH-0459": {
+   "t": "none"
+  },
+  "CTH-0460": {
+   "t": "none"
+  },
+  "CTH-0106": {
+   "t": "none"
+  },
+  "CTH-0107": {
+   "t": "none"
+  },
+  "CTH-0108": {
+   "t": "none"
+  },
+  "CTH-0109": {
+   "t": "none"
+  },
+  "CTH-0110": {
+   "t": "change",
+   "what": "The member says the Building Better Regions Fund was dismissed by the ANAO and so was cancelled.",
+   "work": "",
+   "quote": "was so badly planned and was so totally dismissed by the ANAO that we had to can it."
+  },
+  "CTH-0111": {
+   "t": "none"
+  },
+  "CTH-0112": {
+   "t": "none"
+  },
+  "CTH-0113": {
+   "t": "none"
+  },
+  "CTH-0114": {
+   "t": "none"
+  },
+  "CTH-0461": {
+   "t": "none"
+  },
+  "CTH-0462": {
+   "t": "none"
+  },
+  "CTH-0463": {
+   "t": "none"
+  },
+  "CTH-0464": {
+   "t": "none"
+  },
+  "CTH-0465": {
+   "t": "none"
+  },
+  "CTH-0466": {
+   "t": "none"
+  },
+  "CTH-0467": {
+   "t": "none"
+  },
+  "CTH-0468": {
+   "t": "none"
+  },
+  "CTH-0469": {
+   "t": "none"
+  },
+  "CTH-0470": {
+   "t": "none"
+  },
+  "CTH-0471": {
+   "t": "none"
+  },
+  "CTH-0472": {
+   "t": "none"
+  },
+  "CTH-0473": {
+   "t": "none"
+  },
+  "CTH-0474": {
+   "t": "none"
+  },
+  "CTH-0475": {
+   "t": "none"
+  },
+  "CTH-0476": {
+   "t": "none"
+  },
+  "CTH-0477": {
+   "t": "none"
+  },
+  "CTH-0478": {
+   "t": "scrutiny",
+   "what": "The Auditor-General opened the JCPAA's hearing by describing the ANAO's annual report on financial statements audits of 243 entities.",
+   "work": "the ANAO's annual report on financial statements audits",
+   "quote": "The ANAO prepares a report annually on the outcomes of financial statements audits conducted across the Australian government sector."
+  },
+  "CTH-0479": {
+   "t": "none"
+  },
+  "CTH-0480": {
+   "t": "change",
+   "what": "Defence's project Trident, which the official led, followed the ANAO's user access finding and is noted in the ANAO closure report.",
+   "work": "the 2023-24 ANAO audit",
+   "quote": "I led the project trident team, which has been called out in ANAO's submission for the 2024-25 closure report."
+  },
+  "CTH-0481": {
+   "t": "change",
+   "what": "The ANAO officer said no A or B findings remained at the end of 2025, so Defence had resolved the matter.",
+   "work": "",
+   "quote": "at the end of the 2025 year there were no A or B findings that the ANAO raised. So Defence had successfully resolved the matter during 2024-25."
+  },
+  "CTH-0482": {
+   "t": "none"
+  },
+  "CTH-0483": {
+   "t": "none"
+  },
+  "CTH-0484": {
+   "t": "change",
+   "what": "NBN Co's multidisciplinary team came together when the ANAO elevated the finding after it detected terminated people had accessed the system.",
+   "work": "",
+   "quote": "It was elevated in FY24 when the ANAO detected that people who had been terminated had accessed the system. That was elevated in importance. When that happened, that was the turning point when the multidiscipline team came together."
+  },
+  "CTH-0485": {
+   "t": "change",
+   "what": "After a cross-functional team reviewed the controls, the ANAO downgraded the finding to a C and it was closed before the end of FY25.",
+   "work": "",
+   "quote": "In less than a year, we had had it downgraded quite rapidly in the ANAO's estimation to a C finding again and then closed before the end of FY25."
+  },
+  "CTH-0486": {
+   "t": "none"
+  },
+  "CTH-0487": {
+   "t": "none"
+  },
+  "CTH-0488": {
+   "t": "none"
+  },
+  "CTH-0489": {
+   "t": "none"
+  },
+  "CTH-0490": {
+   "t": "none"
+  },
+  "CTH-0491": {
+   "t": "none"
+  },
+  "CTH-0492": {
+   "t": "scrutiny",
+   "what": "The Auditor-General said the ANAO was supporting the JCPAA's inquiry into the 2023-24 and 2024-25 Defence Major projects report.",
+   "work": "the 2023-24 and 2024-25 Defence Major projects report",
+   "quote": "The ANAO is grateful for the opportunity to support the committee's inquiry into the 2023-24 and 2024-25 Defence Major projects report or MPR."
+  },
+  "CTH-0493": {
+   "t": "none"
+  },
+  "CTH-0494": {
+   "t": "none"
+  },
+  "CTH-0495": {
+   "t": "none"
+  },
+  "CTH-0496": {
+   "t": "none"
+  },
+  "CTH-0497": {
+   "t": "none"
+  },
+  "CTH-0498": {
+   "t": "none"
+  },
+  "CTH-0499": {
+   "t": "none"
+  },
+  "CTH-0500": {
+   "t": "none"
+  },
+  "CTH-0501": {
+   "t": "none"
+  },
+  "CTH-0502": {
+   "t": "change",
+   "what": "The commission's deputy commissioner said it has done a lot of work documenting its policies and procedures since the ANAO report.",
+   "work": "the ANAO report",
+   "quote": "Since the ANAO report, we've done a lot of work around the documentation of our policies and procedures."
+  },
+  "CTH-0503": {
+   "t": "none"
+  },
+  "CTH-0504": {
+   "t": "none"
+  },
+  "CTH-0505": {
+   "t": "none"
+  },
+  "CTH-0506": {
+   "t": "none"
+  },
+  "CTH-0507": {
+   "t": "none"
+  },
+  "CTH-0508": {
+   "t": "none"
+  },
+  "CTH-0115": {
+   "t": "none"
+  },
+  "CTH-0116": {
+   "t": "none"
+  },
+  "CTH-0117": {
+   "t": "none"
+  },
+  "CTH-0118": {
+   "t": "none"
+  },
+  "CTH-0119": {
+   "t": "none"
+  },
+  "CTH-0120": {
+   "t": "none"
+  },
+  "CTH-0121": {
+   "t": "none"
+  },
+  "CTH-0122": {
+   "t": "none"
+  },
+  "CTH-0123": {
+   "t": "law",
+   "what": "The member says the NDIS bill is part of the government's commitment to fix the lack of compliance measures the ANAO found.",
+   "work": "",
+   "quote": "which left participants and providers without the safeguards needed to ensure that funding was being used fairly and effectively to support those who rely on it the most. This bill is part of our commitment to fix that."
+  },
+  "CTH-0124": {
+   "t": "none"
+  },
+  "CTH-0125": {
+   "t": "none"
+  },
+  "CTH-0126": {
+   "t": "none"
+  },
+  "CTH-0127": {
+   "t": "none"
+  },
+  "CTH-0128": {
+   "t": "none"
+  },
+  "CTH-0129": {
+   "t": "none"
+  },
+  "CTH-0130": {
+   "t": "none"
+  },
+  "CTH-0131": {
+   "t": "none"
+  },
+  "CTH-0132": {
+   "t": "none"
+  },
+  "CTH-0133": {
+   "t": "none"
+  },
+  "CTH-0509": {
+   "t": "none"
+  },
+  "CTH-0510": {
+   "t": "accepted",
+   "what": "The member said Health agreed in principle to the ANAO's recommendation for an implementation plan for the suicide prevention strategy.",
+   "work": "the ANAO audit of the suicide prevention strategy",
+   "quote": "I understand that Health pushed back on that a bit, saying that it only agreed in principle to that recommendation."
+  },
+  "CTH-0134": {
+   "t": "none"
+  },
+  "CTH-0135": {
+   "t": "none"
+  },
+  "CTH-0136": {
+   "t": "none"
+  },
+  "CTH-0137": {
+   "t": "none"
+  },
+  "CTH-0138": {
+   "t": "none"
+  },
+  "CTH-0139": {
+   "t": "none"
+  },
+  "CTH-0140": {
+   "t": "none"
+  },
+  "CTH-0141": {
+   "t": "none"
+  },
+  "CTH-0142": {
+   "t": "none"
+  },
+  "CTH-0143": {
+   "t": "accepted",
+   "what": "The Department of Health, Disability and Ageing agreed to the ANAO recommendations and the government accepted the report.",
+   "work": "ANAO suicide prevention report",
+   "quote": "The Department of Health, Disability and Ageing has agreed to the recommendations. The government has accepted the report."
+  },
+  "CTH-0144": {
+   "t": "none"
+  },
+  "CTH-0511": {
+   "t": "none"
+  },
+  "CTH-0512": {
+   "t": "none"
+  },
+  "CTH-0513": {
+   "t": "change",
+   "what": "The department is doing work, highlighted by the ANAO's review, to learn from its past communication activity for the period before the scheme closes.",
+   "work": "the ANAO's review of the National Redress Scheme",
+   "quote": "the work, highlighted by the ANAO's review, around learning what it is that we've done in communication activity over the life of the scheme and how that informs this very critical period"
+  },
+  "CTH-0145": {
+   "t": "none"
+  },
+  "CTH-0146": {
+   "t": "none"
+  },
+  "CTH-0147": {
+   "t": "scrutiny",
+   "what": "The Joint Committee of Public Accounts and Audit inquired into Sport Integrity Australia's antidoping scheme following the ANAO audit.",
+   "work": "ANAO audit of Sport Integrity Australia's management of the national antidoping scheme",
+   "quote": "The inquiry evidence was consistent with the ANAO audit findings."
+  },
+  "CTH-0148": {
+   "t": "none"
+  },
+  "CTH-0149": {
+   "t": "none"
+  },
+  "CTH-0150": {
+   "t": "none"
+  },
+  "CTH-0151": {
+   "t": "none"
+  },
+  "CTH-0152": {
+   "t": "none"
+  },
+  "CTH-0153": {
+   "t": "none"
+  },
+  "CTH-0514": {
+   "t": "none"
+  },
+  "CTH-0154": {
+   "t": "none"
+  },
+  "CTH-0155": {
+   "t": "none"
+  },
+  "CTH-0156": {
+   "t": "none"
+  },
+  "CTH-0157": {
+   "t": "none"
+  },
+  "CTH-0158": {
+   "t": "none"
+  },
+  "CTH-0159": {
+   "t": "none"
+  },
+  "CTH-0160": {
+   "t": "none"
+  },
+  "CTH-0161": {
+   "t": "none"
+  },
+  "CTH-0162": {
+   "t": "none"
+  },
+  "CTH-0515": {
+   "t": "none"
+  },
+  "CTH-0516": {
+   "t": "none"
+  },
+  "CTH-0517": {
+   "t": "none"
+  },
+  "CTH-0518": {
+   "t": "none"
+  },
+  "CTH-0519": {
+   "t": "none"
+  },
+  "CTH-0520": {
+   "t": "none"
+  },
+  "CTH-0521": {
+   "t": "none"
+  },
+  "CTH-0522": {
+   "t": "none"
+  },
+  "CTH-0523": {
+   "t": "none"
+  },
+  "CTH-0524": {
+   "t": "accepted",
+   "what": "The deputy secretary said the department agreed with three of the ANAO's four recommendations and with one in principle.",
+   "work": "the ANAO audit of the age pension",
+   "quote": "The ANAO made four recommendations; the department agreed with three, and with one in principle—so, yes, there was agreement to the four recommendations made."
+  },
+  "CTH-0525": {
+   "t": "none"
+  },
+  "CTH-0526": {
+   "t": "none"
+  },
+  "CTH-0527": {
+   "t": "none"
+  },
+  "CTH-0528": {
+   "t": "none"
+  },
+  "CTH-0529": {
+   "t": "law",
+   "what": "The senator said the ANAO's finding of no controls before 2024 had to be resolved through investment in systems, people and new legislation.",
+   "work": "the ANAO's review of NDIS fraud and compliance controls",
+   "quote": "The ANAO found that, prior to 2024, there are essentially no controls on payment and no capacity to manage compliance in any meaningful way. We have had to resolve that to invest in systems, people and new legislation."
+  },
+  "CTH-0530": {
+   "t": "none"
+  },
+  "CTH-0531": {
+   "t": "none"
+  },
+  "CTH-0532": {
+   "t": "none"
+  },
+  "CTH-0533": {
+   "t": "none"
+  },
+  "CTH-0534": {
+   "t": "none"
+  },
+  "CTH-0535": {
+   "t": "none"
+  },
+  "CTH-0536": {
+   "t": "none"
+  },
+  "CTH-0537": {
+   "t": "none"
+  },
+  "CTH-0538": {
+   "t": "none"
+  },
+  "CTH-0539": {
+   "t": "none"
+  },
+  "CTH-0540": {
+   "t": "none"
+  },
+  "CTH-0541": {
+   "t": "none"
+  },
+  "CTH-0542": {
+   "t": "none"
+  },
+  "CTH-0163": {
+   "t": "scrutiny",
+   "what": "The joint committee held an inquiry into the procurements the ANAO had audited.",
+   "work": "ANAO audit of the offending prevention service procurements",
+   "quote": "The evidence received by the joint committee throughout this inquiry was consistent with the ANAO's findings."
+  },
+  "CTH-0543": {
+   "t": "none"
+  },
+  "CTH-0544": {
+   "t": "none"
+  },
+  "CTH-0545": {
+   "t": "accepted",
+   "what": "The senator described a department answer about implementing the ANAO's recommendations on the Inspector-General of Biosecurity.",
+   "work": "the ANAO report on the Inspector-General of Biosecurity",
+   "quote": "this is in regard to implementing recommendations from the Australian National Audit Office in regard to the Inspector-General of Biosecurity"
+  },
+  "CTH-0546": {
+   "t": "change",
+   "what": "The secretary said the department is working with the ANAO to set more appropriate, measurable performance targets.",
+   "work": "the ANAO's rolling audit of performance targets",
+   "quote": "We are working with them on what would be a more appropriate target so that we can meet its technical requirements and have a meaningful, measurable target."
+  },
+  "CTH-0547": {
+   "t": "none"
+  },
+  "CTH-0548": {
+   "t": "none"
+  },
+  "CTH-0549": {
+   "t": "change",
+   "what": "The deputy chief executive said the program's design took the ANAO audits into account and produced a centralised register.",
+   "work": "the ANAO audits",
+   "quote": "In the design of the program, we've taken into account the royal commission, the robodebt scheme, the Ombudsman's report and the ANAO audits."
+  },
+  "CTH-0550": {
+   "t": "none"
+  },
+  "CTH-0551": {
+   "t": "none"
+  },
+  "CTH-0552": {
+   "t": "none"
+  },
+  "CTH-0553": {
+   "t": "none"
+  },
+  "CTH-0554": {
+   "t": "none"
+  },
+  "CTH-0555": {
+   "t": "none"
+  },
+  "CTH-0556": {
+   "t": "none"
+  },
+  "CTH-0557": {
+   "t": "none"
+  },
+  "CTH-0558": {
+   "t": "none"
+  },
+  "CTH-0559": {
+   "t": "change",
+   "what": "The office added the source of each gift to its published gifts register after the ANAO report.",
+   "work": "",
+   "quote": "The addition that we made after the ANAO report was to include the details of the source of the gift as well."
+  },
+  "CTH-0560": {
+   "t": "accepted",
+   "what": "The senator said the office had agreed entirely with all ANAO recommendations except recommendation 3.",
+   "work": "",
+   "quote": "from what I understand, that was the only ANAO recommendation with which you did not agree entirely."
+  },
+  "CTH-0561": {
+   "t": "none"
+  },
+  "CTH-0562": {
+   "t": "none"
+  },
+  "CTH-0563": {
+   "t": "none"
+  },
+  "CTH-0164": {
+   "t": "none"
+  },
+  "CTH-0165": {
+   "t": "none"
+  },
+  "CTH-0564": {
+   "t": "none"
+  },
+  "CTH-0166": {
+   "t": "none"
+  },
+  "CTH-0167": {
+   "t": "none"
+  },
+  "CTH-0168": {
+   "t": "law",
+   "what": "The Translating and Interpreting Services Bill 2025 responds to an Auditor-General finding that the department lacked a statutory basis for fee-charging.",
+   "work": "Auditor-General's report No. 28 of 2014-15",
+   "quote": "It responds to an Auditor-General's finding that the department lacks an explicit statutory basis for its fee-charging arrangements."
+  },
+  "CTH-0169": {
+   "t": "none"
+  },
+  "CTH-0170": {
+   "t": "none"
+  },
+  "CTH-0171": {
+   "t": "none"
+  },
+  "CTH-0565": {
+   "t": "none"
+  },
+  "CTH-0566": {
+   "t": "change",
+   "what": "Sport Integrity Australia updated its procedures, including test distribution planning, after the ANAO audit.",
+   "work": "",
+   "quote": "One of our updated procedures on the back of the ANAO audit is the test distribution planning procedure"
+  },
+  "CTH-0567": {
+   "t": "none"
+  },
+  "CTH-0568": {
+   "t": "none"
+  },
+  "CTH-0569": {
+   "t": "none"
+  },
+  "CTH-0570": {
+   "t": "none"
+  },
+  "CTH-0571": {
+   "t": "none"
+  },
+  "CTH-0572": {
+   "t": "none"
+  },
+  "CTH-0573": {
+   "t": "none"
+  },
+  "CTH-0574": {
+   "t": "none"
+  },
+  "CTH-0575": {
+   "t": "none"
+  },
+  "CTH-0576": {
+   "t": "change",
+   "what": "The department is seeking legal advice from the AGS on some ANAO observations.",
+   "work": "",
+   "quote": "We're progressing to seek legal advice from the AGS, in terms of some of the observations that the ANAO had made."
+  },
+  "CTH-0578": {
+   "t": "none"
+  },
+  "CTH-0579": {
+   "t": "none"
+  },
+  "CTH-0580": {
+   "t": "accepted",
+   "what": "The department agreed with the audit office's recommendations and is finalising an action plan.",
+   "work": "",
+   "quote": "We have agreed with the recommendations made by the audit office and are finalising an action plan to look at how we can progress further."
+  },
+  "CTH-0581": {
+   "t": "none"
+  },
+  "CTH-0582": {
+   "t": "none"
+  },
+  "CTH-0583": {
+   "t": "none"
+  },
+  "CTH-0584": {
+   "t": "none"
+  },
+  "CTH-0577": {
+   "t": "none"
+  },
+  "CTH-0585": {
+   "t": "none"
+  },
+  "CTH-0586": {
+   "t": "accepted",
+   "what": "Tourism Australia's acting managing director said all nine ANAO recommendations have been actioned and are fully implemented.",
+   "work": "",
+   "quote": "I'm pleased to say that all nine recommendations from the ANAO have now been actioned and that we are fully compliant in terms of the Commonwealth Procurement Rules."
+  },
+  "CTH-0587": {
+   "t": "none"
+  },
+  "CTH-0588": {
+   "t": "change",
+   "what": "Tourism Australia's new system captures smaller procurements, variations and extensions, which was one of the ANAO's main points.",
+   "work": "",
+   "quote": "It was primarily because we were ensuring that procurements under $100,000 as well as contract variations and extensions were captured within the new system."
+  },
+  "CTH-0589": {
+   "t": "accepted",
+   "what": "The senator said Defence agreed to all nine recommendations of the ANAO report.",
+   "work": "Maximising Australian industry participation through defence contracting",
+   "quote": "I understand that you agreed to all nine recommendations of the report, so I'd like to go through and get an update"
+  },
+  "CTH-0590": {
+   "t": "none"
+  },
+  "CTH-0591": {
+   "t": "none"
+  },
+  "CTH-0592": {
+   "t": "none"
+  },
+  "CTH-0593": {
+   "t": "none"
+  },
+  "CTH-0594": {
+   "t": "none"
+  },
+  "CTH-0595": {
+   "t": "none"
+  },
+  "CTH-0596": {
+   "t": "none"
+  },
+  "CTH-0597": {
+   "t": "none"
+  },
+  "CTH-0598": {
+   "t": "none"
+  },
+  "CTH-0599": {
+   "t": "none"
+  },
+  "CTH-0600": {
+   "t": "none"
+  },
+  "CTH-0601": {
+   "t": "none"
+  },
+  "CTH-0602": {
+   "t": "none"
+  },
+  "CTH-0603": {
+   "t": "none"
+  },
+  "CTH-0604": {
+   "t": "none"
+  },
+  "CTH-0605": {
+   "t": "accepted",
+   "what": "The Human Rights Commission agreed or agreed in principle to the five recommendations of the ANAO report.",
+   "work": "",
+   "quote": "We agreed or agreed in principle to the five recommendations of the ANAO report."
+  },
+  "CTH-0606": {
+   "t": "none"
+  },
+  "CTH-0607": {
+   "t": "none"
+  },
+  "CTH-0608": {
+   "t": "none"
+  },
+  "CTH-0609": {
+   "t": "none"
+  },
+  "CTH-0610": {
+   "t": "none"
+  },
+  "CTH-0172": {
+   "t": "none"
+  },
+  "CTH-0173": {
+   "t": "none"
+  },
+  "CTH-0174": {
+   "t": "none"
+  },
+  "CTH-0175": {
+   "t": "none"
+  },
+  "CTH-0176": {
+   "t": "none"
+  },
+  "CTH-0177": {
+   "t": "none"
+  },
+  "CTH-0178": {
+   "t": "none"
+  },
+  "CTH-0611": {
+   "t": "none"
+  },
+  "CTH-0612": {
+   "t": "none"
+  },
+  "CTH-0179": {
+   "t": "none"
+  },
+  "CTH-0613": {
+   "t": "none"
+  },
+  "CTH-0614": {
+   "t": "none"
+  },
+  "CTH-0615": {
+   "t": "none"
+  },
+  "CTH-0616": {
+   "t": "none"
+  },
+  "CTH-0617": {
+   "t": "none"
+  },
+  "CTH-0618": {
+   "t": "none"
+  },
+  "CTH-0619": {
+   "t": "none"
+  },
+  "CTH-0620": {
+   "t": "none"
+  },
+  "CTH-0621": {
+   "t": "scrutiny",
+   "what": "The Joint Committee of Public Accounts and Audit held a hearing on the ANAO's 2023-24 Major Projects Report.",
+   "work": "2023-24 Major Projects Report",
+   "quote": "Defence welcomes the opportunity to discuss the 2023-24 Major Projects Report."
+  },
+  "CTH-0622": {
+   "t": "none"
+  },
+  "CTH-0623": {
+   "t": "none"
+  },
+  "CTH-0624": {
+   "t": "none"
+  },
+  "CTH-0625": {
+   "t": "none"
+  },
+  "CTH-0626": {
+   "t": "none"
+  },
+  "CTH-0627": {
+   "t": "none"
+  },
+  "CTH-0628": {
+   "t": "none"
+  },
+  "CTH-0629": {
+   "t": "none"
+  },
+  "CTH-0630": {
+   "t": "none"
+  },
+  "CTH-0631": {
+   "t": "none"
+  },
+  "CTH-0632": {
+   "t": "none"
+  },
+  "CTH-0180": {
+   "t": "none"
+  },
+  "CTH-0181": {
+   "t": "none"
+  },
+  "CTH-0182": {
+   "t": "none"
+  },
+  "CTH-0183": {
+   "t": "none"
+  },
+  "CTH-0184": {
+   "t": "none"
+  },
+  "CTH-0185": {
+   "t": "none"
+  },
+  "CTH-0186": {
+   "t": "none"
+  },
+  "CTH-0187": {
+   "t": "none"
+  },
+  "CTH-0188": {
+   "t": "none"
+  },
+  "CTH-0633": {
+   "t": "none"
+  },
+  "CTH-0189": {
+   "t": "none"
+  },
+  "CTH-0190": {
+   "t": "none"
+  },
+  "CTH-0191": {
+   "t": "none"
+  }
+ }
+}

@@ -1,0 +1,400 @@
+{
+ "jur": "ACT",
+ "items": {
+  "ACT-0068": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0069": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0070": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0071": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0072": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0073": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0074": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0075": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0076": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0001": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0002": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0003": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0004": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0005": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0006": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0007": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0008": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0009": {
+   "s": "support",
+   "about": "independence",
+   "why": "Praises the Auditor-General's office for its top independence ranking"
+  },
+  "ACT-0010": {
+   "s": "support",
+   "about": "general",
+   "why": "Values the Auditor-General as an independent institution deserving respect and gratitude"
+  },
+  "ACT-0011": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0012": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0013": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0014": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0015": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0016": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0017": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0018": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0019": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0020": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0021": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0022": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0023": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0024": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0025": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0026": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0027": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0028": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0029": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0030": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0077": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0078": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0031": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0032": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0033": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0034": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0035": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0036": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0037": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0038": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0039": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0040": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0041": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0042": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0043": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0044": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0045": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0046": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0047": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0048": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0049": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0050": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0051": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0052": {
+   "s": "support",
+   "about": "conduct",
+   "why": "Thanks outgoing Auditor-General for insights, frankness and hard work"
+  },
+  "ACT-0053": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0054": {
+   "s": "support",
+   "about": "conduct",
+   "why": "Thanks outgoing Auditor-General for wise advice and counsel"
+  },
+  "ACT-0055": {
+   "s": "support",
+   "about": "conduct",
+   "why": "Says outgoing Auditor-General served with distinction; welcomes the office's scrutiny"
+  },
+  "ACT-0056": {
+   "s": "support",
+   "about": "general",
+   "why": "Praises outgoing Auditor-General's service and the Audit Office's important independent role"
+  },
+  "ACT-0057": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0058": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0059": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0060": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0079": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0061": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0062": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0063": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0064": {
+   "s": "support",
+   "about": "conduct",
+   "why": "Expresses confidence in the Auditor-General's capacity to investigate the disability accommodation matter thoroughly"
+  },
+  "ACT-0065": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0066": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  },
+  "ACT-0067": {
+   "s": "neutral",
+   "about": "",
+   "why": ""
+  }
+ }
+}

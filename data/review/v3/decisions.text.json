@@ -1,0 +1,170 @@
+{
+ "about": "Decisions on the second review of version 3.0: two independent AI reviewers read the new and changed overviews, threads and debate summaries against the record summaries and Hansard extracts (B.text-1.json and B.text-2.json, 17 findings). Each finding was settled against the extract. apply_review.js writes these into the parts files; SA-0036's sector is applied as a carried change in decisions.json.",
+ "decisions": [
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0186",
+   "verdict": "adjust",
+   "value": "Senate matter of public importance debate on housing. Opposition senators said the Auditor-General's performance audit of the Housing Australia Future Fund had commenced, cited the Auditor-General as finding only $13 million was spent in 2024-25, and claimed the fund had probity and accountability problems.",
+   "note": "The audit had only begun, so the problems were the senators' own claims, not audit findings."
+  },
+  {
+   "code": "CTH",
+   "where": "thread: Housing Australia Future Fund performance audit",
+   "verdict": "accept",
+   "value": {
+    "add": [
+     "CTH-0108"
+    ]
+   },
+   "note": "Senator Bragg's extract is about the ANAO finishing its performance audit of the housing agency and the price paid per house, the same audit and argument as CTH-0186."
+  },
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0141",
+   "verdict": "adjust",
+   "value": "Private members' motion noting the ANAO performance audit Suicide Prevention Policy Development and Monitoring. The mover cited its findings that the department's approach was only partly effective and nearly $1 billion lacked demonstrated accountability; others said outcomes must be measured, and a government member said the recommendations were accepted.",
+   "note": "Only the mover cited the two findings, and only one government member said the recommendations were accepted."
+  },
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0102",
+   "verdict": "adjust",
+   "value": "House second reading debate on the NDIS (Securing the NDIS for Future Generations) Bill 2026. Opposition members cited ANAO estimates of up to 10, or six to 10, per cent of claims being noncompliant or fraudulent; a government member said the bill draws on the ANAO's 2019 fraud control report.",
+   "note": "One member said up to 10 per cent and the other six to 10 per cent."
+  },
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0058",
+   "verdict": "adjust",
+   "value": "Senate second reading debate on the NDIS (Securing the NDIS for Future Generations) Bill 2026. Opposition senators cited ANAO estimates of up to 10, or six to 10, per cent of NDIS payments being noncompliant or fraudulent, and a recorded motion repeated the up to 10 per cent estimate.",
+   "note": "Senator Ruston said up to 10 per cent; only Senator Liddle said six to 10 per cent."
+  },
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0023",
+   "verdict": "adjust",
+   "value": "Debate on the Major and Local Community Infrastructure Program. Government senators said the Auditor-General advised election commitments still need a grants program, said Senator McKenzie's past program fell short of ANAO expectations, and cited a Senate inquiry finding the Audit Office considered over 40 per cent of funded projects ineligible.",
+   "note": "The 40 per cent figure was cited as a Senate inquiry's finding about the Audit Office's view, not as an Audit Office finding."
+  },
+  {
+   "code": "CTH",
+   "where": "gist: CTH-0094",
+   "verdict": "adjust",
+   "value": "House second reading debate on the NDIS (Securing the NDIS for Future Generations) Bill 2026. Opposition members cited the ANAO's six to 10 per cent noncompliance estimate, most applying it to 2025 spending; a government member said it found no basic fraud controls; an independent cited its safeguards commission audit.",
+   "note": "Four of the five opposition members applied the estimate to 2025 spending. The record gives the member for Kooyong's party as independent, so that word replaces crossbench."
+  },
+  {
+   "code": "CTH",
+   "where": "thread: Grants for election commitments and past grant programs",
+   "verdict": "adjust",
+   "value": {
+    "note": "Government members said the Auditor-General advises delivering election commitments through grants programs; members cited audits of sports, car park and regional grants; opposition members referred programs for audit."
+   },
+   "note": "Not every speaker was a minister, and the audits cited included a regional grants program."
+  },
+  {
+   "code": "CTH",
+   "where": "thread: ANAO funding",
+   "verdict": "adjust",
+   "value": {
+    "note": "Government members listed increased ANAO funding among integrity measures, while the public accounts committee supported a base funding increase and an independent member said the ANAO was underfunded."
+   },
+   "note": "Two of the speakers were government senators the records don't call ministers; the record gives the member for Indi's party as independent."
+  },
+  {
+   "code": "CTH",
+   "where": "thread: NDIS fraud controls and integrity bills",
+   "verdict": "accept",
+   "value": {
+    "remove": [
+     "CTH-0146",
+     "CTH-0183"
+    ]
+   },
+   "note": "Both cite the audit of the NDIS Quality and Safeguards Commission outside the two bill debates, which the thread's note doesn't cover."
+  },
+  {
+   "code": "QLD",
+   "where": "thread: Brisbane 2032 games budget and governance",
+   "verdict": "accept",
+   "value": {
+    "add": [
+     "QLD-0124"
+    ]
+   },
+   "note": "The extract is about the cost figure for a Gabba Olympics stadium. The reviewer also saw that the speaker was wrong: see records."
+  },
+  {
+   "code": "SA",
+   "where": "overview",
+   "verdict": "adjust",
+   "value": "Mentions were mostly members citing Auditor-General reports in debate. Report 9 of 2025 supplied state debt figures in November 2025. Report 7 of 2026 prompted questions on North Adelaide Golf Course consultancies, T2D and hydrogen turbines, mainly in question time and the Auditor-General's Report examinations of 27 to 29 October 2026; the 10 November examinations turned to Education assets, child protection contracts, ReturnToWorkSA and drought support. The Government Advertising Bill proposed an Auditor-General approval role. Road maintenance, a rural industry fund and Coober Pedy council also drew on audit findings, and several reports were tabled.",
+   "note": "None of the 10 November examination records mentions the golf course, T2D or hydrogen turbines."
+  },
+  {
+   "code": "NSW",
+   "where": "thread: Cybersecurity audit findings and NSW Health motion",
+   "verdict": "accept",
+   "value": {
+    "add": [
+     "NSW-0091",
+     "NSW-0092"
+    ]
+   },
+   "note": "The Clerk's two records of receiving Cyber security in Local Health Districts belong with the report, as in the other report threads."
+  },
+  {
+   "code": "WA",
+   "where": "thread: Auditor-General independence, legislation and funding",
+   "verdict": "accept",
+   "value": {
+    "add": [
+     "WA-0199",
+     "WA-0200"
+    ]
+   },
+   "note": "Both are about the same Rail Freight System bill clause on the Auditor General as WA-0018 and WA-0019, which are already in the thread."
+  },
+  {
+   "code": "TAS",
+   "where": "thread: TT-Line insolvency finding and ASIC referral",
+   "verdict": "accept",
+   "value": {
+    "remove": [
+     "TAS-0159"
+    ]
+   },
+   "note": "The extract is about TT-Line's fuel costs and the fuel levy, not the insolvency finding or the ASIC referral."
+  },
+  {
+   "code": "WA",
+   "where": "overview",
+   "verdict": "accept",
+   "value": "Prominent themes were section 82 notices on withheld information, the status of 2022 Auditor General amendment legislation, and the office's independence and funding. Members repeatedly cited Management of Housing Maintenance Information, the Progress of the Infant, Child and Adolescent Mental Health System Transformation Program audit, WA's progress on the National Principles for Child Safe Organisations and, in November 2026, Managing Fraud and Corruption Risks in Main Roads' Alliance Projects, alongside Public Accounts Committee reviews, the Rail Freight, Westport and State Development bills, and Estimates Division 12.",
+   "note": "Seven November records cite the Main Roads report, the subject cited most that month. It stays out of the threads because the smallest thread has 11 records."
+  },
+  {
+   "code": "SA",
+   "where": "record: SA-0036 sector",
+   "verdict": "accept",
+   "value": "Major projects and procurement",
+   "note": "The record is about the security of a grants IT system, and the rulebook puts IT systems in this sector. Applied as a carried change in decisions.json."
+  },
+  {
+   "code": "NSW",
+   "where": "gist: NSW-0152",
+   "verdict": "accept",
+   "value": "A Legislative Council motion on NSW Health cybersecurity drew on the Auditor-General's report Cyber security in Local Health Districts; members cited its warning on clinical system risks and called for an update on its recommendations, while a government member said NSW Health accepted all findings and has made substantial progress.",
+   "note": "Own check (B.own.json): the extract does not call the speaker a minister."
+  }
+ ],
+ "records": [
+  {
+   "id": "QLD-0124",
+   "field": "speaker",
+   "value": "Mr Mander",
+   "note": "The scan credited the Speaker, who had just called a member to order. The transcript (18 November 2026, page 52) shows Mr Mander resumed with 'Mr MANDER:—and', a label the speaker pattern missed because of the dash. pdfscan.js now accepts it; a re-scan of the 24 cached October and November sitting days for Queensland, the ACT and the NT changed only this record."
+  }
+ ]
+}

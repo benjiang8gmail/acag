@@ -540,6 +540,161 @@
    "s": "neutral",
    "who": "",
    "what": ""
+  },
+  "NSW-0109": {
+   "s": "attack",
+   "who": "government",
+   "what": "Fisheries department lacks accurate catch data, so stock sustainability cannot be determined"
+  },
+  "NSW-0110": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "NSW-0111": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "NSW-0112": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "NSW-0113": {
+   "s": "attack",
+   "who": "government",
+   "what": "Member suspects Minister claiming seriousness on cybersecurity has not read Audit Office report"
+  },
+  "NSW-0114": {
+   "s": "praise",
+   "who": "government",
+   "what": "Government takes Audit Office cybersecurity report seriously and is working through the risks"
+  },
+  "NSW-0115": {
+   "s": "attack",
+   "who": "government",
+   "what": "NSW Health not ready for AI scribes given Audit Office cybersecurity finding"
+  },
+  "NSW-0116": {
+   "s": "praise",
+   "who": "auditor-general",
+   "what": "Recognises the great work of the Audit Office of New South Wales"
+  },
+  "NSW-0117": {
+   "s": "praise",
+   "who": "auditor-general",
+   "what": "Audit Office plays an important role in providing independent scrutiny"
+  },
+  "NSW-0118": {
+   "s": "attack",
+   "who": "other",
+   "what": "Snowy Hydro 2.0 costs blew out: $11.1 billion spent, project about 73 per cent complete"
+  },
+  "NSW-0119": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "NSW-0120": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "NSW-0121": {
+   "s": "attack",
+   "who": "government",
+   "what": "Government has not met long-term 30 per cent regional Restart NSW objective, per Audit Office"
+  },
+  "NSW-0122": {
+   "s": "attack",
+   "who": "government",
+   "what": "Presses on when a Minister was first briefed on Macarthur Football Club's grant accounting failure"
+  },
+  "NSW-0123": {
+   "s": "attack",
+   "who": "government",
+   "what": "Regional roads plans and promises without delivery; unsatisfactory answers on projects"
+  },
+  "NSW-0124": {
+   "s": "attack",
+   "who": "government",
+   "what": "Almost 12 months of delay and inaction implementing Audit Office recommendations"
+  },
+  "NSW-0125": {
+   "s": "attack",
+   "who": "government",
+   "what": "No harm reduction targets and weak machine regulation, per Audit Office review"
+  },
+  "NSW-0126": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "NSW-0127": {
+   "s": "attack",
+   "who": "other",
+   "what": "Councils face delays and cost overruns from poor scoping, weak planning, governance gaps"
+  },
+  "NSW-0128": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "NSW-0129": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "NSW-0130": {
+   "s": "attack",
+   "who": "government",
+   "what": "Departments and agencies falling behind on AI and cybersecurity, per Audit Office report"
+  },
+  "NSW-0131": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "NSW-0132": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "NSW-0133": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "NSW-0134": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "NSW-0135": {
+   "s": "attack",
+   "who": "government",
+   "what": "Audit Office internal controls report on procurement and technology makes concerning reading"
+  },
+  "NSW-0136": {
+   "s": "neutral",
+   "who": "",
+   "what": ""
+  },
+  "NSW-0137": {
+   "s": "attack",
+   "who": "government",
+   "what": "Government scrambling to address Audit Office findings on Hardship Review Board effectiveness and independence"
+  },
+  "NSW-0138": {
+   "s": "attack",
+   "who": "government",
+   "what": "Lax gaming regulation: 55 years to reach national per capita machine average"
+  },
+  "NSW-0139": {
+   "s": "attack",
+   "who": "government",
+   "what": "Government weakening environmental impact duty despite Audit Office climate-risk finding"
   }
  },
  "themes": {
