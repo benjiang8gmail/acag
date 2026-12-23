@@ -14,7 +14,8 @@ a:focus-visible, summary:focus-visible, .at-rowlink:focus-visible, .at-area:focu
 .vf-appbar__brand { color: var(--on-brand) !important; min-width: 0; }
 .vf-appbar__brand svg { flex: none; }
 .vf-appbar__product { white-space: nowrap; }
-.at-proto { font-size: 12px; line-height: 16px; padding: 1px var(--space-s); border: var(--stroke-width-thin) solid var(--on-brand); border-radius: var(--radius-circular); }
+.at-brand { display: flex; align-items: center; gap: var(--space-l); }
+.at-proto { flex: none; font-size: 12px; line-height: 16px; padding: 1px var(--space-s); border: var(--stroke-width-thin) solid var(--on-brand); border-radius: var(--radius-circular); }
 .at-end { margin-left: auto; gap: var(--space-xs); --claude-color: var(--on-brand); --claude-background: transparent; }
 .at-barbtn { position: relative; display: inline-flex; align-items: center; gap: 6px; height: var(--control-medium); padding: 0 var(--space-s); border: 0; border-radius: var(--radius-medium); background: transparent; color: var(--on-brand); font: inherit; cursor: pointer; white-space: nowrap; }
 .at-barbtn:hover { background: var(--appbar-hover); }
@@ -232,14 +233,23 @@ mark { background: var(--warning-background); color: var(--warning-foreground); 
   .vf-nav { position: fixed; top: var(--appbar-height); bottom: 0; left: 0; z-index: 40; width: min(300px, 86vw); visibility: hidden; transform: translateX(-100%); transition: transform var(--duration-normal) var(--ease-decelerate); }
   .vf-nav.is-open { visibility: visible; transform: none; box-shadow: var(--shadow-16); }
 }
-@media (max-width: 720px) {
-  .at-barbtn span, .at-proto { display: none; }
+@media (max-width: 960px) {
+  .at-barbtn span { display: none; }
   .at-barbtn.is-due::after { left: auto; right: 4px; }
+}
+@media (max-width: 720px) {
   .vf-appbar__product { font-size: 14px; padding-left: var(--space-s); overflow: hidden; text-overflow: ellipsis; }
   .vf-appbar__brand { gap: var(--space-s); padding: 0; }
   .at-dialog__head, .at-dialog__body, .at-dialog__foot { padding-left: var(--space-l); padding-right: var(--space-l); }
 }
-@media (max-width: 440px) { .vf-appbar__product { display: none; } }
+/* On narrow screens the label goes under the logo, which leaves room for claude.ai's own buttons. */
+@media (max-width: 680px) {
+  .vf-appbar__product { display: none; }
+  .at-brand { flex-direction: column; align-items: flex-start; gap: 0; }
+  .vf-appbar__brand { height: var(--control-small); min-height: 0; max-height: 28px; }
+  .at-proto { padding: 0; border: 0; }
+  claude-people { display: none; }
+}
 @media (pointer: coarse) {
   :root { --control-medium: 44px; --control-small: 36px; }
   .vf-input__el, .vf-select__el, .vf-search__input, .at-area { font-size: 16px; }
