@@ -1,0 +1,54 @@
+/* VAGO Fluent tokens, copied from the design system. Every colour in the app is one of these. */
+:root {
+  /* VAGO Blue ramp (Fluent BrandVariants), same in both themes */
+  --brand-10: #030F1D; --brand-20: #03172B; --brand-30: #021E3B; --brand-40: #00264B; --brand-50: #002F5E; --brand-60: #003971; --brand-70: #004284; --brand-80: #004C97;
+  --brand-90: #0E63B9; --brand-100: #1B7BDB; --brand-110: #2894FF; --brand-120: #4EA7FF; --brand-130: #6FB8FF; --brand-140: #94CAFF; --brand-150: #B7DBFF; --brand-160: #EAF4FF;
+}
+:root, [data-theme="light"] {
+  --brand-background: #004C97; --brand-background-hover: #004284; --brand-background-pressed: #003971;
+  --brand-background-subtle: #EAF4FF; --brand-foreground: #004C97; --brand-foreground-hover: #004284;
+  --on-brand: #FFFFFF; --accent: #ED8B00; --on-accent: #000000;
+  --appbar: #004C97; --appbar-hover: rgba(255, 255, 255, 0.12); --canvas: #F2F2F2;
+  --surface: #FFFFFF; --surface-hover: #F2F2F2; --surface-pressed: #D9D9D9;
+  --text-primary: #000000; --text-secondary: #53565A; --text-disabled: #A6A6A6;
+  --stroke-subtle: #D9D9D9; --stroke-control: #7F7F7F; --focus-outer: #000000;
+  --focus-inner: #FFFFFF; --backdrop: rgba(0, 0, 0, 0.4); --danger-fill: #D60000;
+  --on-danger: #FFFFFF; --danger-background: #FFC4C4; --danger-foreground: #A00000;
+  --warning-fill: #ED8B00; --warning-background: #FFE8C8; --warning-foreground: #764500;
+  --success-fill: #00AC69; --success-background: #BBFFE5; --success-foreground: #005635;
+  --chart-1: #004C97; --chart-2: #ED8B00; --chart-3: #2BB5B6;
+  --chart-4: #A0007C; --chart-5: #3D1B79; --chart-6: #53565A;
+  --shadow-4: 0 0 2px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(0, 0, 0, 0.14);
+  --shadow-8: 0 0 2px rgba(0, 0, 0, 0.12), 0 4px 8px rgba(0, 0, 0, 0.14);
+  --shadow-16: 0 0 2px rgba(0, 0, 0, 0.12), 0 8px 16px rgba(0, 0, 0, 0.14);
+  --shadow-64: 0 0 8px rgba(0, 0, 0, 0.12), 0 32px 64px rgba(0, 0, 0, 0.14);
+}
+[data-theme="dark"] {
+  --brand-background: #0E63B9; --brand-background-hover: #004C97; --brand-background-pressed: #004284;
+  --brand-background-subtle: #03172B; --brand-foreground: #2894FF; --brand-foreground-hover: #4EA7FF;
+  --on-brand: #FFFFFF; --accent: #ED8B00; --on-accent: #000000;
+  --appbar: #03172B; --appbar-hover: rgba(255, 255, 255, 0.12); --canvas: #1F1F1F;
+  --surface: #292929; --surface-hover: #3D3D3D; --surface-pressed: #1F1F1F;
+  --text-primary: #FFFFFF; --text-secondary: #ADADAD; --text-disabled: #5C5C5C;
+  --stroke-subtle: #525252; --stroke-control: #ADADAD; --focus-outer: #FFFFFF;
+  --focus-inner: #000000; --backdrop: rgba(0, 0, 0, 0.5); --danger-fill: #FF4D4D;
+  --on-danger: #000000; --danger-background: #6B0000; --danger-foreground: #FF8989;
+  --warning-fill: #ED8B00; --warning-background: #764500; --warning-foreground: #FFD292;
+  --success-fill: #00AC69; --success-background: #005635; --success-foreground: #78FFCA;
+  --chart-1: #2894FF; --chart-2: #ED8B00; --chart-3: #2BB5B6;
+  --chart-4: #FF73E0; --chart-5: #AA89E5; --chart-6: #ADADAD;
+  --shadow-4: 0 0 2px rgba(0, 0, 0, 0.24), 0 2px 4px rgba(0, 0, 0, 0.28);
+  --shadow-8: 0 0 2px rgba(0, 0, 0, 0.24), 0 4px 8px rgba(0, 0, 0, 0.28);
+  --shadow-16: 0 0 2px rgba(0, 0, 0, 0.24), 0 8px 16px rgba(0, 0, 0, 0.28);
+  --shadow-64: 0 0 8px rgba(0, 0, 0, 0.24), 0 32px 64px rgba(0, 0, 0, 0.28);
+}
+:root {
+  --space-xxs: 2px; --space-xs: 4px; --space-s: 8px; --space-m: 12px; --space-l: 16px; --space-xl: 20px; --space-xxl: 24px; --space-xxxl: 32px;
+  --radius-small: 2px; --radius-medium: 4px; --radius-xlarge: 8px; --radius-circular: 9999px;
+  --control-small: 24px; --control-medium: 32px; --control-large: 40px; --row-compact: 34px; --row-comfortable: 44px; --row-spacious: 56px; --appbar-height: 48px; --nav-width: 240px; --nav-width-collapsed: 48px; --icon-size: 20px;
+  --stroke-width-thin: 1px; --stroke-width-thick: 2px; --stroke-width-thicker: 3px;
+  --duration-faster: 100ms; --duration-normal: 200ms; --duration-slow: 300ms;
+  --ease-decelerate: cubic-bezier(0.1, 0.9, 0.2, 1); --ease-accelerate: cubic-bezier(0.9, 0.1, 1, 0.2); --ease-standard: cubic-bezier(0.33, 0, 0.67, 1);
+  --font-sans: "Segoe UI", "Noto Sans", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serif;
+  --font-mono: Consolas, "Cascadia Mono", "Courier New", ui-monospace, monospace;
+}
