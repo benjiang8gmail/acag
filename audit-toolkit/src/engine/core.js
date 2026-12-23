@@ -196,8 +196,9 @@ AT.easter = (y) => {
 };
 
 /**
- * Statewide Victorian public holidays that can be worked out by rule. The
- * Friday before the AFL Grand Final has no rule, so it is a setting instead.
+ * Statewide Victorian public holidays that can be worked out by rule, as they
+ * have been since 2017. The Friday before the AFL Grand Final has no rule, so
+ * it is a setting instead.
  */
 AT.vicHolidays = (y) => {
   const nth = (month, weekday, n) => { let d = AT.iso(y, month, 1); while (AT.weekday(d) !== weekday) d = AT.addDays(d, 1); return AT.addDays(d, 7 * (n - 1)); };
@@ -251,6 +252,8 @@ AT.fmt = {
     return v < 0 ? `−${s}` : s;
   },
   pct: (v, dp = 1) => (isNum(v) ? signed(v * 100, dp, `${fixed(v * 100, dp)}%`) : '—'),
+  /** A rate someone set or a file gives, in full, so a reviewer can repeat the calculation: 4.844%. */
+  rate: (v) => (isNum(v) ? `${AT.fmt.number(v * 100)}%` : '—'),
   date: (iso) => (iso ? `${+iso.slice(8, 10)} ${MONTH_NAMES[+iso.slice(5, 7) - 1].slice(0, 3)} ${iso.slice(0, 4)}` : '—'),
   longDate: (iso) => (iso ? `${+iso.slice(8, 10)} ${MONTH_NAMES[+iso.slice(5, 7) - 1]} ${iso.slice(0, 4)}` : '—'),
   dateTime: (iso) => (iso ? `${AT.fmt.date(iso)}${iso.length > 10 ? ` ${iso.slice(11, 16)}` : ''}` : '—'),
@@ -273,10 +276,10 @@ AT.show = (v, type, dp) => {
 
 // ------------------------------------------------------- grouping, statistics
 
-/** Group rows by a key: Map of key to rows, in the order the keys appear. */
 /** The largest value in a list of any length, or null when it has none. */
 AT.largest = (rows, get = (x) => x) => { let best = null; for (const r of rows) { const v = get(r); if (v != null && (best == null || v > best)) best = v; } return best; };
 
+/** Group rows by a key: Map of key to rows, in the order the keys appear. */
 AT.group = (rows, get) => {
   const map = new Map();
   for (const r of rows) { const k = get(r); const g = map.get(k); if (g) g.push(r); else map.set(k, [r]); }
@@ -293,7 +296,7 @@ AT.mad = (values) => { const m = AT.median(values); return m == null ? null : AT
 
 // Gamma distribution, for monetary unit sampling. Lanczos and Stirling for the
 // log-gamma function, a series and a continued fraction for the incomplete
-// gamma function, and bisection for its inverse. test/check_sampling.py
+// gamma function, and bisection for its inverse. test/check_python.py
 // compares these with SciPy.
 const LANCZOS = [0.99999999999980993, 676.5203681218851, -1259.1392167224028, 771.32342877765313, -176.61502916214059, 12.507343278686905, -0.13857109526572012, 9.9843695780195716e-6, 1.5056327351493116e-7];
 AT.lgamma = (x) => {

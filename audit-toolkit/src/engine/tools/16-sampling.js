@@ -1,6 +1,6 @@
 // Tool 16. Monetary unit sampling, with an optional test of lawfulness on the
 // same items. The sample size, selection and limits follow the same method as
-// VAGO's Audit Sampling Studio. test/check_sampling.py compares them with SciPy.
+// VAGO's Audit Sampling Studio. test/check_python.py compares them with SciPy.
 
 /**
  * The smallest sample that keeps the upper limit at or below tolerable
@@ -59,7 +59,7 @@ AT.tool({
       { id: 'note', name: 'Note', type: 'text', also: ['comment', 'comments', 'evidence seen'] }] },
   ],
   settings: [
-    { id: 'confidence', name: 'Confidence', type: 'pct', value: 0.95, help: 'Lower it when other tests also support the balance.' },
+    { id: 'confidence', name: 'Confidence', type: 'pct', value: 0.95, min: 0.5, max: 0.999, help: 'Lower it when other tests also support the balance.' },
     { id: 'tolerable', name: 'Tolerable misstatement', type: 'money', value: (e) => e.performance },
     { id: 'expected', name: 'Expected misstatement', type: 'money', value: (e) => e.trivial, help: 'Use last year’s results. It starts at your clearly trivial amount. Zero gives the smallest sample, but one error may then fail it.' },
     { id: 'seed', name: 'Seed for the random start', type: 'seed', value: null, help: 'The same seed and file always give the same sample, so a reviewer can repeat it.' },
@@ -75,9 +75,8 @@ AT.tool({
   checklist: ['The population is complete and agrees to the ledger.', 'The unit tested, and what counts as an error, were decided before testing.', 'No selected item was replaced with another one.', 'Credits and nil items were tested another way, or are too small to matter.'],
 
   run({ data, set, entries, has }, out) {
-    const m = (v) => AT.fmt.money(v), m2 = (v) => AT.fmt.money(v, 2), pct = AT.fmt.pct(set.confidence, set.confidence * 100 % 1 ? 1 : 0);
+    const m = (v) => AT.fmt.money(v), m2 = (v) => AT.fmt.money(v, 2), pct = AT.fmt.rate(set.confidence);
     if (!(set.tolerable > 0)) return { error: 'Set tolerable misstatement first. It starts at the engagement’s performance materiality.' };
-    if (!(set.confidence >= 0.5 && set.confidence < 1)) return { error: 'Set confidence between 50% and 99.9%.' };
     if (!(set.expected >= 0 && set.expected < set.tolerable)) return { error: 'Expected misstatement must be zero or more, and less than tolerable misstatement.' };
     if (set.seed == null) return { error: 'Choose a seed for the random start.' };
     const seen = new Map(), items = data.items.map((r) => { const n = (seen.get(r.item) ?? 0) + 1; seen.set(r.item, n); return { ...r, key: n > 1 ? `${r.item}|${n}` : r.item }; });

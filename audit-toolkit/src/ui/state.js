@@ -41,7 +41,7 @@ AT.call = (name, args = {}) => new Promise((done, fail) => {
 /** Show what the app is doing while a promise runs. Problems become a message. */
 AT.work = async (label, promise) => {
   view.busy = label; AT.refresh();
-  try { return await promise; } catch (e) { ui.toast(e?.message ?? 'Something went wrong.', 'error'); return null; } finally { if (view.busy === label) view.busy = ''; AT.refresh(); }
+  try { return await promise; } catch (e) { ui.toast(AT.sayError(e), 'error'); return null; } finally { if (view.busy === label) view.busy = ''; AT.refresh(); }
 };
 
 // --------------------------------------------------------- changing things
@@ -105,7 +105,7 @@ AT.saveEntry = (id, key, field, value) => {
 
 AT.setSetting = (id, name, value) => {
   const st = AT.toolState(id), s = AT.getTool(id).settings.find((x) => x.id === name);
-  if (value === undefined) delete st.settings[name]; else st.settings[name] = value;
+  if (AT.settingHolds(s, value)) st.settings[name] = value; else delete st.settings[name];
   AT.log(id, `Changed “${s.name}” to ${AT.settingRows(AT.getTool(id), app.eng, st.settings).find((x) => x.id === name).value}.`);
   AT.changed(id, { rerun: true });
 };

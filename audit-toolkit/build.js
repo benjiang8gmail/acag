@@ -38,7 +38,7 @@ const usedStyles = (css) => {
 /** Follow the device's dark setting when the page hasn't been told which theme to use. */
 const tokens = read(src('brand', 'tokens.css')), dark = /\[data-theme="dark"\] \{([^}]*)\}/.exec(tokens)[1];
 const styles = [tokens.trim(), `@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; ${dark.trim()} } }`, usedStyles(read(src('brand', 'components.css'))).trim(), read(src('ui', 'app.css')).trim()].join('\n\n');
-const engine = [`const AT = {};`, ...engineFiles().map(wrap)].join('\n\n'), screen = [`(function (AT) {\nAT.ICONS = ${JSON.stringify(used, null, 1)};\n})(AT);`, ...screens.map(wrap)].join('\n\n');
+const engine = [`const AT = {};`, ...engineFiles().map(wrap)].join('\n\n'), screen = [`/*\n${read(src('brand', 'icons-licence.txt')).trim()}\n*/\n(function (AT) {\nAT.ICONS = ${JSON.stringify(used, null, 1)};\n})(AT);`, ...screens.map(wrap)].join('\n\n');
 for (const [name, text] of Object.entries({ engine, screen })) if (/<\/script|<!--/i.test(text)) throw new Error(`The ${name} code holds text that would end the script early`);
 
 const parts = { styles: `\n${styles}\n`, engine: `\n${engine}\n`, screens: `\n${screen}\n` }, hash = (t) => `'sha256-${crypto.createHash('sha256').update(t).digest('base64')}'`;

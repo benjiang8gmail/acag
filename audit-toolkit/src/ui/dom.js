@@ -81,17 +81,18 @@ const WRONG = { money: 'Enter an amount, such as 1,500,000.', number: 'Enter a n
 /**
  * A text box that holds one kind of value. onsave gets the value when the user
  * leaves the box or presses Enter. Something that can't be read stays in the
- * box with a message, and the last good value is kept. A date that is being
+ * box with a message, and the last good value is kept. check gives the message
+ * for a value that can be read but isn't allowed. A date that is being
  * typed waits as well, because browsers report "0002" while 2026 is typed.
  */
-ui.input = ({ id, type = 'text', value, onsave, label, help, ...rest }) => {
+ui.input = ({ id, type = 'text', value, onsave, label, help, check, ...rest }) => {
   const error = h('div', { class: 'vf-field__msg vf-field__msg--error', id: `${id}-error`, hidden: true });
   let keys = false;
   const save = () => {
     if (!box.dataset.draft) return;
     delete box.dataset.draft;
-    const v = READ[type](box.value), bad = Number.isNaN(v) || box.validity.badInput;
-    box.setAttribute('aria-invalid', bad); error.hidden = !bad; error.textContent = bad ? WRONG[type] : '';
+    const v = READ[type](box.value), wrong = Number.isNaN(v) || box.validity.badInput ? WRONG[type] : v == null || v === '' ? '' : check?.(v) ?? '', bad = Boolean(wrong);
+    box.setAttribute('aria-invalid', bad); error.hidden = !bad; error.textContent = wrong;
     if (!bad) { box.value = SHOWN[type](v); onsave(v); }
   };
   const box = h('input', {

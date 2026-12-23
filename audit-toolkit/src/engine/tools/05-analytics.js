@@ -30,17 +30,17 @@ AT.tool({
   ],
   settings: [
     { id: 'base', name: 'Materiality is based on', type: 'select', value: 'expense', options: [['expense', 'Total expenses'], ['revenue', 'Total revenue'], ['asset', 'Total assets']], help: 'ASA 320 suggests total cost or, for entities that hold public assets, assets.' },
-    { id: 'pct', name: 'Percentage of the base', type: 'pct', value: 0.01, help: 'A judgement. Record why you chose it.' },
-    { id: 'perf', name: 'Performance materiality', type: 'pct', value: 0.75, help: 'As a share of materiality.' },
-    { id: 'triv', name: 'Clearly trivial', type: 'pct', value: 0.05, help: 'As a share of materiality.' },
-    { id: 'amount', name: 'Movement to investigate ($)', type: 'money', value: (e) => e.performance ?? 100000, help: 'A line is listed when it passes both this and the percentage below.' },
+    { id: 'pct', name: 'Percentage of the base', type: 'pct', value: 0.01, max: 1, help: 'A judgement. Record why you chose it.' },
+    { id: 'perf', name: 'Performance materiality', type: 'pct', value: 0.75, max: 1, help: 'As a share of materiality.' },
+    { id: 'triv', name: 'Clearly trivial', type: 'pct', value: 0.05, max: 1, help: 'As a share of materiality.' },
+    { id: 'amount', name: 'Movement to investigate ($)', type: 'money', value: (e) => e.performance ?? 100000, help: 'A movement is listed when it passes both this and the percentage. For your own expectations, only this one counts.' },
     { id: 'move', name: 'Movement to investigate (%)', type: 'pct', value: 0.1 },
     { id: 'outlier', name: 'Outlier score', type: 'number', value: 3.5, help: 'Distance from the middle of the group. 3.5 is the usual cut-off for this test.' },
   ],
   rules: {
     move: { name: 'Large movement on last year', how: 'Lines that moved by both the dollar and percentage settings.', next: 'Form your own expectation first, then ask management and test the answer.' },
     budget: { name: 'Large difference from budget', how: 'Lines that differ from budget by both settings.', next: 'Agree the explanation to the budget papers or council minutes.' },
-    expect: { name: 'Differs from your expectation', how: 'This year is compared with the expectation you entered.', next: 'If this is a substantive test, ASA 520 needs the difference explained and supported.' },
+    expect: { name: 'Differs from your expectation', how: 'This year is compared with the expectation you entered, using the dollar setting only.', next: 'If this is a substantive test, ASA 520 needs the difference explained and supported.' },
     appeared: { name: 'New line', how: 'Nil last year and above the dollar setting this year.', next: 'Ask what is new, and whether it belongs in this account.' },
     gone: { name: 'Line dropped to nil', how: 'Above the dollar setting last year and nil this year.', next: 'Ask whether it stopped, moved or was missed.' },
     same: { name: 'Exactly the same as last year', how: 'Amounts above clearly trivial that didn’t change by a cent.', next: 'Check that this year’s entry was made.' },
@@ -56,12 +56,13 @@ AT.tool({
     const small = eng.trivial > 0 ? eng.trivial : set.amount / 10;
     const compare = (rule, field, words) => {
       if (!has('lines', field)) return;
-      out.ran(rule, list.length);
+      const own = rule === 'expect';
       for (const x of list) {
         const a = z(x.now), b = z(x[field]), diff = a - b;
-        if (rule === 'move' && (b === 0 || a === 0 || Math.sign(a) !== Math.sign(b))) continue;
-        if (rule === 'expect' && x.expect == null) continue;
-        if (Math.abs(diff) >= set.amount && (b === 0 || Math.abs(diff / b) >= set.move)) out.flag(rule, label(x), `${m(a)}, against ${m(b)} ${words}${b ? `, ${diff > 0 === a > 0 ? 'up' : 'down'} ${AT.fmt.pct(Math.abs(diff / b))}` : ''}.`, diff, at(x));
+        if (own ? x.expect == null : rule === 'move' && (b === 0 || a === 0 || Math.sign(a) !== Math.sign(b))) continue;
+        out.ran(rule, 1);
+        // ASA 520 has one acceptable difference from an expectation. A percentage would let a large one through on a large line.
+        if (Math.abs(diff) >= set.amount && (own || b === 0 || Math.abs(diff / b) >= set.move)) out.flag(rule, label(x), `${m(a)}, against ${m(b)} ${words}${b ? `, ${diff > 0 === a > 0 ? 'up' : 'down'} ${AT.fmt.pct(Math.abs(diff / b))}` : ''}.`, diff, at(x));
       }
     };
     compare('move', 'last', 'last year'); compare('budget', 'budget', 'in the budget'); compare('expect', 'expect', 'expected');
@@ -98,7 +99,7 @@ AT.tool({
     if (has('lines', 'type')) {
       const base = total(set.base), mat = AT.round(base * set.pct, 0), perf = AT.round(mat * set.perf, 0), triv = AT.round(mat * set.triv, 0), names = { expense: 'Total expenses', revenue: 'Total revenue', asset: 'Total assets' };
       if (base) {
-        out.metric('Materiality', mat, 'money', `${AT.fmt.pct(set.pct)} of ${names[set.base].toLowerCase()}`); out.metric('Performance materiality', perf, 'money', `${AT.fmt.pct(set.perf, 0)} of materiality`); out.metric('Clearly trivial', triv, 'money', `${AT.fmt.pct(set.triv, 0)} of materiality`);
+        out.metric('Materiality', mat, 'money', `${AT.fmt.rate(set.pct)} of ${names[set.base].toLowerCase()}`); out.metric('Performance materiality', perf, 'money', `${AT.fmt.rate(set.perf)} of materiality`); out.metric('Clearly trivial', triv, 'money', `${AT.fmt.rate(set.triv)} of materiality`);
         out.table('bases', 'What materiality would be on each base', [{ id: 'base', name: 'Base' }, { id: 'amount', name: 'Amount ($)', type: 'money' }, { id: 'half', name: 'At 0.5% ($)', type: 'money' }, { id: 'one', name: 'At 1% ($)', type: 'money' }, { id: 'two', name: 'At 2% ($)', type: 'money' }], Object.entries(names).map(([k, name]) => ({ base: name, amount: total(k), half: total(k) * 0.005, one: total(k) * 0.01, two: total(k) * 0.02 })), { sheet: 'Materiality bases' });
         out.action({ id: 'materiality', label: 'Use these amounts in the engagement', values: { materiality: mat, performance: perf, trivial: triv } });
       } else out.note(`No lines have a type that counts towards ${names[set.base].toLowerCase()}, so materiality wasn’t worked out.`);

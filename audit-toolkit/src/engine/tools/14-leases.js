@@ -64,7 +64,7 @@ AT.tool({
     dep: { name: 'Depreciation differs', how: 'The first asset value ÷ days in the term × days in the year.', next: 'Check that the lease term was used, not the asset’s useful life.' },
     current: { name: 'Current part differs', how: 'The part of the liability that will be paid off in the next 12 months, after interest.', next: 'Correct the split. It affects the liquidity ratio.' },
     ended: { name: 'Lease has ended but still has a balance', how: 'The end date is before the balance date.', next: 'Ask whether the lease was renewed or is month to month.' },
-    terms: { name: 'Terms missing or impossible', how: 'Every lease needs dates, a payment and a discount rate.', next: 'Get the signed lease.' },
+    terms: { name: 'Terms missing or impossible', how: 'Every lease needs dates, a payment and a discount rate that make sense.', next: 'Get the signed lease.' },
   },
   limits: ['It doesn’t handle leases that changed part-way through their term. Treat each version as its own line.', 'CPI and market reviews are left out until they take effect, as AASB 16 requires.', 'It can’t judge whether an extension is reasonably certain or the discount rate is fair.'],
   checklist: ['Terms were agreed to signed leases for a sample.', 'A search was done for leases missing from the register, such as rent paid each month.', 'Right-of-use assets were tested for impairment.'],
@@ -78,6 +78,7 @@ AT.tool({
       l.advance = /adv/i.test(l.timing ?? '') || !has('leases', 'timing'); l.lastDay = l.extend && l.certain ? l.extend : l.end;
       const gaps = [[!l.start, 'start date'], [!l.end, 'end date'], [!(l.payment > 0), 'payment'], [l.rate == null, 'discount rate']].filter((x) => x[0]).map((x) => x[1]);
       if (gaps.length || (l.end && l.start && l.end <= l.start)) { out.flag('terms', label, gaps.length ? `Missing ${gaps.join(' and ')}, so it can’t be recalculated.` : `It ends on ${AT.fmt.date(l.end)}, before it starts.`, l.liability, at); continue; }
+      if (Math.abs(l.rate) >= 1 || Math.abs(l.increase ?? 0) >= 1) { out.flag('terms', label, `The discount rate is ${AT.fmt.rate(l.rate)} and the yearly increase is ${AT.fmt.rate(l.increase ?? 0)}. One looks wrong, so it can’t be recalculated.`, l.liability, at); continue; }
       if (l.often && !PER_YEAR[AT.norm(l.often)]) { out.flag('terms', label, `The app doesn’t know the payment frequency ${AT.quote(l.often)}. Use monthly, quarterly, half-yearly or annually.`, l.liability, at); continue; }
       if (l.lastDay <= bal) { if (Math.abs(l.liability ?? 0) > set.tolerance || Math.abs(l.asset ?? 0) > set.tolerance) out.flag('ended', label, `It ended on ${AT.fmt.date(l.lastDay)}. The register still has a liability of ${m(l.liability ?? 0)} and an asset of ${m(l.asset ?? 0)}.`, Math.max(Math.abs(l.liability ?? 0), Math.abs(l.asset ?? 0)), at); if (l.lastDay < from) continue; }
       if (l.start > bal) { out.note(`${label} starts after the balance date, so it wasn’t tested. It may need to be disclosed as a commitment.`); continue; }
@@ -91,7 +92,7 @@ AT.tool({
         out.ran('liability', 1);
         if (off(l.liability, c.liability)) {
           const tries = [
-            [{ growth: 0 }, l.increase ? `It leaves out the fixed increase of ${AT.fmt.pct(l.increase)} a year.` : ''], [{ advance: !l.advance }, `It treats payments as made in ${l.advance ? 'arrears' : 'advance'}.`], [{ scale: 1.1 }, 'It includes GST in the payments.'], [{ scale: 1 / 1.1 }, 'It takes GST off payments that already exclude it.'],
+            [{ growth: 0 }, l.increase ? `It leaves out the fixed increase of ${AT.fmt.rate(l.increase)} a year.` : ''], [{ advance: !l.advance }, `It treats payments as made in ${l.advance ? 'arrears' : 'advance'}.`], [{ scale: 1.1 }, 'It includes GST in the payments.'], [{ scale: 1 / 1.1 }, 'It takes GST off payments that already exclude it.'],
             [{ nominal: !base.nominal }, base.nominal ? 'It uses the rate as an effective yearly rate.' : 'It divides the yearly rate evenly by the number of periods.'], [{ end: l.end }, l.lastDay !== l.end ? 'It leaves out the extension, although the register says it is reasonably certain.' : ''], [{ end: l.extend }, l.extend && l.lastDay === l.end ? 'It includes an extension that the register says isn’t reasonably certain.' : ''],
           ].filter((t) => t[1]);
           for (const [o, words] of tries) { const alt = AT.leaseAt(l, bal, { ...base, ...o }); if (Math.abs(alt.liability - l.liability) <= Math.max(20, alt.liability * 0.001)) { used = alt; cause = words; break; } }

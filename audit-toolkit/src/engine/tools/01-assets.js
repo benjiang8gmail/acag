@@ -128,6 +128,8 @@ AT.tool({
     const label = (a) => (a.desc ? `${key(a)} · ${a.desc}` : key(a));
     const at = (a, input = 'register') => ({ at: [input, a._line] });
     const m = (x) => AT.fmt.money(x, 2);
+    const spelt = new Map();   // “BUILDINGS” and “Buildings” are one class
+    for (const a of reg) { const k = AT.norm(a.cls); if (!spelt.has(k)) spelt.set(k, a.cls); a.cls = spelt.get(k); }
     const classes = AT.group(reg, (a) => a.cls || 'No class');
     const fixedClasses = new Set(AT.list(set.noDep).map(AT.norm));
     const depreciates = (a) => !fixedClasses.has(AT.norm(a.cls));

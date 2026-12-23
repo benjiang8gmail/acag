@@ -29,7 +29,7 @@ AT.tool({
   ],
   settings: [
     { id: 'tolerance', name: 'Tolerance per property', type: 'money', value: 1 },
-    { id: 'cap', name: 'Rate cap', type: 'pct', value: (e) => RATE_CAPS[+e.balance.slice(0, 4)] ?? 0.03, help: 'Victorian caps: 2.75% for 2024–25, 3.00% for 2025–26 and 2.75% for 2026–27. Change it if the council has a higher cap approved.' },
+    { id: 'cap', name: 'Rate cap', type: 'pct', value: (e) => RATE_CAPS[+e.balance.slice(0, 4)] ?? 0.03, max: 1, help: 'Victorian caps: 2.75% for 2024–25, 3.00% for 2025–26 and 2.75% for 2026–27. Change it if the council has a higher cap approved.' },
     { id: 'base', name: 'Last year’s average rate', type: 'money', value: null, help: 'The base average rate reported to the Essential Services Commission. Leave it blank to skip the rate cap check.' },
   ],
   rules: {
@@ -74,7 +74,7 @@ AT.tool({
       for (const b of list) if (!roll.has(b.number) && seen.get(b.number) === b._line) out.flag('extra', label(b), `Billed ${m(z(b.billed))} on a value of ${AT.fmt.money(b.value)}. The valuation roll doesn’t have it.`, b.billed, at(b));
     } else for (const r of ['value', 'missing', 'extra']) out.skip(r, 'Needs the valuation roll');
     const average = rated ? gross / rated : 0;
-    if (set.base > 0 && rated) { out.ran('cap', rated); const rise = average / set.base - 1; if (AT.round(rise, 4) > set.cap + 1e-9) out.flag('cap', 'Average rate', `The average rate rose ${AT.fmt.pct(rise, 2)}, from ${m(set.base)} to ${m(average)}. At the cap of ${AT.fmt.pct(set.cap, 2)}, rates would be ${AT.fmt.money(AT.round((average - set.base * (1 + set.cap)) * rated))} lower.`, (average - set.base * (1 + set.cap)) * rated); } else out.skip('cap', 'Needs last year’s average rate in the settings');
+    if (set.base > 0 && rated) { out.ran('cap', rated); const rise = average / set.base - 1; if (AT.round(rise, 4) > set.cap + 1e-9) out.flag('cap', 'Average rate', `The average rate rose ${AT.fmt.pct(rise, 2)}, from ${m(set.base)} to ${m(average)}. At the cap of ${AT.fmt.rate(set.cap)}, rates would be ${AT.fmt.money(AT.round((average - set.base * (1 + set.cap)) * rated))} lower.`, (average - set.base * (1 + set.cap)) * rated); } else out.skip('cap', 'Needs last year’s average rate in the settings');
 
     const rows = [...by.values()].map((g) => ({ ...g, diff: AT.round(g.billed - g.want) })).sort((a, b) => b.billed - a.billed), sum = (k) => AT.sum(rows, (r) => r[k]);
     out.metric('Properties tested', seen.size); out.metric('Billed', AT.sum(list, (b) => b.billed), 'money'); out.metric('Recalculated', sum('want'), 'money');

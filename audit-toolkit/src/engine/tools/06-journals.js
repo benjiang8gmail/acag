@@ -45,13 +45,13 @@ AT.tool({
   settings: [
     { id: 'balance', name: 'Balance date', type: 'date', value: (e) => e.balance },
     { id: 'closed', name: 'Books closed on', type: 'date', value: (e) => (e.balance ? AT.addDays(e.balance, 14) : ''), help: 'Journals entered after this date are post-close.' },
-    { id: 'score', name: 'Criteria a journal must meet to be selected', type: 'number', value: 3 },
+    { id: 'score', name: 'Criteria a journal must meet to be selected', type: 'number', value: 3, min: 1, max: 10 },
     { id: 'minimum', name: 'Smallest journal to select', type: 'money', value: (e) => e.trivial ?? 0 },
-    { id: 'from', name: 'Office hours start', type: 'number', value: 7 },
-    { id: 'to', name: 'Office hours end', type: 'number', value: 19 },
+    { id: 'from', name: 'Office hours start', type: 'number', value: 7, max: 24 },
+    { id: 'to', name: 'Office hours end', type: 'number', value: 19, max: 24 },
     { id: 'holidays', name: 'Other public holidays', type: 'text', value: (e) => (e.balance?.slice(0, 4) === '2026' ? '26 Sep 2025' : ''), help: 'Victorian holidays with fixed rules are built in. Add the Friday before the AFL Grand Final and any local ones.' },
     { id: 'limit', name: 'Approval limit', type: 'money', value: 50000, help: 'Journals just under it are scored.' },
-    { id: 'near', name: 'Just under means within', type: 'pct', value: 0.05 },
+    { id: 'near', name: 'Just under means within', type: 'pct', value: 0.05, max: 1 },
     { id: 'round', name: 'Round amounts are multiples of', type: 'money', value: 10000 },
     { id: 'late', name: 'Backdated by more than (days)', type: 'number', value: 30 },
     { id: 'rare', name: 'Rare means used on this many journals or fewer', type: 'number', value: 2 },
@@ -86,13 +86,13 @@ AT.tool({
 
     if (has('balances')) {
       const moved = AT.group(lines, (l) => l.account), seen = new Set();
-      out.ran('complete', new Set([...moved.keys(), ...data.balances.map((b) => b.account)]).size);
+      out.ran('complete', data.balances.length + [...moved.keys()].filter((a) => !data.balances.some((b) => b.account === a)).length);
       for (const b of data.balances) {
         seen.add(b.account);
         const j = AT.sum(moved.get(b.account) ?? [], (l) => l.net), diff = AT.round(z(b.close) - z(b.open) - j);
         if (Math.abs(diff) > 0.011) out.flag('complete', b.name ? `${b.account} · ${b.name}` : b.account, `Opened at ${m(z(b.open))}. Journals add ${m(j)}. It should close at ${m(z(b.open) + j)}, not ${m(z(b.close))}.`, diff, { at: ['balances', b._line] });
       }
-      for (const [a, ls] of moved) if (!seen.has(a)) out.flag('complete', a, `${AT.plural(ls.length, 'journal line')} posted, but the account isn’t in the trial balance.`, AT.sum(ls, (l) => l.net), { at: ['journals', ls[0]._line] });
+      for (const [a, ls] of moved) if (!seen.has(a)) out.flag('complete', a || 'No account code', `${AT.plural(ls.length, 'journal line')} posted, but the account isn’t in the trial balance.`, AT.sum(ls, (l) => l.net), { at: ['journals', ls[0]._line] });
     } else out.skip('complete', 'Needs trial balance movements. Don’t rely on the other tests until the listing is proved complete');
 
     out.ran('balance', journals.length);
@@ -132,7 +132,8 @@ AT.tool({
     const holidays = new Map();
     for (const y of new Set(journals.flatMap((j) => [j.entered, j.posted]).filter(Boolean).map((d) => +d.slice(0, 4)))) for (const [d, name] of AT.vicHolidays(y)) holidays.set(d, name);
     for (const h of AT.list(set.holidays)) { const d = AT.parseDate(h); if (d) holidays.set(d, 'Other public holiday'); }
-    const users = AT.group(manual, (j) => j.user), accounts = AT.group([...new Set(lines.map((l) => `${l.account}\u0000${l.journal}`))], (k) => k.split('\u0000')[0]);
+    const users = AT.group(manual, (j) => j.user), accounts = new Map();
+    for (const l of lines) { const seen = accounts.get(l.account); if (seen) seen.add(l.journal); else accounts.set(l.account, new Set([l.journal])); }
     const hasTime = has('journals', 'entered') && lines.some((l) => l.entered && l.entered.length > 10);
     const criteria = [
       ['late', 'Entered after the books closed', (j) => j.entered && set.closed && j.entered.slice(0, 10) > set.closed],
@@ -142,7 +143,7 @@ AT.tool({
       ['limit', 'Just under the approval limit', (j) => set.limit > 0 && j.size < set.limit && j.size >= set.limit * (1 - set.near)],
       ['words', 'Description has a listed word', (j) => AT.findPhrases(j.text, words).length > 0],
       ['blank', 'No description', (j) => !j.text],
-      ['account', 'Rarely used account', (j) => j.ls.some((l) => accounts.get(l.account).length <= set.rare)],
+      ['account', 'Rarely used account', (j) => j.ls.some((l) => l.account && accounts.get(l.account).size <= set.rare)],
       ['user', 'Someone who rarely posts', (j) => j.manual && j.user && users.get(j.user).length <= set.rare],
       ['shift', 'Moves costs between programs', (j) => { const p = AT.group(j.ls.filter((l) => l.program), (l) => l.program); if (p.size < 2) return false; const a = new Set(j.ls.map((l) => l.account)); return a.size < j.ls.length && [...p.values()].some((x) => AT.sum(x, (l) => l.net) !== 0); }],
     ].filter(([id]) => ({ late: 'entered', backdated: 'entered', hours: 'entered', words: 'text', blank: 'text', user: 'user', shift: 'program' }[id] ? has('journals', { late: 'entered', backdated: 'entered', hours: 'entered', words: 'text', blank: 'text', user: 'user', shift: 'program' }[id]) : true));

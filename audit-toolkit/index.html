@@ -5,7 +5,7 @@
 <title>Financial audit toolkit</title>
 <meta name="claude:search" content="An offline app with 20 tools for auditing public sector financial reports. Each tool loads a client file, agrees it to the ledger, runs rule-based checks, lists exceptions sized against materiality, and writes a workpaper. It covers asset registers, draft reports, journals, payroll, leases, grants, sampling and Hansard. It opens on a made-up council in a blue and white work-app layout. Other names: audit data analytics, computer-assisted audit techniques (CAATs).">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-nrT5wzV2Ck0X3dCyQWidyLZz1XybUoTBDxfLWDcnhSc=' 'sha256-QTxIJdEguIJxquY/S/AwVQcR93RBO7JXeCAwC+xuyFo='; style-src 'sha256-+wNknkUzGcEdqwwI+rq7BienKAmOW4dOJrMZIN6UEME='; worker-src blob:; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Z6CtFgj+ya7G9wIEANWPCW+vs9rFTwzZb3albLAgorU=' 'sha256-BApbcSai8LZyYHJ1Tknd8+Vdjlvaf1elurw+KEhxzRY='; style-src 'sha256-+wNknkUzGcEdqwwI+rq7BienKAmOW4dOJrMZIN6UEME='; worker-src blob:; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <!-- Built by build.js from src/. Change the files there, then run: node build.js -->
 <style>
 /* VAGO Fluent tokens, copied from the design system. Every colour in the app is one of these. */
@@ -776,8 +776,9 @@ AT.easter = (y) => {
 };
 
 /**
- * Statewide Victorian public holidays that can be worked out by rule. The
- * Friday before the AFL Grand Final has no rule, so it is a setting instead.
+ * Statewide Victorian public holidays that can be worked out by rule, as they
+ * have been since 2017. The Friday before the AFL Grand Final has no rule, so
+ * it is a setting instead.
  */
 AT.vicHolidays = (y) => {
   const nth = (month, weekday, n) => { let d = AT.iso(y, month, 1); while (AT.weekday(d) !== weekday) d = AT.addDays(d, 1); return AT.addDays(d, 7 * (n - 1)); };
@@ -831,6 +832,8 @@ AT.fmt = {
     return v < 0 ? `−${s}` : s;
   },
   pct: (v, dp = 1) => (isNum(v) ? signed(v * 100, dp, `${fixed(v * 100, dp)}%`) : '—'),
+  /** A rate someone set or a file gives, in full, so a reviewer can repeat the calculation: 4.844%. */
+  rate: (v) => (isNum(v) ? `${AT.fmt.number(v * 100)}%` : '—'),
   date: (iso) => (iso ? `${+iso.slice(8, 10)} ${MONTH_NAMES[+iso.slice(5, 7) - 1].slice(0, 3)} ${iso.slice(0, 4)}` : '—'),
   longDate: (iso) => (iso ? `${+iso.slice(8, 10)} ${MONTH_NAMES[+iso.slice(5, 7) - 1]} ${iso.slice(0, 4)}` : '—'),
   dateTime: (iso) => (iso ? `${AT.fmt.date(iso)}${iso.length > 10 ? ` ${iso.slice(11, 16)}` : ''}` : '—'),
@@ -853,10 +856,10 @@ AT.show = (v, type, dp) => {
 
 // ------------------------------------------------------- grouping, statistics
 
-/** Group rows by a key: Map of key to rows, in the order the keys appear. */
 /** The largest value in a list of any length, or null when it has none. */
 AT.largest = (rows, get = (x) => x) => { let best = null; for (const r of rows) { const v = get(r); if (v != null && (best == null || v > best)) best = v; } return best; };
 
+/** Group rows by a key: Map of key to rows, in the order the keys appear. */
 AT.group = (rows, get) => {
   const map = new Map();
   for (const r of rows) { const k = get(r); const g = map.get(k); if (g) g.push(r); else map.set(k, [r]); }
@@ -873,7 +876,7 @@ AT.mad = (values) => { const m = AT.median(values); return m == null ? null : AT
 
 // Gamma distribution, for monetary unit sampling. Lanczos and Stirling for the
 // log-gamma function, a series and a continued fraction for the incomplete
-// gamma function, and bisection for its inverse. test/check_sampling.py
+// gamma function, and bisection for its inverse. test/check_python.py
 // compares these with SciPy.
 const LANCZOS = [0.99999999999980993, 676.5203681218851, -1259.1392167224028, 771.32342877765313, -176.61502916214059, 12.507343278686905, -0.13857109526572012, 9.9843695780195716e-6, 1.5056327351493116e-7];
 AT.lgamma = (x) => {
@@ -1062,8 +1065,11 @@ AT.crc32 = (bytes) => {
   return (crc ^ 0xffffffff) >>> 0;
 };
 
+const DAMAGED = 'This file is damaged. Open it in Office, save a new copy and try again.', TOO_BIG = 'This file is too large for the app to unpack. Save the sheet as CSV and choose that instead.';
+
 /** The parts of a ZIP file: Map of name to { method, data }. */
-AT.unzip = (input) => {
+AT.unzip = (input) => { try { return partsOf(input); } catch (e) { throw e instanceof RangeError ? new Error(DAMAGED) : e; } };
+const partsOf = (input) => {
   const u8 = input instanceof Uint8Array ? input : new Uint8Array(input);
   if (u8[0] === 0xd0 && u8[1] === 0xcf) throw new Error('This is an older Office file (.xls or .doc) or a password-protected one. Open it in Office, save an unprotected .xlsx or .docx copy, and choose that.');
   const view = new DataView(u8.buffer, u8.byteOffset, u8.byteLength);
@@ -1072,12 +1078,12 @@ AT.unzip = (input) => {
   if (end < 0) throw new Error('This isn’t an Excel or Word file the app can read. Try saving it again as .xlsx, .docx or .csv.');
   const count = view.getUint16(end + 10, true), parts = new Map();
   let p = view.getUint32(end + 16, true);
-  if (count === 0xffff || p === 0xffffffff) throw new Error('This file is too large for the app to unpack. Save the sheet as CSV and choose that instead.');
+  if (count === 0xffff || p === 0xffffffff) throw new Error(TOO_BIG);
   for (let k = 0; k < count; k++) {
-    if (view.getUint32(p, true) !== 0x02014b50) throw new Error('This file is damaged. Open it in Office, save a new copy and try again.');
+    if (view.getUint32(p, true) !== 0x02014b50) throw new Error(DAMAGED);
     const flags = view.getUint16(p + 8, true), nameLen = view.getUint16(p + 28, true);
     const local = view.getUint32(p + 42, true), name = fromUtf8.decode(u8.subarray(p + 46, p + 46 + nameLen));
-    if (view.getUint32(local, true) !== 0x04034b50) throw new Error('This file is damaged. Open it in Office, save a new copy and try again.');
+    if (view.getUint32(local, true) !== 0x04034b50) throw new Error(DAMAGED);
     const start = local + 30 + view.getUint16(local + 26, true) + view.getUint16(local + 28, true);
     parts.set(name.replace(/^\//, ''), { method: view.getUint16(p + 10, true), locked: (flags & 1) === 1, data: u8.subarray(start, start + view.getUint32(p + 20, true)) });
     p += 46 + nameLen + view.getUint16(p + 30, true) + view.getUint16(p + 32, true);
@@ -1087,10 +1093,29 @@ AT.unzip = (input) => {
 
 const throughStream = async (bytes, stream) => new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(stream)).arrayBuffer());
 
+/** Unpack one part, stopping if it grows past what the app can hold. A small file can be built to unpack to many gigabytes. */
+AT.MAX_PART = 400e6;
+const unpack = async (bytes) => {
+  const reader = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader(), chunks = [];
+  let size = 0;
+  for (;;) {
+    let step;
+    try { step = await reader.read(); } catch { throw new Error(DAMAGED); }
+    if (step.done) break;
+    size += step.value.length;
+    if (size > AT.MAX_PART) { reader.cancel().catch(() => {}); throw new Error(TOO_BIG); }
+    chunks.push(step.value);
+  }
+  const out = new Uint8Array(size);
+  let at = 0;
+  for (const c of chunks) { out.set(c, at); at += c.length; }
+  return out;
+};
+
 const partText = async (part) => {
   if (part.locked) throw new Error('This file is password-protected. Save an unprotected copy and try again.');
   if (part.method !== 0 && part.method !== 8) throw new Error('This file is compressed in a way the app can’t read. Save a new copy from Office and try again.');
-  return fromUtf8.decode(part.method === 0 ? part.data : await throughStream(part.data, new DecompressionStream('deflate-raw')));
+  return fromUtf8.decode(part.method === 0 ? part.data : await unpack(part.data));
 };
 
 /** Build a ZIP file from [{ name, data }]. */
@@ -1142,6 +1167,9 @@ const isDateFormat = (code) => {
   const bare = code.replace(/"[^"]*"/g, '').replace(/\\./g, '').replace(/_./g, '').replace(/\[[^\]]*\]/g, '');
   return /[dy]/i.test(bare) || (/m/i.test(bare) && /h/i.test(bare));
 };
+const isPercentFormat = (code) => Boolean(code) && code.replace(/"[^"]*"/g, '').replace(/\\./g, '').includes('%');
+/** The most rows and columns an Excel sheet can have. */
+const MAX_ROWS = 1048576, MAX_COLUMNS = 16384;
 const runsText = (xml) => { let out = ''; for (const m of xml.replace(/<rPh\b[\s\S]*?<\/rPh>/g, '').matchAll(/<t\b[^>]*?(?:\/>|>([\s\S]*?)<\/t>)/g)) out += m[1] ? unescapeXml(m[1]) : ''; return out; };
 const columnIndex = (ref) => { let c = 0; for (let i = 0; i < ref.length; i++) { const k = ref.charCodeAt(i); if (k < 65 || k > 90) break; c = c * 26 + k - 64; } return c - 1; };
 AT.columnName = (i) => { let s = ''; for (i += 1; i > 0; i = Math.floor((i - 1) / 26)) s = String.fromCharCode(65 + (i - 1) % 26) + s; return s; };
@@ -1162,23 +1190,24 @@ AT.openWorkbook = async (bytes) => {
   let strings = [];
   const ss = parts.get('xl/sharedStrings.xml');
   if (ss) strings = Array.from(plainTags(await partText(ss), 'sst').matchAll(/<si\b[^>]*?(?:\/>|>([\s\S]*?)<\/si>)/g), (m) => (m[1] ? runsText(m[1]) : ''));
-  const dateStyles = new Set(), st = parts.get('xl/styles.xml');
+  const dateStyles = new Set(), percentStyles = new Set(), st = parts.get('xl/styles.xml');
   if (st) {
     const xml = plainTags(await partText(st), 'styleSheet'), custom = {};
     for (const m of xml.matchAll(/<numFmt\b([^>]*?)\/?>/g)) custom[attr(m[1], 'numFmtId')] = attr(m[1], 'formatCode');
     const xfs = /<cellXfs\b[^>]*>([\s\S]*?)<\/cellXfs>/.exec(xml);
     let i = 0;
-    if (xfs) for (const m of xfs[1].matchAll(/<xf\b([^>]*?)(?:\/>|>)/g)) { const id = Number(attr(m[1], 'numFmtId') || 0); if (custom[id] ? isDateFormat(custom[id]) : DATE_FORMATS.has(id)) dateStyles.add(String(i)); i++; }
+    if (xfs) for (const m of xfs[1].matchAll(/<xf\b([^>]*?)(?:\/>|>)/g)) { const id = Number(attr(m[1], 'numFmtId') || 0); if (custom[id] ? isDateFormat(custom[id]) : DATE_FORMATS.has(id)) dateStyles.add(String(i)); else if (custom[id] ? isPercentFormat(custom[id]) : id === 9 || id === 10) percentStyles.add(String(i)); i++; }
   }
 
   const readSheet = async (index = 0) => {
     const sheet = sheets[index], part = sheet && parts.get(sheet.path);
     if (!part) throw new Error('That sheet is missing from the file. Save a new copy from Excel and try again.');
-    const xml = plainTags(await partText(part), 'worksheet'), rows = [], notes = [];
+    const xml = plainTags(await partText(part), 'worksheet'), rows = [], notes = [], none = [];
     let hiddenRows = 0, uncalculated = 0, errors = 0, next = 0;
     const cellRe = /<c\b([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g;
     for (const rm of xml.matchAll(/<row\b([^>]*?)(?:\/>|>([\s\S]*?)<\/row>)/g)) {
       const r = /(?:^|\s)r="(\d+)"/.exec(rm[1]), at = r ? Number(r[1]) - 1 : next;
+      if (!(at < MAX_ROWS)) throw new Error(DAMAGED);
       next = at + 1;
       const row = [];
       if (rm[2]) {
@@ -1187,6 +1216,7 @@ AT.openWorkbook = async (bytes) => {
         for (const cm of rm[2].matchAll(cellRe)) {
           const ref = /(?:^|\s)r="([A-Z]+)/.exec(cm[1]), type = (/(?:^|\s)t="(\w+)"/.exec(cm[1]) || [])[1] || 'n', inner = cm[2] || '';
           if (ref) col = columnIndex(ref[1]);
+          if (col >= MAX_COLUMNS) throw new Error(DAMAGED);
           const v = (/<v\b[^>]*>([\s\S]*?)<\/v>/.exec(inner) || [])[1];
           let value = '';
           if (type === 'inlineStr') value = runsText(inner);
@@ -1198,17 +1228,20 @@ AT.openWorkbook = async (bytes) => {
           else if (type === 'd') value = unescapeXml(v);
           else {
             const num = Number(v), s = (/(?:^|\s)s="(\d+)"/.exec(cm[1]) || [])[1];
-            value = Number.isFinite(num) ? (s != null && dateStyles.has(s) ? AT.fromSerial(num, date1904) || num : num) : unescapeXml(v);
+            // 150% is stored as 1.5. Keep the sign, so it can't be taken for 1.5%.
+            value = !Number.isFinite(num) ? unescapeXml(v) : s == null ? num : dateStyles.has(s) ? AT.fromSerial(num, date1904) || num : percentStyles.has(s) ? `${AT.round(num * 100, 8)}%` : num;
           }
           while (row.length < col) row.push('');
           row[col++] = value;
         }
       }
-      while (rows.length < at) rows.push([]);
+      while (rows.length < at) rows.push(none);
       rows[at] = row;
     }
+    // A sheet can hold one stray cell far below its data, so blank rows share one list.
+    while (rows.length && rows[rows.length - 1].every((c) => c === '')) rows.pop();
     const width = rows.reduce((a, r) => Math.max(a, r.length), 0);
-    for (const r of rows) while (r.length < width) r.push('');
+    for (const r of [none, ...rows]) while (r.length < width) r.push('');
     if (hiddenRows) notes.push(`${AT.plural(hiddenRows, 'hidden row')} in this sheet ${hiddenRows === 1 ? 'is' : 'are'} included.`);
     if (uncalculated) notes.push(`${AT.plural(uncalculated, 'formula cell')} ${uncalculated === 1 ? 'has' : 'have'} no saved result, so the app reads ${uncalculated === 1 ? 'it' : 'them'} as blank. Open the file in Excel, save it and choose it again.`);
     if (errors) notes.push(`${AT.plural(errors, 'cell')} ${errors === 1 ? 'holds' : 'hold'} an Excel error such as #REF! or #N/A.`);
@@ -1287,6 +1320,7 @@ AT.readDocx = async (bytes) => {
   let tracked = 0;
   const walk = (xml, where) => {
     const stack = [];          // open tables: { rows, row, cell }
+    const outside = [];        // paragraphs that hold the text box being read
     let text = '', inText = false, skip = 0, para = false, field = 0, style = '';
     for (const m of xml.matchAll(/<(\/?)([\w:]+)([^>]*?)(\/?)>|([^<]+)/g)) {
       if (m[5] != null) { if (inText && !skip) text += unescapeXml(m[5]); continue; }
@@ -1304,10 +1338,11 @@ AT.readDocx = async (bytes) => {
         case 'noBreakHyphen': if (!skip) text += '-'; break;
         case 'pStyle': style = attr(m[3], 'val') || ''; break;
         case 'p':
-          if (!close && !empty) { para = true; text = ''; style = ''; break; }
+          if (!close && !empty) { if (para) outside.push({ text, style }); para = true; text = ''; style = ''; break; }
           if (top && top.cell) top.cell.text += (top.cell.text ? '\n' : '') + (empty ? '' : text);
           else if (!empty && text.trim()) blocks.push({ type: 'p', text: text.trim(), ...(where ? { where } : {}), ...(/heading|title/i.test(style) ? { heading: true } : {}) });
-          text = ''; para = false;
+          if (empty) break;
+          para = outside.length > 0; ({ text, style } = outside.pop() ?? { text: '', style: '' });
           break;
         case 'tbl':
           if (!close) stack.push({ rows: [], row: null, cell: null });
@@ -1368,23 +1403,40 @@ AT.readTextDocument = (text) => {
   return { blocks: blocks.map(({ tabs, ...b }) => (b.type === 'table' && !tabs ? { ...b, rows: lineUp(b.rows) } : b)), notes: [] };
 };
 
-/** Read a workbook as a document: each sheet is a heading and a table. */
+/** A heading above a column of figures: Note, 2026, 30 June 2026, 2025–26, $'000 or Total. */
+const COLUMN_HEAD = /^(?:notes?|actual|budget|total|variance|%|\(?\$?(?:.?000s?|m|million)?\)?|(?:(?:30 june|31 december|june|december)\s+)?(?:19|20)\d\d(?:\s*[–/-]\s*\d\d)?(?:\s+\$?.?(?:000|m))?)$/i;
+/** The start of a note, such as Note 9.4 Contingent assets. */
+const NOTE_HEAD = /^(?:note\s+\d|\d+(?:\.\d+)+\s+[A-Z])/;
+
+/**
+ * Read a workbook as a document. Each sheet starts with its name as a heading.
+ * One sheet can hold several tables, so after a blank row a new one starts
+ * where the next row is column headings such as Note, 2026 and 2025, or words
+ * with nothing in the first column.
+ */
 AT.workbookToDocument = async (bytes) => {
   const book = await AT.openWorkbook(bytes), blocks = [], notes = [];
   for (let i = 0; i < book.sheets.length; i++) {
     if (book.sheets[i].hidden) { notes.push(`The hidden sheet “${book.sheets[i].name}” was left out.`); continue; }
     const { rows, notes: n } = await book.readSheet(i);
     notes.push(...n.map((x) => `${book.sheets[i].name}: ${x}`));
-    const used = rows.filter((r) => r.some((c) => String(c).trim() !== ''));
-    if (!used.length) continue;
+    const words = (c) => Number.isNaN(AT.parseNumber(c)), lines = rows.map((r) => {
+      const cells = r.map((c) => String(c).trim()).filter(Boolean), known = (c) => COLUMN_HEAD.test(c);
+      return { r, cells, blank: !cells.length, text: cells.length === 1 && words(cells[0]) && !known(cells[0]), heads: cells.length > 0 && (cells.every(known) || (cells.length > 1 && !String(r[0]).trim() && cells.every((c) => known(c) || words(c)))) };
+    });
+    if (lines.every((l) => l.blank)) continue;
     blocks.push({ type: 'p', text: book.sheets[i].name, heading: true });
-    let table = null;
-    for (const r of used) {
-      const filled = r.filter((c) => String(c).trim() !== '');
-      const numbers = filled.filter((c) => typeof c === 'number' || (/\d/.test(c) && !Number.isNaN(AT.parseNumber(c)))).length;
+    /** Are the next cells, after any titles, column headings? */
+    const headsNext = (at) => { for (let k = at; k < Math.min(lines.length, at + 8); k++) if (!lines[k].blank && !lines[k].text) return lines[k].heads; return false; };
+    let table = null, gap = true;
+    for (const [k, l] of lines.entries()) {
+      if (l.blank) { gap = true; continue; }
+      if (table && gap && (l.heads || (l.text && (l.cells[0].length > 100 || NOTE_HEAD.test(l.cells[0]) || headsNext(k))))) table = null;
+      gap = false;
       // A line of text on its own before any figures is a heading, not a table row.
-      if (filled.length === 1 && !numbers && !table) { blocks.push({ type: 'p', text: String(filled[0]).trim() }); continue; }
+      if (l.text && !table) { blocks.push({ type: 'p', text: l.cells[0] }); gap = true; continue; }
       if (!table) { table = { type: 'table', rows: [] }; blocks.push(table); }
+      const { r } = l;
       table.rows.push(r.map((c) => (typeof c === 'number' ? String(AT.round(c, 6)) : String(c).trim())));
     }
   }
@@ -1395,7 +1447,8 @@ AT.workbookToDocument = async (bytes) => {
 
 /** Read a JSON list of records (or an object holding one) as a table. */
 AT.jsonToTable = (text) => {
-  let data = JSON.parse(text);
+  let data;
+  try { data = JSON.parse(text); } catch { throw new Error('This JSON file is damaged or cut short.'); }
   if (!Array.isArray(data) && data && typeof data === 'object') data = Object.values(data).find((v) => Array.isArray(v) && v.length && typeof v[0] === 'object');
   if (!Array.isArray(data) || !data.length || typeof data[0] !== 'object') throw new Error('This JSON file has no list of records in it.');
   const header = [...new Set(data.slice(0, 200).flatMap((r) => Object.keys(r ?? {})))];
@@ -1512,12 +1565,24 @@ AT.SIZES = {
 
 // ----------------------------------------------------- settings of a tool
 
-/** A tool's settings: the defaults, which can follow the engagement, with the user's changes on top. */
-AT.settingsOf = (tool, eng, changes = {}) => {
-  const out = {};
-  for (const s of tool.settings ?? []) out[s.id] = changes[s.id] !== undefined ? changes[s.id] : typeof s.value === 'function' ? s.value(eng) : s.value;
-  return out;
+const RANGES = { money: [0, 1e15], number: [0, 1e6], pct: [0, 10], seed: [0, 4294967295] };
+
+/** What is wrong with a value for a setting, in words, or '' when the tool can use it. */
+AT.settingProblem = (s, v) => {
+  if (s.check) return s.check(v);
+  if (!RANGES[s.type]) return '';
+  const lo = s.min ?? RANGES[s.type][0], hi = s.max ?? RANGES[s.type][1], show = (x) => (s.type === 'pct' ? AT.fmt.rate(x) : s.type === 'money' ? AT.fmt.money(x) : AT.fmt.number(x));
+  if (typeof v !== 'number' || !Number.isFinite(v)) return 'Enter a number.';
+  if (s.type === 'seed' && !Number.isInteger(v)) return 'Enter a whole number.';
+  if (v < lo || v > hi) return v < lo && s.max == null && s.type !== 'seed' ? `Enter ${show(lo)} or more.` : `Enter a number from ${show(lo)} to ${show(hi)}.`;
+  return '';
 };
+
+/** Can a tool use this change? A cleared box, or a value from a file that is out of range, can't be used. */
+AT.settingHolds = (s, v) => v !== undefined && (s.type === 'text' || s.type === 'lines' || (v !== null && v !== '')) && !AT.settingProblem(s, v);
+
+/** A tool's settings: the starting values, which can follow the engagement, with the user's changes on top. */
+AT.settingsOf = (tool, eng, changes = {}) => Object.fromEntries((tool.settings ?? []).map((s) => [s.id, AT.settingHolds(s, changes[s.id]) ? changes[s.id] : typeof s.value === 'function' ? s.value(eng) : s.value]));
 
 // --------------------------------------------------------------- columns
 
@@ -1588,7 +1653,7 @@ AT.readRecords = (input, source, options = {}) => {
     }
     if (c.type === 'pct') {
       const plain = body.map((r) => r[at]).filter((v) => !/%/.test(String(v))).map(AT.parseNumber).filter((v) => Number.isFinite(v) && v !== 0);
-      if (plain.some((v) => Math.abs(v) > 1)) { scale[c.id] = true; notes.push(`“${header[at]}” is read as percentages: 5.5 means 5.5%.`); }
+      if (plain.some((v) => Math.abs(v) > 1)) { scale[c.id] = true; notes.push(`“${header[at]}” is read as percentages: 5.5 means 5.5%.`); } else if (plain.length) notes.push(`“${header[at]}” is read as decimals: 0.055 means 5.5%.`);
     }
   }
   let blank = 0, total = null;
@@ -1602,12 +1667,12 @@ AT.readRecords = (input, source, options = {}) => {
       let out = null;
       if (c.type === 'money' || c.type === 'number' || c.type === 'pct') {
         out = AT.parseNumber(v);
-        if (Number.isNaN(out)) { bad.push({ line, column: c.name, value: String(v), why: 'is not a number' }); out = null; } else if (out != null && scale[c.id] && !/%/.test(String(v))) out = AT.round(out / 100, 12);
+        if (Number.isNaN(out)) { bad.push({ line, column: c.name, value: String(v), why: 'Not a number' }); out = null; } else if (out != null && scale[c.id] && !/%/.test(String(v))) out = AT.round(out / 100, 12);
       } else if (c.type === 'date' || c.type === 'datetime') {
         const known = (seenDates[c.id] ??= new Map());
         out = known.get(v);
         if (out === undefined) { out = AT.parseDate(v, order[c.id], c.type === 'datetime'); if (known.size < 50000) known.set(v, out); }
-        if (out === false) { bad.push({ line, column: c.name, value: String(v), why: 'is not a date' }); out = null; }
+        if (out === false) { bad.push({ line, column: c.name, value: String(v), why: 'Not a date' }); out = null; }
       } else if (c.type === 'id') out = AT.key(v);
       else if (c.type === 'yes') out = /^(?:y|yes|true|1|x)$/i.test(String(v ?? '').trim()) ? true : /^(?:n|no|false|0)$/i.test(String(v ?? '').trim()) ? false : null;
       else out = String(v ?? '').trim();
@@ -1622,7 +1687,7 @@ AT.readRecords = (input, source, options = {}) => {
       return;
     }
     problems.push(...bad);
-    for (const c of used) if (c.required && !c.blankOk && (rec[c.id] == null || rec[c.id] === '') && !bad.some((b) => b.column === c.name)) problems.push({ line, column: c.name, value: '', why: 'is blank' });
+    for (const c of used) if (c.required && !c.blankOk && (rec[c.id] == null || rec[c.id] === '') && !bad.some((b) => b.column === c.name)) problems.push({ line, column: c.name, value: '', why: 'Blank' });
     if (options.keepRaw) rec._raw = raw;
     records.push(rec);
   });
@@ -1673,7 +1738,7 @@ const resultBuilder = (tool, eng) => {
       r.exceptions.push({ key: n > 1 ? `${base}|${n}` : base, rule, ref: String(ref), detail, amount: value, size: AT.sizeOf(value, eng), area: tool.rules[rule].area ?? tool.area ?? '', ...more });
     },
     /** A table: columns are { id, name, type, dp }, rows are plain objects. */
-    table: (id, title, columns, rows, more = {}) => r.tables.push({ id, title, columns, rows, ...more }),
+    table: (id, title, columns, rows, more = {}) => r.tables.push({ id, title, columns: columns.map((c) => ({ type: 'text', ...c })), rows, ...more }),
     /** A bar chart: data is [{ label, value, note }]. */
     chart: (id, title, data, more = {}) => r.charts.push({ id, title, data, ...more }),
     note: (text) => r.notes.push(text),
@@ -1710,6 +1775,7 @@ AT.run = (tool, state, eng) => {
   const stop = tool.run(ctx, out);
   if (stop?.error) return { error: stop.error };
   const r = out.result;
+  for (const x of Object.values(r.rules)) if (x.state === 'skipped' && !x.reason) x.reason = 'The files have nothing for this test. If you expected some, check the matched columns';
   r.exceptions.sort((a, b) => AT.SIZES[a.size].rank - AT.SIZES[b.size].rank || Math.abs(b.amount ?? 0) - Math.abs(a.amount ?? 0));
   for (const [id, x] of Object.entries(r.rules)) if (x.more) r.notes.push(`“${tool.rules[id].name}” found ${AT.fmt.count(x.found)} items. The first ${AT.fmt.count(MAX_SHOWN)} are listed; the count and amount cover them all.`);
   r.sources = Object.fromEntries(Object.entries(sources).map(([id, s]) => [id, { notes: s.notes ?? [], problems: (s.problems ?? []).slice(0, 500), problemCount: s.problems?.length ?? 0, records: typeof s.records === 'number' ? s.records : null, total: s.total ?? null, ...(s.skipped ? { skipped: s.skipped } : {}) }]));
@@ -1902,6 +1968,8 @@ AT.tool({
     const label = (a) => (a.desc ? `${key(a)} · ${a.desc}` : key(a));
     const at = (a, input = 'register') => ({ at: [input, a._line] });
     const m = (x) => AT.fmt.money(x, 2);
+    const spelt = new Map();   // “BUILDINGS” and “Buildings” are one class
+    for (const a of reg) { const k = AT.norm(a.cls); if (!spelt.has(k)) spelt.set(k, a.cls); a.cls = spelt.get(k); }
     const classes = AT.group(reg, (a) => a.cls || 'No class');
     const fixedClasses = new Set(AT.list(set.noDep).map(AT.norm));
     const depreciates = (a) => !fixedClasses.has(AT.norm(a.cls));
@@ -2194,7 +2262,7 @@ AT.tool({
     { id: 'late', name: 'Months past planned completion', type: 'number', value: 3 },
     { id: 'over', name: 'Over budget by more than', type: 'pct', value: 0.1 },
     { id: 'tolerance', name: 'Tolerance per project', type: 'money', value: 10 },
-    { id: 'life', name: 'Useful life where none is given (years)', type: 'number', value: 40, help: 'Used only to estimate depreciation missed on finished projects.' },
+    { id: 'life', name: 'Useful life where none is given (years)', type: 'number', value: 40, min: 1, max: 200, help: 'Used only to estimate depreciation missed on finished projects.' },
     { id: 'finished', name: 'Status words that mean finished', type: 'text', value: 'Complete, Completed, Practical completion, In service, In use, Operational, Closed, Finalised' },
     { id: 'stopped', name: 'Status words that mean stopped', type: 'text', value: 'Cancelled, Abandoned, On hold, Deferred, Suspended, Not proceeding' },
     { id: 'expense', name: 'Words that suggest an operating cost', type: 'text', value: 'training, feasibility, repairs, repair, maintenance, relocation, travel, catering, advertising, subscription, cloud, SaaS, software as a service, licence fee, overhead, penalty, demolition' },
@@ -2241,7 +2309,7 @@ AT.tool({
         if (!AT.near(n0(p.spend), total, tol)) out.flag('spend', label(p), `The listing shows ${m(n0(p.spend))} spent this year. The transactions add to ${m(total)}.`, n0(p.spend) - total, at(p));
       }
       for (const [id, costs] of byProject) if (!ids.has(id)) out.flag('orphan', id, `${AT.plural(costs.length, 'transaction')} worth ${m(AT.sum(costs, (c) => c.amount))}, but the project isn’t in the listing.`, AT.sum(costs, (c) => c.amount), at(costs[0], 'costs'));
-      out.ran('cutoff', data.costs.length);
+      out.ran('cutoff', data.costs.filter((c) => c.date).length);
       for (const c of data.costs) if (c.date && (c.date < from || c.date > bal)) out.flag('cutoff', c.project, `${c.text ? AT.quote(c.text) : 'A transaction with no description'} is dated ${AT.fmt.date(c.date)}, outside ${AT.fmt.date(from)} to ${AT.fmt.date(bal)}.`, c.amount, at(c, 'costs'));
       out.ran('expense', data.costs.length);
       for (const [id, costs] of byProject) {
@@ -2282,7 +2350,7 @@ AT.tool({
     }
     out.ran('others', list.length);
     if (has('projects', 'spend') || has('costs')) out.ran('idle', list.length); else out.skip('idle', 'Needs spending or transactions');
-    if (has('projects', 'due')) out.ran('late', list.length); else out.skip('late', 'Needs planned completion dates');
+    if (has('projects', 'due')) out.ran('late', list.filter((p) => p.due).length); else out.skip('late', 'Needs planned completion dates');
     if (has('projects', 'budget')) out.ran('over', list.filter((p) => p.budget > 0).length); else out.skip('over', 'Needs approved budgets');
 
     out.metric('Projects tested', list.length);
@@ -2995,17 +3063,17 @@ AT.tool({
   ],
   settings: [
     { id: 'base', name: 'Materiality is based on', type: 'select', value: 'expense', options: [['expense', 'Total expenses'], ['revenue', 'Total revenue'], ['asset', 'Total assets']], help: 'ASA 320 suggests total cost or, for entities that hold public assets, assets.' },
-    { id: 'pct', name: 'Percentage of the base', type: 'pct', value: 0.01, help: 'A judgement. Record why you chose it.' },
-    { id: 'perf', name: 'Performance materiality', type: 'pct', value: 0.75, help: 'As a share of materiality.' },
-    { id: 'triv', name: 'Clearly trivial', type: 'pct', value: 0.05, help: 'As a share of materiality.' },
-    { id: 'amount', name: 'Movement to investigate ($)', type: 'money', value: (e) => e.performance ?? 100000, help: 'A line is listed when it passes both this and the percentage below.' },
+    { id: 'pct', name: 'Percentage of the base', type: 'pct', value: 0.01, max: 1, help: 'A judgement. Record why you chose it.' },
+    { id: 'perf', name: 'Performance materiality', type: 'pct', value: 0.75, max: 1, help: 'As a share of materiality.' },
+    { id: 'triv', name: 'Clearly trivial', type: 'pct', value: 0.05, max: 1, help: 'As a share of materiality.' },
+    { id: 'amount', name: 'Movement to investigate ($)', type: 'money', value: (e) => e.performance ?? 100000, help: 'A movement is listed when it passes both this and the percentage. For your own expectations, only this one counts.' },
     { id: 'move', name: 'Movement to investigate (%)', type: 'pct', value: 0.1 },
     { id: 'outlier', name: 'Outlier score', type: 'number', value: 3.5, help: 'Distance from the middle of the group. 3.5 is the usual cut-off for this test.' },
   ],
   rules: {
     move: { name: 'Large movement on last year', how: 'Lines that moved by both the dollar and percentage settings.', next: 'Form your own expectation first, then ask management and test the answer.' },
     budget: { name: 'Large difference from budget', how: 'Lines that differ from budget by both settings.', next: 'Agree the explanation to the budget papers or council minutes.' },
-    expect: { name: 'Differs from your expectation', how: 'This year is compared with the expectation you entered.', next: 'If this is a substantive test, ASA 520 needs the difference explained and supported.' },
+    expect: { name: 'Differs from your expectation', how: 'This year is compared with the expectation you entered, using the dollar setting only.', next: 'If this is a substantive test, ASA 520 needs the difference explained and supported.' },
     appeared: { name: 'New line', how: 'Nil last year and above the dollar setting this year.', next: 'Ask what is new, and whether it belongs in this account.' },
     gone: { name: 'Line dropped to nil', how: 'Above the dollar setting last year and nil this year.', next: 'Ask whether it stopped, moved or was missed.' },
     same: { name: 'Exactly the same as last year', how: 'Amounts above clearly trivial that didn’t change by a cent.', next: 'Check that this year’s entry was made.' },
@@ -3021,12 +3089,13 @@ AT.tool({
     const small = eng.trivial > 0 ? eng.trivial : set.amount / 10;
     const compare = (rule, field, words) => {
       if (!has('lines', field)) return;
-      out.ran(rule, list.length);
+      const own = rule === 'expect';
       for (const x of list) {
         const a = z(x.now), b = z(x[field]), diff = a - b;
-        if (rule === 'move' && (b === 0 || a === 0 || Math.sign(a) !== Math.sign(b))) continue;
-        if (rule === 'expect' && x.expect == null) continue;
-        if (Math.abs(diff) >= set.amount && (b === 0 || Math.abs(diff / b) >= set.move)) out.flag(rule, label(x), `${m(a)}, against ${m(b)} ${words}${b ? `, ${diff > 0 === a > 0 ? 'up' : 'down'} ${AT.fmt.pct(Math.abs(diff / b))}` : ''}.`, diff, at(x));
+        if (own ? x.expect == null : rule === 'move' && (b === 0 || a === 0 || Math.sign(a) !== Math.sign(b))) continue;
+        out.ran(rule, 1);
+        // ASA 520 has one acceptable difference from an expectation. A percentage would let a large one through on a large line.
+        if (Math.abs(diff) >= set.amount && (own || b === 0 || Math.abs(diff / b) >= set.move)) out.flag(rule, label(x), `${m(a)}, against ${m(b)} ${words}${b ? `, ${diff > 0 === a > 0 ? 'up' : 'down'} ${AT.fmt.pct(Math.abs(diff / b))}` : ''}.`, diff, at(x));
       }
     };
     compare('move', 'last', 'last year'); compare('budget', 'budget', 'in the budget'); compare('expect', 'expect', 'expected');
@@ -3063,7 +3132,7 @@ AT.tool({
     if (has('lines', 'type')) {
       const base = total(set.base), mat = AT.round(base * set.pct, 0), perf = AT.round(mat * set.perf, 0), triv = AT.round(mat * set.triv, 0), names = { expense: 'Total expenses', revenue: 'Total revenue', asset: 'Total assets' };
       if (base) {
-        out.metric('Materiality', mat, 'money', `${AT.fmt.pct(set.pct)} of ${names[set.base].toLowerCase()}`); out.metric('Performance materiality', perf, 'money', `${AT.fmt.pct(set.perf, 0)} of materiality`); out.metric('Clearly trivial', triv, 'money', `${AT.fmt.pct(set.triv, 0)} of materiality`);
+        out.metric('Materiality', mat, 'money', `${AT.fmt.rate(set.pct)} of ${names[set.base].toLowerCase()}`); out.metric('Performance materiality', perf, 'money', `${AT.fmt.rate(set.perf)} of materiality`); out.metric('Clearly trivial', triv, 'money', `${AT.fmt.rate(set.triv)} of materiality`);
         out.table('bases', 'What materiality would be on each base', [{ id: 'base', name: 'Base' }, { id: 'amount', name: 'Amount ($)', type: 'money' }, { id: 'half', name: 'At 0.5% ($)', type: 'money' }, { id: 'one', name: 'At 1% ($)', type: 'money' }, { id: 'two', name: 'At 2% ($)', type: 'money' }], Object.entries(names).map(([k, name]) => ({ base: name, amount: total(k), half: total(k) * 0.005, one: total(k) * 0.01, two: total(k) * 0.02 })), { sheet: 'Materiality bases' });
         out.action({ id: 'materiality', label: 'Use these amounts in the engagement', values: { materiality: mat, performance: perf, trivial: triv } });
       } else out.note(`No lines have a type that counts towards ${names[set.base].toLowerCase()}, so materiality wasn’t worked out.`);
@@ -3145,13 +3214,13 @@ AT.tool({
   settings: [
     { id: 'balance', name: 'Balance date', type: 'date', value: (e) => e.balance },
     { id: 'closed', name: 'Books closed on', type: 'date', value: (e) => (e.balance ? AT.addDays(e.balance, 14) : ''), help: 'Journals entered after this date are post-close.' },
-    { id: 'score', name: 'Criteria a journal must meet to be selected', type: 'number', value: 3 },
+    { id: 'score', name: 'Criteria a journal must meet to be selected', type: 'number', value: 3, min: 1, max: 10 },
     { id: 'minimum', name: 'Smallest journal to select', type: 'money', value: (e) => e.trivial ?? 0 },
-    { id: 'from', name: 'Office hours start', type: 'number', value: 7 },
-    { id: 'to', name: 'Office hours end', type: 'number', value: 19 },
+    { id: 'from', name: 'Office hours start', type: 'number', value: 7, max: 24 },
+    { id: 'to', name: 'Office hours end', type: 'number', value: 19, max: 24 },
     { id: 'holidays', name: 'Other public holidays', type: 'text', value: (e) => (e.balance?.slice(0, 4) === '2026' ? '26 Sep 2025' : ''), help: 'Victorian holidays with fixed rules are built in. Add the Friday before the AFL Grand Final and any local ones.' },
     { id: 'limit', name: 'Approval limit', type: 'money', value: 50000, help: 'Journals just under it are scored.' },
-    { id: 'near', name: 'Just under means within', type: 'pct', value: 0.05 },
+    { id: 'near', name: 'Just under means within', type: 'pct', value: 0.05, max: 1 },
     { id: 'round', name: 'Round amounts are multiples of', type: 'money', value: 10000 },
     { id: 'late', name: 'Backdated by more than (days)', type: 'number', value: 30 },
     { id: 'rare', name: 'Rare means used on this many journals or fewer', type: 'number', value: 2 },
@@ -3186,13 +3255,13 @@ AT.tool({
 
     if (has('balances')) {
       const moved = AT.group(lines, (l) => l.account), seen = new Set();
-      out.ran('complete', new Set([...moved.keys(), ...data.balances.map((b) => b.account)]).size);
+      out.ran('complete', data.balances.length + [...moved.keys()].filter((a) => !data.balances.some((b) => b.account === a)).length);
       for (const b of data.balances) {
         seen.add(b.account);
         const j = AT.sum(moved.get(b.account) ?? [], (l) => l.net), diff = AT.round(z(b.close) - z(b.open) - j);
         if (Math.abs(diff) > 0.011) out.flag('complete', b.name ? `${b.account} · ${b.name}` : b.account, `Opened at ${m(z(b.open))}. Journals add ${m(j)}. It should close at ${m(z(b.open) + j)}, not ${m(z(b.close))}.`, diff, { at: ['balances', b._line] });
       }
-      for (const [a, ls] of moved) if (!seen.has(a)) out.flag('complete', a, `${AT.plural(ls.length, 'journal line')} posted, but the account isn’t in the trial balance.`, AT.sum(ls, (l) => l.net), { at: ['journals', ls[0]._line] });
+      for (const [a, ls] of moved) if (!seen.has(a)) out.flag('complete', a || 'No account code', `${AT.plural(ls.length, 'journal line')} posted, but the account isn’t in the trial balance.`, AT.sum(ls, (l) => l.net), { at: ['journals', ls[0]._line] });
     } else out.skip('complete', 'Needs trial balance movements. Don’t rely on the other tests until the listing is proved complete');
 
     out.ran('balance', journals.length);
@@ -3232,7 +3301,8 @@ AT.tool({
     const holidays = new Map();
     for (const y of new Set(journals.flatMap((j) => [j.entered, j.posted]).filter(Boolean).map((d) => +d.slice(0, 4)))) for (const [d, name] of AT.vicHolidays(y)) holidays.set(d, name);
     for (const h of AT.list(set.holidays)) { const d = AT.parseDate(h); if (d) holidays.set(d, 'Other public holiday'); }
-    const users = AT.group(manual, (j) => j.user), accounts = AT.group([...new Set(lines.map((l) => `${l.account}\u0000${l.journal}`))], (k) => k.split('\u0000')[0]);
+    const users = AT.group(manual, (j) => j.user), accounts = new Map();
+    for (const l of lines) { const seen = accounts.get(l.account); if (seen) seen.add(l.journal); else accounts.set(l.account, new Set([l.journal])); }
     const hasTime = has('journals', 'entered') && lines.some((l) => l.entered && l.entered.length > 10);
     const criteria = [
       ['late', 'Entered after the books closed', (j) => j.entered && set.closed && j.entered.slice(0, 10) > set.closed],
@@ -3242,7 +3312,7 @@ AT.tool({
       ['limit', 'Just under the approval limit', (j) => set.limit > 0 && j.size < set.limit && j.size >= set.limit * (1 - set.near)],
       ['words', 'Description has a listed word', (j) => AT.findPhrases(j.text, words).length > 0],
       ['blank', 'No description', (j) => !j.text],
-      ['account', 'Rarely used account', (j) => j.ls.some((l) => accounts.get(l.account).length <= set.rare)],
+      ['account', 'Rarely used account', (j) => j.ls.some((l) => l.account && accounts.get(l.account).size <= set.rare)],
       ['user', 'Someone who rarely posts', (j) => j.manual && j.user && users.get(j.user).length <= set.rare],
       ['shift', 'Moves costs between programs', (j) => { const p = AT.group(j.ls.filter((l) => l.program), (l) => l.program); if (p.size < 2) return false; const a = new Set(j.ls.map((l) => l.account)); return a.size < j.ls.length && [...p.values()].some((x) => AT.sum(x, (l) => l.net) !== 0); }],
     ].filter(([id]) => ({ late: 'entered', backdated: 'entered', hours: 'entered', words: 'text', blank: 'text', user: 'user', shift: 'program' }[id] ? has('journals', { late: 'entered', backdated: 'entered', hours: 'entered', words: 'text', blank: 'text', user: 'user', shift: 'program' }[id]) : true));
@@ -3358,16 +3428,16 @@ AT.tool({
   ],
   settings: [
     { id: 'balance', name: 'Balance date', type: 'date', value: (e) => e.balance },
-    { id: 'divisor', name: 'Fortnights in a year', type: 'number', value: 26.0893, help: 'The divisor Victorian public sector payrolls use. Change it if the agreement uses another.' },
+    { id: 'divisor', name: 'Fortnights in a year', type: 'number', value: 26.0893, min: 1, max: 366, help: 'The divisor Victorian public sector payrolls use. Change it if the agreement uses another.' },
     { id: 'tolerance', name: 'Tolerance per pay', type: 'money', value: 1 },
-    { id: 'super', name: 'Super rate', type: 'pct', value: 0.12, help: '12% from 1 July 2025.' },
+    { id: 'super', name: 'Super rate', type: 'pct', value: 0.12, max: 1, help: '12% from 1 July 2025.' },
     { id: 'superOn', name: 'Super is worked out on', type: 'select', value: 'base', options: [['base', 'Base pay'], ['gross', 'Gross pay']] },
     { id: 'oncost', name: 'On-costs added to leave', type: 'pct', value: 0.15, help: 'Super, WorkCover and payroll tax if it applies.' },
-    { id: 'growth', name: 'Wage growth', type: 'pct', value: 0.0415, help: 'Use the rate the state or agency set for this balance date.' },
-    { id: 'discount', name: 'Discount rate', type: 'pct', value: 0.04844, help: 'Use the rate the state or agency set for this balance date.' },
-    { id: 'vest', name: 'Years until long service leave vests', type: 'number', value: 7 },
-    { id: 'taken', name: 'Average years until vested leave is taken', type: 'number', value: 4 },
-    { id: 'chance', name: 'Chance of staying until it vests', type: 'text', value: '20%, 30%, 40%, 55%, 70%, 80%, 90%', help: 'For people with 0, 1, 2, 3, 4, 5 and 6 full years of service. Replace with the agency’s own rates.' },
+    { id: 'growth', name: 'Wage growth', type: 'pct', value: 0.0415, min: -0.5, max: 1, help: 'Use the rate the state or agency set for this balance date.' },
+    { id: 'discount', name: 'Discount rate', type: 'pct', value: 0.04844, min: -0.5, max: 1, help: 'Use the rate the state or agency set for this balance date.' },
+    { id: 'vest', name: 'Years until long service leave vests', type: 'number', value: 7, max: 50 },
+    { id: 'taken', name: 'Average years until vested leave is taken', type: 'number', value: 4, max: 50 },
+    { id: 'chance', name: 'Chance of staying until it vests', type: 'text', value: '20%, 30%, 40%, 55%, 70%, 80%, 90%', check: (v) => (AT.list(v).length && AT.list(v).every((c) => AT.parseNumber(c) >= 0 && AT.parseNumber(c) <= 100) ? '' : 'Enter percentages with commas between them, such as 20%, 30%.'), help: 'For people with 0, 1, 2, 3, 4, 5 and 6 full years of service. Replace with the agency’s own rates.' },
     { id: 'leaveTolerance', name: 'Tolerance for leave, per person', type: 'money', value: 500 },
   ],
   rules: {
@@ -3429,7 +3499,8 @@ AT.tool({
     } else for (const r of ['rate', 'grade']) out.skip(r, 'Needs classifications and agreement pay rates');
 
     if (staff) {
-      out.ran('ghost', people.size); out.ran('left', pay.length); out.ran('early', pay.length);
+      const dated = pay.filter((p) => p.date && staff.has(p.person)).length;
+      out.ran('ghost', people.size); out.ran('left', dated); out.ran('early', dated);
       for (const [id, list] of people) {
         const s = staff.get(id);
         if (!s) { out.flag('ghost', id, `Paid ${AT.plural(list.length, 'time')}, from ${AT.fmt.date(list[0].date)} to ${AT.fmt.date(list[list.length - 1].date)}.`, AT.sum(list, (p) => p.gross ?? p.base), at(list[0])); continue; }
@@ -3446,7 +3517,7 @@ AT.tool({
       out.ran('super', people.size);
       for (const [id, list] of people) {
         const on = AT.sum(list, (p) => (set.superOn === 'gross' ? p.gross ?? p.base : p.base)), got = AT.sum(list, (p) => p.super), want = AT.round(on * set.super);
-        if (Math.abs(got - want) > Math.max(set.tolerance * list.length, 1)) out.flag('super', label(id), `Super of ${m(got)} is ${AT.fmt.pct(on ? got / on : 0, 2)} of ${set.superOn} pay. At ${AT.fmt.pct(set.super, 2)} it is ${m(want)}.`, got - want, at(list[0]));
+        if (Math.abs(got - want) > Math.max(set.tolerance * list.length, 1)) out.flag('super', label(id), `Super of ${m(got)} is ${AT.fmt.pct(on ? got / on : 0, 2)} of ${set.superOn} pay. At ${AT.fmt.rate(set.super)} it is ${m(want)}.`, got - want, at(list[0]));
       }
     } else out.skip('super', 'Needs super amounts');
     if (has('pay', 'bank')) {
@@ -3732,6 +3803,7 @@ AT.tool({
     const at = (r, input) => ({ at: [input, r._line] }), text = (v) => String(v ?? '').trim(), loose = (k) => k.replace(/^0+(?=\w)/, '');
     const oldBy = AT.group(data.old, (r) => r.key), newBy = AT.group(data.new, (r) => r.key), looseNew = new Map([...newBy.keys()].map((k) => [loose(k), k])), used = new Set(), tally = new Map();
     const note = (column, rule, amount) => { const k = `${column}|${rule}`, t = tally.get(k) ?? { column, rule, count: 0, amount: 0 }; t.count++; t.amount += Math.abs(amount ?? 0); tally.set(k, t); };
+    const compared = { number: 0, date: 0, text: 0, code: 0 };
     let soft = 0, fields = 0;
     out.ran('missing', oldBy.size); out.ran('repeat', newBy.size); out.ran('extra', newBy.size);
     const kinds = new Set(cols.map((c) => c.kind));
@@ -3744,7 +3816,7 @@ AT.tool({
       const a = olds[0], b = news[0];
       for (const c of cols) {
         const x = a._raw[c.i], y = b._raw[c.j], tx = text(x), ty = text(y);
-        fields++;
+        fields++; compared[c.kind]++;
         if (tx === ty) continue;
         const flag = (rule, detail, amount = null) => { out.flag(rule, `${key} · ${c.name}`, detail, amount, at(b, 'new')); note(c.name, rule, amount); };
         const nx = AT.parseNumber(x), ny = AT.parseNumber(y);
@@ -3759,7 +3831,7 @@ AT.tool({
         if (c.kind === 'text' && /^0\d+$/.test(tx) && ty === tx.replace(/^0+/, '')) { flag('zeros', `Was ${tx}, now ${ty}.`); continue; }
         if (Number.isFinite(nx) && Number.isFinite(ny)) {
           if (AT.near(nx, ny, set.tolerance - 0.005)) continue;
-          if (nx !== 0 && AT.near(nx, -ny, 0)) { flag('sign', `Was ${AT.fmt.number(nx)}, now ${AT.fmt.number(ny)}.`, ny - nx); continue; }
+          if (c.kind === 'number' && nx !== 0 && AT.near(nx, -ny, 0)) { flag('sign', `Was ${AT.fmt.number(nx)}, now ${AT.fmt.number(ny)}.`, ny - nx); continue; }
           if (c.kind === 'number') { const why = AT.explainDifference(ny, nx); flag('amount', `Was ${AT.fmt.number(nx)}, now ${AT.fmt.number(ny)}.${why ? ` ${why}` : ''}`, ny - nx); continue; }
         }
         if (AT.norm(tx) === AT.norm(ty)) { soft++; continue; }
@@ -3768,12 +3840,12 @@ AT.tool({
       }
     }
     for (const [k, news] of newBy) if (!used.has(k)) { out.flag('extra', k, `In the new system${news[0].amount != null ? ` with ${AT.fmt.money(news[0].amount, 2)}` : ''}, not in the old one.`, news[0].amount, at(news[0], 'new')); note('Whole record', 'extra', news[0].amount); }
-    const pairs = used.size;
-    if (kinds.has('number')) { out.ran('amount', pairs); out.ran('sign', pairs); } else for (const r of ['amount', 'sign']) out.skip(r, 'No column of amounts is in both files');
-    if (kinds.has('date')) out.ran('dates', pairs); else out.skip('dates', 'No date column is in both files');
-    if (kinds.has('text')) for (const r of ['cut', 'other']) out.ran(r, pairs); else for (const r of ['cut', 'other']) out.skip(r, 'No text column is in both files');
-    out.ran('zeros', pairs);
-    if (kinds.has('code')) out.ran('code', pairs); else out.skip('code', has('codes') ? `No column called “${set.mapped}” is in both files` : 'Needs a code mapping');
+    if (kinds.has('number')) { out.ran('amount', compared.number); out.ran('sign', compared.number); } else for (const r of ['amount', 'sign']) out.skip(r, 'No column of amounts is in both files');
+    if (kinds.has('date')) out.ran('dates', compared.date); else out.skip('dates', 'No date column is in both files');
+    if (kinds.has('text')) out.ran('cut', compared.text); else out.skip('cut', 'No text column is in both files');
+    if (kinds.has('text') || kinds.has('number')) out.ran('other', compared.text + compared.number); else out.skip('other', 'No other column is in both files');
+    out.ran('zeros', used.size + compared.text);
+    if (kinds.has('code')) out.ran('code', compared.code); else out.skip('code', has('codes') ? `No column called “${set.mapped}” is in both files` : 'Needs a code mapping');
     if (unpaired.length) out.note(`These columns are only in the old extract, so they weren’t compared: ${unpaired.join(', ')}.`);
     if (soft) out.note(`${AT.plural(soft, 'field')} differed only in capitals, spacing or punctuation. They aren’t listed.`);
 
@@ -3943,7 +4015,7 @@ AT.tool({
   ],
   settings: [
     { id: 'date', name: 'Valuation date', type: 'date', value: (e) => e.balance },
-    { id: 'discount', name: 'Discount rate', type: 'pct', value: 0.045, help: 'Used where the file has no rate of its own.' },
+    { id: 'discount', name: 'Discount rate', type: 'pct', value: 0.045, min: -0.5, max: 1, help: 'Used where the file has no rate of its own.' },
     { id: 'timing', name: 'When cash flows happen', type: 'select', value: 'end', options: [['end', 'End of each year'], ['mid', 'Middle of each year']], help: 'Only for files with years instead of dates.' },
     { id: 'tolerance', name: 'Tolerance per line', type: 'money', value: 10 },
     { id: 'gap', name: 'Assumption can differ from the published rate by', type: 'pct', value: 0.05 },
@@ -3977,7 +4049,7 @@ AT.tool({
         if (Math.abs(diff) <= set.tolerance) continue;
         const near = (v) => Math.abs(f.pv - v) <= Math.max(1, Math.abs(v) * 0.0002);
         const why = near(f.amount) ? ' It wasn’t discounted at all.' : near(value(f, 0, t - 0.5)) ? ' It matches a cash flow half a year earlier.' : near(value(f, 0, t + 0.5)) ? ' It matches a cash flow half a year later.' : near(value(f, 0, t - 1)) ? ' It was discounted for one year too few.' : near(value(f, 0, t + 1)) ? ' It was discounted for one year too many.' : '';
-        out.flag('pv', label, `The model shows ${m(f.pv)}. ${m(f.amount)} over ${AT.fmt.number(AT.round(t, 2))} years at ${AT.fmt.pct(f.rate ?? set.discount, 2)} is ${m(want)}.${why}`, diff, at(f, 'flows'));
+        out.flag('pv', label, `The model shows ${m(f.pv)}. ${m(f.amount)} over ${AT.fmt.number(AT.round(t, 2))} years at ${AT.fmt.rate(f.rate ?? set.discount)} is ${m(want)}.${why}`, diff, at(f, 'flows'));
       }
       if (undated) out.note(`${AT.plural(undated, 'cash flow')} had no date or year, so ${undated === 1 ? 'it was' : 'they were'} left out.`);
       if (!has('flows', 'pv')) out.skip('pv', 'Needs the present values from the model');
@@ -3994,8 +4066,8 @@ AT.tool({
       for (const d of data.debts) {
         const label = d.band ? `${d.group} · ${d.band}` : d.group, want = AT.round(z(d.balance) * z(d.rate));
         total += want;
-        if (d.allow != null && Math.abs(d.allow - want) > set.tolerance) out.flag('allow', label, `The model shows ${m(d.allow)}. ${m(z(d.balance))} × ${AT.fmt.pct(z(d.rate), 2)} is ${m(want)}.`, d.allow - want, at(d, 'debts'));
-        if (d.past != null && d.past > z(d.rate) + 0.00005 && z(d.balance) * (d.past - z(d.rate)) > set.tolerance) out.flag('past2', label, `The model uses ${AT.fmt.pct(z(d.rate), 2)}. Past losses were ${AT.fmt.pct(d.past, 2)}, worth ${m(d.balance * (d.past - z(d.rate)))} more.`, -d.balance * (d.past - z(d.rate)), at(d, 'debts'));
+        if (d.allow != null && Math.abs(d.allow - want) > set.tolerance) out.flag('allow', label, `The model shows ${m(d.allow)}. ${m(z(d.balance))} × ${AT.fmt.rate(z(d.rate))} is ${m(want)}.`, d.allow - want, at(d, 'debts'));
+        if (d.past != null && d.past > z(d.rate) + 0.00005 && z(d.balance) * (d.past - z(d.rate)) > set.tolerance) out.flag('past2', label, `The model uses ${AT.fmt.rate(z(d.rate))}. Past losses were ${AT.fmt.rate(d.past)}, worth ${m(d.balance * (d.past - z(d.rate)))} more.`, -d.balance * (d.past - z(d.rate)), at(d, 'debts'));
       }
       out.metric('Loss allowance, rebuilt', total, 'money', has('debts', 'allow') ? `Model shows ${AT.fmt.money(AT.sum(data.debts, (d) => d.allow))}` : '');
     } else for (const r of ['allow', 'past2']) out.skip(r, 'Needs debts by age');
@@ -4117,16 +4189,15 @@ AT.tool({
     } else for (const r of ['authority', 'type', 'limit', 'split']) out.skip(r, 'Needs the delegations list and approvers');
 
     if (has('payments', 'requester') && has('payments', 'approver')) { out.ran('self', list.length); for (const p of list) if (p.approver && p.approver === p.requester) out.flag('self', who(p), `${p.approver} requested and approved ${m(p.amount)}.`, p.amount, at(p)); } else out.skip('self', 'Needs requesters and approvers');
-    if (has('payments', 'approved')) { out.ran('late', list.length); for (const p of list) if (p.approved && p.paid && p.approved > p.paid) out.flag('late', who(p), `Paid ${AT.fmt.date(p.paid)}, approved ${AT.fmt.date(p.approved)}, ${AT.plural(AT.daysBetween(p.paid, p.approved), 'day')} later.`, p.amount, at(p)); } else out.skip('late', 'Needs approval dates');
+    if (has('payments', 'approved')) { const x = list.filter((p) => p.approved && p.paid); out.ran('late', x.length); for (const p of x) if (p.approved > p.paid) out.flag('late', who(p), `Paid ${AT.fmt.date(p.paid)}, approved ${AT.fmt.date(p.approved)}, ${AT.plural(AT.daysBetween(p.paid, p.approved), 'day')} later.`, p.amount, at(p)); } else out.skip('late', 'Needs approval dates');
     if (has('payments', 'ordered') && has('payments', 'invoiced')) { const x = list.filter((p) => p.ordered && p.invoiced); out.ran('order', x.length); for (const p of x) if (p.ordered > p.invoiced) out.flag('order', who(p), `Invoiced ${AT.fmt.date(p.invoiced)}, ordered ${AT.fmt.date(p.ordered)}.`, p.amount, at(p)); } else out.skip('order', 'Needs order and invoice dates');
     if (has('payments', 'order')) { const x = list.filter((p) => p.amount >= set.orderFrom); out.ran('noorder', x.length); for (const p of x) if (!p.order) out.flag('noorder', who(p), `${m(p.amount)} paid ${AT.fmt.date(p.paid)} without an order number.`, p.amount, at(p)); } else out.skip('noorder', 'Needs order numbers');
 
-    const supplier = (p) => p.supplier || AT.norm(p.name);
+    const supplier = (p) => p.supplier || AT.norm(p.name), day = (p) => p.invoiced || p.paid;
     if (limits.size) {
-      const groups = AT.group(list.filter((p) => limits.has(p) && p.amount < limits.get(p) && p.amount >= limits.get(p) * set.splitShare && supplier(p)), (p) => `${supplier(p)}|${p.approver}`);
+      const groups = AT.group(list.filter((p) => limits.has(p) && p.amount < limits.get(p) && p.amount >= limits.get(p) * set.splitShare && supplier(p) && day(p)), (p) => `${supplier(p)}|${p.approver}`);
       out.ran('split', groups.size);
       for (const g of groups.values()) {
-        const day = (p) => p.invoiced || p.paid;
         g.sort((a, b) => day(a).localeCompare(day(b)));
         for (let i = 0; i < g.length;) { let j = i; while (j + 1 < g.length && AT.daysBetween(day(g[i]), day(g[j + 1])) <= set.splitDays) j++; const run = g.slice(i, j + 1), total = AT.sum(run, (p) => p.amount); if (run.length > 1 && total > limits.get(run[0])) out.flag('split', run.map((p) => p.id).join(' and '), `${run.length} invoices from ${run[0].name || run[0].supplier} between ${AT.fmt.date(day(run[0]))} and ${AT.fmt.date(day(run[run.length - 1]))}, ${m(total)} in total. ${run[0].approver} can approve ${m(limits.get(run[0]))}.`, total, at(run[0])); i = j + 1; }
       }
@@ -4335,7 +4406,7 @@ AT.tool({
     dep: { name: 'Depreciation differs', how: 'The first asset value ÷ days in the term × days in the year.', next: 'Check that the lease term was used, not the asset’s useful life.' },
     current: { name: 'Current part differs', how: 'The part of the liability that will be paid off in the next 12 months, after interest.', next: 'Correct the split. It affects the liquidity ratio.' },
     ended: { name: 'Lease has ended but still has a balance', how: 'The end date is before the balance date.', next: 'Ask whether the lease was renewed or is month to month.' },
-    terms: { name: 'Terms missing or impossible', how: 'Every lease needs dates, a payment and a discount rate.', next: 'Get the signed lease.' },
+    terms: { name: 'Terms missing or impossible', how: 'Every lease needs dates, a payment and a discount rate that make sense.', next: 'Get the signed lease.' },
   },
   limits: ['It doesn’t handle leases that changed part-way through their term. Treat each version as its own line.', 'CPI and market reviews are left out until they take effect, as AASB 16 requires.', 'It can’t judge whether an extension is reasonably certain or the discount rate is fair.'],
   checklist: ['Terms were agreed to signed leases for a sample.', 'A search was done for leases missing from the register, such as rent paid each month.', 'Right-of-use assets were tested for impairment.'],
@@ -4349,6 +4420,7 @@ AT.tool({
       l.advance = /adv/i.test(l.timing ?? '') || !has('leases', 'timing'); l.lastDay = l.extend && l.certain ? l.extend : l.end;
       const gaps = [[!l.start, 'start date'], [!l.end, 'end date'], [!(l.payment > 0), 'payment'], [l.rate == null, 'discount rate']].filter((x) => x[0]).map((x) => x[1]);
       if (gaps.length || (l.end && l.start && l.end <= l.start)) { out.flag('terms', label, gaps.length ? `Missing ${gaps.join(' and ')}, so it can’t be recalculated.` : `It ends on ${AT.fmt.date(l.end)}, before it starts.`, l.liability, at); continue; }
+      if (Math.abs(l.rate) >= 1 || Math.abs(l.increase ?? 0) >= 1) { out.flag('terms', label, `The discount rate is ${AT.fmt.rate(l.rate)} and the yearly increase is ${AT.fmt.rate(l.increase ?? 0)}. One looks wrong, so it can’t be recalculated.`, l.liability, at); continue; }
       if (l.often && !PER_YEAR[AT.norm(l.often)]) { out.flag('terms', label, `The app doesn’t know the payment frequency ${AT.quote(l.often)}. Use monthly, quarterly, half-yearly or annually.`, l.liability, at); continue; }
       if (l.lastDay <= bal) { if (Math.abs(l.liability ?? 0) > set.tolerance || Math.abs(l.asset ?? 0) > set.tolerance) out.flag('ended', label, `It ended on ${AT.fmt.date(l.lastDay)}. The register still has a liability of ${m(l.liability ?? 0)} and an asset of ${m(l.asset ?? 0)}.`, Math.max(Math.abs(l.liability ?? 0), Math.abs(l.asset ?? 0)), at); if (l.lastDay < from) continue; }
       if (l.start > bal) { out.note(`${label} starts after the balance date, so it wasn’t tested. It may need to be disclosed as a commitment.`); continue; }
@@ -4362,7 +4434,7 @@ AT.tool({
         out.ran('liability', 1);
         if (off(l.liability, c.liability)) {
           const tries = [
-            [{ growth: 0 }, l.increase ? `It leaves out the fixed increase of ${AT.fmt.pct(l.increase)} a year.` : ''], [{ advance: !l.advance }, `It treats payments as made in ${l.advance ? 'arrears' : 'advance'}.`], [{ scale: 1.1 }, 'It includes GST in the payments.'], [{ scale: 1 / 1.1 }, 'It takes GST off payments that already exclude it.'],
+            [{ growth: 0 }, l.increase ? `It leaves out the fixed increase of ${AT.fmt.rate(l.increase)} a year.` : ''], [{ advance: !l.advance }, `It treats payments as made in ${l.advance ? 'arrears' : 'advance'}.`], [{ scale: 1.1 }, 'It includes GST in the payments.'], [{ scale: 1 / 1.1 }, 'It takes GST off payments that already exclude it.'],
             [{ nominal: !base.nominal }, base.nominal ? 'It uses the rate as an effective yearly rate.' : 'It divides the yearly rate evenly by the number of periods.'], [{ end: l.end }, l.lastDay !== l.end ? 'It leaves out the extension, although the register says it is reasonably certain.' : ''], [{ end: l.extend }, l.extend && l.lastDay === l.end ? 'It includes an extension that the register says isn’t reasonably certain.' : ''],
           ].filter((t) => t[1]);
           for (const [o, words] of tries) { const alt = AT.leaseAt(l, bal, { ...base, ...o }); if (Math.abs(alt.liability - l.liability) <= Math.max(20, alt.liability * 0.001)) { used = alt; cause = words; break; } }
@@ -4458,7 +4530,7 @@ AT.tool({
     const list = data.contracts, m = (v) => AT.fmt.money(v), z = (v) => v ?? 0, k = { same: 1, add: 1.1, less: 1 / 1.1 }[set.gst], bal = set.balance, soon = AT.addMonths(bal, 12), rows = [];
     const off = (a, b) => Math.abs(a - b) > Math.max(set.tolerance, Math.abs(b) * set.pct), label = (c) => (c.name ? `${c.id} · ${c.name}` : c.id), at = (c) => ({ at: ['contracts', c._line] });
     for (const r of ['calc', 'missing', 'over', 'twice']) out.ran(r, list.length);
-    if (has('contracts', 'end')) out.ran('ended', list.length); else out.skip('ended', 'Needs end dates');
+    if (has('contracts', 'end')) out.ran('ended', list.filter((c) => c.end).length); else out.skip('ended', 'Needs end dates');
     const banded = has('contracts', 'y1');
     if (banded) out.ran('bands', list.length); else out.skip('bands', 'Needs the time bands');
     const seen = new Set();
@@ -4512,7 +4584,7 @@ AT.tool({
 (function (AT) {
 // Tool 16. Monetary unit sampling, with an optional test of lawfulness on the
 // same items. The sample size, selection and limits follow the same method as
-// VAGO's Audit Sampling Studio. test/check_sampling.py compares them with SciPy.
+// VAGO's Audit Sampling Studio. test/check_python.py compares them with SciPy.
 
 /**
  * The smallest sample that keeps the upper limit at or below tolerable
@@ -4571,7 +4643,7 @@ AT.tool({
       { id: 'note', name: 'Note', type: 'text', also: ['comment', 'comments', 'evidence seen'] }] },
   ],
   settings: [
-    { id: 'confidence', name: 'Confidence', type: 'pct', value: 0.95, help: 'Lower it when other tests also support the balance.' },
+    { id: 'confidence', name: 'Confidence', type: 'pct', value: 0.95, min: 0.5, max: 0.999, help: 'Lower it when other tests also support the balance.' },
     { id: 'tolerable', name: 'Tolerable misstatement', type: 'money', value: (e) => e.performance },
     { id: 'expected', name: 'Expected misstatement', type: 'money', value: (e) => e.trivial, help: 'Use last year’s results. It starts at your clearly trivial amount. Zero gives the smallest sample, but one error may then fail it.' },
     { id: 'seed', name: 'Seed for the random start', type: 'seed', value: null, help: 'The same seed and file always give the same sample, so a reviewer can repeat it.' },
@@ -4587,9 +4659,8 @@ AT.tool({
   checklist: ['The population is complete and agrees to the ledger.', 'The unit tested, and what counts as an error, were decided before testing.', 'No selected item was replaced with another one.', 'Credits and nil items were tested another way, or are too small to matter.'],
 
   run({ data, set, entries, has }, out) {
-    const m = (v) => AT.fmt.money(v), m2 = (v) => AT.fmt.money(v, 2), pct = AT.fmt.pct(set.confidence, set.confidence * 100 % 1 ? 1 : 0);
+    const m = (v) => AT.fmt.money(v), m2 = (v) => AT.fmt.money(v, 2), pct = AT.fmt.rate(set.confidence);
     if (!(set.tolerable > 0)) return { error: 'Set tolerable misstatement first. It starts at the engagement’s performance materiality.' };
-    if (!(set.confidence >= 0.5 && set.confidence < 1)) return { error: 'Set confidence between 50% and 99.9%.' };
     if (!(set.expected >= 0 && set.expected < set.tolerable)) return { error: 'Expected misstatement must be zero or more, and less than tolerable misstatement.' };
     if (set.seed == null) return { error: 'Choose a seed for the random start.' };
     const seen = new Map(), items = data.items.map((r) => { const n = (seen.get(r.item) ?? 0) + 1; seen.set(r.item, n); return { ...r, key: n > 1 ? `${r.item}|${n}` : r.item }; });
@@ -4690,7 +4761,7 @@ AT.tool({
   ],
   settings: [
     { id: 'tolerance', name: 'Tolerance per property', type: 'money', value: 1 },
-    { id: 'cap', name: 'Rate cap', type: 'pct', value: (e) => RATE_CAPS[+e.balance.slice(0, 4)] ?? 0.03, help: 'Victorian caps: 2.75% for 2024–25, 3.00% for 2025–26 and 2.75% for 2026–27. Change it if the council has a higher cap approved.' },
+    { id: 'cap', name: 'Rate cap', type: 'pct', value: (e) => RATE_CAPS[+e.balance.slice(0, 4)] ?? 0.03, max: 1, help: 'Victorian caps: 2.75% for 2024–25, 3.00% for 2025–26 and 2.75% for 2026–27. Change it if the council has a higher cap approved.' },
     { id: 'base', name: 'Last year’s average rate', type: 'money', value: null, help: 'The base average rate reported to the Essential Services Commission. Leave it blank to skip the rate cap check.' },
   ],
   rules: {
@@ -4735,7 +4806,7 @@ AT.tool({
       for (const b of list) if (!roll.has(b.number) && seen.get(b.number) === b._line) out.flag('extra', label(b), `Billed ${m(z(b.billed))} on a value of ${AT.fmt.money(b.value)}. The valuation roll doesn’t have it.`, b.billed, at(b));
     } else for (const r of ['value', 'missing', 'extra']) out.skip(r, 'Needs the valuation roll');
     const average = rated ? gross / rated : 0;
-    if (set.base > 0 && rated) { out.ran('cap', rated); const rise = average / set.base - 1; if (AT.round(rise, 4) > set.cap + 1e-9) out.flag('cap', 'Average rate', `The average rate rose ${AT.fmt.pct(rise, 2)}, from ${m(set.base)} to ${m(average)}. At the cap of ${AT.fmt.pct(set.cap, 2)}, rates would be ${AT.fmt.money(AT.round((average - set.base * (1 + set.cap)) * rated))} lower.`, (average - set.base * (1 + set.cap)) * rated); } else out.skip('cap', 'Needs last year’s average rate in the settings');
+    if (set.base > 0 && rated) { out.ran('cap', rated); const rise = average / set.base - 1; if (AT.round(rise, 4) > set.cap + 1e-9) out.flag('cap', 'Average rate', `The average rate rose ${AT.fmt.pct(rise, 2)}, from ${m(set.base)} to ${m(average)}. At the cap of ${AT.fmt.rate(set.cap)}, rates would be ${AT.fmt.money(AT.round((average - set.base * (1 + set.cap)) * rated))} lower.`, (average - set.base * (1 + set.cap)) * rated); } else out.skip('cap', 'Needs last year’s average rate in the settings');
 
     const rows = [...by.values()].map((g) => ({ ...g, diff: AT.round(g.billed - g.want) })).sort((a, b) => b.billed - a.billed), sum = (k) => AT.sum(rows, (r) => r[k]);
     out.metric('Properties tested', seen.size); out.metric('Billed', AT.sum(list, (b) => b.billed), 'money'); out.metric('Recalculated', sum('want'), 'money');
@@ -4925,16 +4996,16 @@ AT.tool({
 
   run({ data, set, has }, out) {
     const m = (v) => AT.fmt.money(v, 2), z = (v) => v ?? 0, reg = data.register, pay = data.payments, by = new Map(reg.map((g) => [g.id, g])), of = AT.group(pay, (p) => p.id), bal = set.balance, from = AT.yearStart(bal), label = (g) => (g.name ? `${g.id} · ${g.name}` : g.id), tag = (p) => [p.ref || p.id || AT.fmt.date(p.date), p.name].filter(Boolean).join(' · '), at = (x, i) => ({ at: [i, x._line] });
-    out.ran('noagreement', pay.length); out.ran('above', reg.length); out.ran('twice', pay.length); out.ran('year', pay.length);
+    out.ran('noagreement', pay.length); out.ran('above', reg.length); out.ran('twice', pay.length); out.ran('year', pay.filter((p) => p.date).length);
     for (const p of pay) if (!p.id || !by.has(p.id)) out.flag('noagreement', tag(p), `${m(z(p.amount))} paid ${AT.fmt.date(p.date)}. ${p.id ? `Agreement ${p.id} isn’t in the register.` : 'It has no agreement number.'}`, p.amount, at(p, 'payments'));
     const total = (g) => AT.sum(of.get(g.id) ?? [], (p) => p.amount);
     for (const g of reg) if (total(g) - z(g.value) > set.tolerance) out.flag('above', label(g), `Paid ${m(total(g))}. The approved amount is ${m(z(g.value))}.`, total(g) - z(g.value), at(g, 'register'));
-    if (has('register', 'signed')) { const x = pay.filter((p) => by.get(p.id)?.signed); out.ran('early', x.length); for (const p of x) { const g = by.get(p.id); if (p.date && p.date < g.signed) out.flag('early', tag(p), `${m(z(p.amount))} paid ${AT.fmt.date(p.date)}. Agreement ${g.id} was signed ${AT.fmt.date(g.signed)}, ${AT.plural(AT.daysBetween(p.date, g.signed), 'day')} later.`, p.amount, at(p, 'payments')); } } else out.skip('early', 'Needs the date each agreement was signed');
+    if (has('register', 'signed')) { const x = pay.filter((p) => p.date && by.get(p.id)?.signed); out.ran('early', x.length); for (const p of x) { const g = by.get(p.id); if (p.date < g.signed) out.flag('early', tag(p), `${m(z(p.amount))} paid ${AT.fmt.date(p.date)}. Agreement ${g.id} was signed ${AT.fmt.date(g.signed)}, ${AT.plural(AT.daysBetween(p.date, g.signed), 'day')} later.`, p.amount, at(p, 'payments')); } } else out.skip('early', 'Needs the date each agreement was signed');
     if (has('register', 'due')) {
       const open = reg.filter((g) => g.due && AT.daysBetween(g.due, bal) > set.late && !(g.received && g.received <= bal));
       out.ran('acquit', reg.filter((g) => g.due && g.due <= bal).length);
       for (const g of open) out.flag('acquit', label(g), `Due ${AT.fmt.date(g.due)}, ${AT.plural(AT.daysBetween(g.due, bal), 'day')} before the balance date. ${g.received ? `Received ${AT.fmt.date(g.received)}.` : 'Not received.'}`, g.value, at(g, 'register'));
-      if (has('register', 'name')) { const late = AT.group(reg.filter((g) => g.due), (g) => AT.norm(g.name)); out.ran('overdue', pay.length); for (const p of pay) { const mine = by.get(p.id), who = AT.norm(mine?.name || p.name), g = (late.get(who) ?? []).find((x) => x.id !== p.id && p.date && AT.daysBetween(x.due, p.date) > set.late && !(x.received && x.received <= p.date)); if (g) out.flag('overdue', tag(p), `${m(z(p.amount))} paid ${AT.fmt.date(p.date)}. The acquittal for ${g.id} was due ${AT.fmt.date(g.due)}.`, p.amount, at(p, 'payments')); } } else out.skip('overdue', 'Needs recipients in the register');
+      if (has('register', 'name')) { const late = AT.group(reg.filter((g) => g.due), (g) => AT.norm(g.name)); out.ran('overdue', pay.filter((p) => p.date).length); for (const p of pay) { const mine = by.get(p.id), who = AT.norm(mine?.name || p.name), g = (late.get(who) ?? []).find((x) => x.id !== p.id && p.date && AT.daysBetween(x.due, p.date) > set.late && !(x.received && x.received <= p.date)); if (g) out.flag('overdue', tag(p), `${m(z(p.amount))} paid ${AT.fmt.date(p.date)}. The acquittal for ${g.id} was due ${AT.fmt.date(g.due)}.`, p.amount, at(p, 'payments')); } } else out.skip('overdue', 'Needs recipients in the register');
     } else for (const r of ['acquit', 'overdue']) out.skip(r, 'Needs acquittal due dates');
     if (has('register', 'paid')) { out.ran('paid', reg.length); for (const g of reg) if (Math.abs(z(g.paid) - total(g)) > set.tolerance) out.flag('paid', label(g), `The register shows ${m(z(g.paid))}. Payments add to ${m(total(g))}.`, z(g.paid) - total(g), at(g, 'register')); } else out.skip('paid', 'Needs the amount paid in the register');
     const seen = new Map();
@@ -5015,23 +5086,26 @@ AT.tool({
     const names = AT.lines(set.names), list = data.speeches.filter((s) => s.date), topics = AT.lines(set.topics).map((l) => { const i = l.indexOf(':'); return i < 0 ? { name: l, words: [l] } : { name: l.slice(0, i).trim(), words: AT.list(l.slice(i + 1)) }; });
     if (!names.length) return { error: 'Add at least one name to look for in the settings.' };
     const from = AT.yearStart(set.balance), start = AT.addDays(set.balance, 1), end = set.signoff, dates = list.map((s) => s.date).sort(), first = dates[0], last = dates[dates.length - 1], hits = [], tally = topics.map((t) => ({ label: t.name, value: 0 }));
-    out.ran('after', list.filter((s) => s.date >= start && s.date <= end).length); out.ran('other', list.filter((s) => s.date >= start && s.date <= end).length); out.ran('during', list.filter((s) => s.date >= from && s.date < start).length); out.ran('cover', list.length);
+    // A speech with no date could be from after year end, so it is searched as if it was.
+    const undated = data.speeches.length - list.length, later = list.filter((s) => s.date >= start && s.date <= end).length + undated;
+    if (undated) out.note(`${AT.plural(undated, 'speech', 'speeches')} ${undated === 1 ? 'has' : 'have'} no date the app can read. ${undated === 1 ? 'It was' : 'They were'} searched as if made after the balance date.`);
+    out.ran('after', later); out.ran('other', later); out.ran('during', list.filter((s) => s.date >= from && s.date < start).length); out.ran('cover', list.length);
     if (last && end && last < end) out.flag('cover', 'End of the file', `The latest speech is from ${AT.fmt.date(last)}. The audit report date is ${AT.fmt.date(end)}, ${AT.plural(AT.daysBetween(last, end), 'day')} later.`, null);
     if (first && first > start) out.flag('cover', 'Start of the file', `The earliest speech is from ${AT.fmt.date(first)}. The period starts on ${AT.fmt.date(start)}.`, null);
-    for (const s of list) {
-      if (s.date < from || s.date > end) continue;
+    for (const s of data.speeches) {
+      if (s.date && (s.date < from || s.date > end)) continue;
       const whole = `${s.title ?? ''} ${s.text}`, found = AT.findPhrases(whole, names);
       if (!found.length) continue;
-      const inText = AT.findPhrases(s.text, names), on = topics.map((t, i) => ({ t, i, found: AT.findPhrases(whole, t.words) })).filter((x) => x.found.length), marks = [...new Set([...names, ...on.flatMap((x) => x.found.map((f) => f.phrase))])], late = s.date >= start;
+      const inText = AT.findPhrases(s.text, names), on = topics.map((t, i) => ({ t, i, found: AT.findPhrases(whole, t.words) })).filter((x) => x.found.length), marks = [...new Set([...names, ...on.flatMap((x) => x.found.map((f) => f.phrase))])], late = !s.date || s.date >= start;
       on.forEach((x) => { if (late) tally[x.i].value++; });
-      const near = inText[0]?.index ?? 0, clip = s.text.slice(Math.max(0, near - 90), near + 200), ref = [AT.fmt.date(s.date), s.speaker || s.title || s.id].filter(Boolean).join(' · ');
+      const near = inText[0]?.index ?? 0, clip = s.text.slice(Math.max(0, near - 90), near + 200), ref = [s.date ? AT.fmt.date(s.date) : 'No date', s.speaker || s.title || s.id].filter(Boolean).join(' · ');
       hits.push({ date: s.date, house: s.house, title: s.title, speaker: s.speaker, topics: on.map((x) => x.t.name).join(', ') || 'None', link: s.link });
       const more = { at: ['speeches', s._line], passage: s.text, marks, link: /^https?:\/\//i.test(s.link ?? '') ? s.link : undefined, kind: 'event' };
       if (late || on.length) out.flag(late ? (on.length ? 'after' : 'other') : 'during', ref, `${s.title ? `${AT.quote(s.title, 90)}. ` : ''}${on.length ? `Topics: ${on.map((x) => AT.midSentence(x.t.name)).join(', ')}. ` : ''}${AT.quote(clip, 260)}`, null, more);
     }
-    out.metric('Speeches searched', list.length, 'count', first ? `${AT.fmt.date(first)} to ${AT.fmt.date(last)}` : ''); out.metric('Name the agency', hits.length); out.metric('After the balance date', hits.filter((h) => h.date >= start).length);
+    out.metric('Speeches searched', data.speeches.length, 'count', first ? `${AT.fmt.date(first)} to ${AT.fmt.date(last)}` : ''); out.metric('Name the agency', hits.length); out.metric('After the balance date', hits.filter((h) => !h.date || h.date >= start).length);
     out.chart('topics', 'Speeches after the balance date, by topic', tally, { kind: 'count', ordered: true });
-    out.table('hits', 'Every speech that names the agency', [{ id: 'date', name: 'Date', type: 'date' }, ...(has('speeches', 'house') ? [{ id: 'house', name: 'House' }] : []), { id: 'title', name: 'Debate' }, { id: 'speaker', name: 'Speaker' }, { id: 'topics', name: 'Topics' }], hits.sort((a, b) => b.date.localeCompare(a.date)), { sheet: 'Speeches', empty: 'No speech in the file names the agency.' });
+    out.table('hits', 'Every speech that names the agency', [{ id: 'date', name: 'Date', type: 'date' }, ...(has('speeches', 'house') ? [{ id: 'house', name: 'House' }] : []), { id: 'title', name: 'Debate' }, { id: 'speaker', name: 'Speaker' }, { id: 'topics', name: 'Topics' }], hits.sort((a, b) => (b.date ?? '9').localeCompare(a.date ?? '9')), { sheet: 'Speeches', empty: 'No speech in the file names the agency.' });
   },
 
   sample() {
@@ -5156,7 +5230,7 @@ const settingText = (s, v) => {
   if (s.type === 'select') return s.options.find(([id]) => id === v)?.[1] ?? String(v);
   if (s.type === 'yes') return v ? 'Yes' : 'No';
   if (s.type === 'money') return AT.fmt.money(v, v % 1 ? 2 : 0);
-  if (s.type === 'pct') return AT.fmt.pct(v, AT.round(v * 100, 4) % 1 ? 2 : 0);
+  if (s.type === 'pct') return AT.fmt.rate(v);
   if (s.type === 'date') return AT.fmt.date(v);
   if (s.type === 'number') return AT.fmt.number(v);
   return AT.lines(v).join('; ');
@@ -5165,7 +5239,7 @@ const settingText = (s, v) => {
 /** The settings a tool ran with: { name, value, start, changed }. */
 AT.settingRows = (tool, eng, changes) => {
   const now = AT.settingsOf(tool, eng, changes), start = AT.settingsOf(tool, eng);
-  return (tool.settings ?? []).map((s) => ({ id: s.id, name: s.name, value: settingText(s, now[s.id]), start: settingText(s, start[s.id]), changed: changes[s.id] !== undefined && settingText(s, now[s.id]) !== settingText(s, start[s.id]) }));
+  return (tool.settings ?? []).map((s) => ({ id: s.id, name: s.name, value: settingText(s, now[s.id]), start: settingText(s, start[s.id]), changed: AT.settingHolds(s, changes[s.id]) && settingText(s, now[s.id]) !== settingText(s, start[s.id]) }));
 };
 
 /** The workpaper as plain sections of text, lists and tables. */
@@ -5181,7 +5255,7 @@ AT.paperSections = (tool, st, eng) => {
     }) });
   out.push({ id: 'settings', title: 'Settings used', columns: [{ name: 'Setting' }, { name: 'Value' }, { name: 'Starting value' }], rows: AT.settingRows(tool, eng, st.settings).map((s) => [s.name, s.value, s.changed ? s.start : 'Not changed']) });
   out.push({ id: 'tests', title: 'Tests', columns: [{ name: 'Test' }, { name: 'How it works', under: true }, { name: 'Tested', type: 'count' }, { name: 'Found', type: 'count' }, { name: 'Amount ($)', type: 'money' }, { name: 'Result' }],
-    rows: Object.entries(tool.rules).map(([id, rule]) => { const x = r.rules[id]; return [rule.name, rule.how, x.state === 'skipped' ? null : x.tested, x.state === 'skipped' ? null : x.found, x.amount || null, x.state === 'skipped' ? `Not run. ${x.reason || 'Not needed for this data'}.`.replace(/\.\.$/, '.') : AT.RULE_STATES[x.state]]; }) });
+    rows: Object.entries(tool.rules).map(([id, rule]) => { const x = r.rules[id]; return [rule.name, rule.how, x.state === 'skipped' ? null : x.tested, x.state === 'skipped' ? null : x.found, x.amount || null, x.state === 'skipped' ? `Not run. ${x.reason}.` : AT.RULE_STATES[x.state]]; }) });
   out.push({ id: 'figures', title: 'Key figures', columns: [{ name: 'Figure' }, { name: 'Value' }, { name: 'Note' }], rows: r.metrics.map((m) => [m.label, AT.show(m.value, m.kind), m.note || '—']) });
   if (r.notes.length) out.push({ id: 'notes', title: 'Notes from the checks', items: r.notes });
   const by = (status) => r.exceptions.filter((x) => AT.responseOf(st, x).status === status), errors = by('error').map((x) => AT.responseOf(st, x));
@@ -5313,7 +5387,7 @@ const cleanResult = (tool, v) => {
       ...(Array.isArray(x.at) && tool.inputs.some((i) => i.id === x.at[0]) && num(x.at[1]) != null ? { at: [x.at[0], x.at[1]] } : {}), ...(typeof x.kind === 'string' ? { kind: x.kind.slice(0, 40) } : {}), ...(typeof x.passage === 'string' ? { passage: x.passage.slice(0, 32000), marks: texts(x.marks) } : {}), ...(/^https?:\/\//i.test(x.link) ? { link: x.link.slice(0, 2000) } : {}),
     })),
     tables: arr(r.tables, 20).map(obj).map((t) => { const columns = cleanColumns(t.columns), entry = arr(t.entry, 10).map(obj).filter((e) => typeof e.id === 'string').map((e) => ({ id: e.id, name: str(e.name, 200), type: oneOf(e.type, ['money', 'choice', 'text'], 'text'), ...(e.type === 'choice' ? { options: arr(e.options, 20).filter(Array.isArray).map((o) => [str(o[0], 100), str(o[1], 200)]) } : {}) })), all = [...columns, ...entry]; return { id: str(t.id, 60), title: str(t.title, 200), columns, rows: arr(t.rows).map((x) => cleanRow(all, x)), ...(t.sheet ? { sheet: str(t.sheet, 60) } : {}), ...(t.empty ? { empty: str(t.empty, 400) } : {}), ...(t.total ? { total: cleanRow(columns, t.total) } : {}), ...(entry.length ? { entry } : {}) }; }),
-    charts: arr(r.charts, 10).map(obj).map((c) => ({ id: str(c.id, 60), title: str(c.title, 200), kind: oneOf(c.kind, ['money', 'count', 'pct', 'number'], 'count'), ordered: c.ordered === true, data: arr(c.data, 200).map(obj).map((d) => ({ label: str(d.label, 200), value: num(d.value) ?? 0, ...(d.note ? { note: str(d.note, 400) } : {}) })) })),
+    charts: arr(r.charts, 10).map(obj).map((c) => ({ id: str(c.id, 60), title: str(c.title, 200), kind: oneOf(c.kind, ['money', 'count', 'pct', 'number'], 'count'), ...(c.ordered === true ? { ordered: true } : {}), data: arr(c.data, 200).map(obj).map((d) => ({ label: str(d.label, 200), value: num(d.value) ?? 0, ...(d.note ? { note: str(d.note, 400) } : {}) })) })),
     notes: texts(r.notes),
     actions: arr(r.actions, 5).map(obj).filter((a) => a.id === 'materiality').map((a) => ({ id: 'materiality', label: str(a.label, 200), values: { materiality: num(obj(a.values).materiality), performance: num(obj(a.values).performance), trivial: num(obj(a.values).trivial) } })),
     sources: Object.fromEntries(tool.inputs.filter((i) => obj(r.sources)[i.id]).map((i) => { const s = obj(r.sources[i.id]); return [i.id, { notes: texts(s.notes), problems: arr(s.problems, 500).map(obj).map((p) => ({ line: num(p.line), column: str(p.column, 200), value: str(p.value, 400), why: str(p.why, 200) })), problemCount: num(s.problemCount) ?? 0, records: num(s.records), total: num(s.total), ...(s.skipped ? { skipped: str(s.skipped, 400) } : {}) }]; })),
@@ -5453,16 +5527,45 @@ AT.service = () => {
   };
 };
 
+/** What to tell the user about an error. The app's own messages are plain errors; anything else is a fault in the app. */
+AT.sayError = (e) => (e?.constructor === Error ? e.message : `The app couldn’t finish that. Check the file and settings, then try again. (${e?.message || 'No details'})`);
+
 /** The worker's side: answer each call with a value or a message to show. */
 AT.serveWorker = (scope) => {
   const service = AT.service();
   scope.onmessage = async ({ data: { n, name, args } }) => {
-    try { scope.postMessage({ n, value: await service[name](args) }); } catch (e) { scope.postMessage({ n, error: e?.message ?? 'Something went wrong.' }); }
+    try { scope.postMessage({ n, value: await service[name](args) }); } catch (e) { scope.postMessage({ n, error: AT.sayError(e) }); }
   };
 };
 })(AT);
 </script>
 <script>
+/*
+The icons in icons.json are from Fluent System Icons, by Microsoft.
+https://github.com/microsoft/fluentui-system-icons
+
+MIT License
+
+Copyright (c) 2020 Microsoft Corporation
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+*/
 (function (AT) {
 AT.ICONS = {
  "Add": "M10 2.5c.28 0 .5.22.5.5v6.5H17a.5.5 0 0 1 0 1h-6.5V17a.5.5 0 0 1-1 0v-6.5H3a.5.5 0 0 1 0-1h6.5V3c0-.28.22-.5.5-.5",
@@ -5583,17 +5686,18 @@ const WRONG = { money: 'Enter an amount, such as 1,500,000.', number: 'Enter a n
 /**
  * A text box that holds one kind of value. onsave gets the value when the user
  * leaves the box or presses Enter. Something that can't be read stays in the
- * box with a message, and the last good value is kept. A date that is being
+ * box with a message, and the last good value is kept. check gives the message
+ * for a value that can be read but isn't allowed. A date that is being
  * typed waits as well, because browsers report "0002" while 2026 is typed.
  */
-ui.input = ({ id, type = 'text', value, onsave, label, help, ...rest }) => {
+ui.input = ({ id, type = 'text', value, onsave, label, help, check, ...rest }) => {
   const error = h('div', { class: 'vf-field__msg vf-field__msg--error', id: `${id}-error`, hidden: true });
   let keys = false;
   const save = () => {
     if (!box.dataset.draft) return;
     delete box.dataset.draft;
-    const v = READ[type](box.value), bad = Number.isNaN(v) || box.validity.badInput;
-    box.setAttribute('aria-invalid', bad); error.hidden = !bad; error.textContent = bad ? WRONG[type] : '';
+    const v = READ[type](box.value), wrong = Number.isNaN(v) || box.validity.badInput ? WRONG[type] : v == null || v === '' ? '' : check?.(v) ?? '', bad = Boolean(wrong);
+    box.setAttribute('aria-invalid', bad); error.hidden = !bad; error.textContent = wrong;
     if (!bad) { box.value = SHOWN[type](v); onsave(v); }
   };
   const box = h('input', {
@@ -5829,7 +5933,7 @@ AT.call = (name, args = {}) => new Promise((done, fail) => {
 /** Show what the app is doing while a promise runs. Problems become a message. */
 AT.work = async (label, promise) => {
   view.busy = label; AT.refresh();
-  try { return await promise; } catch (e) { ui.toast(e?.message ?? 'Something went wrong.', 'error'); return null; } finally { if (view.busy === label) view.busy = ''; AT.refresh(); }
+  try { return await promise; } catch (e) { ui.toast(AT.sayError(e), 'error'); return null; } finally { if (view.busy === label) view.busy = ''; AT.refresh(); }
 };
 
 // --------------------------------------------------------- changing things
@@ -5893,7 +5997,7 @@ AT.saveEntry = (id, key, field, value) => {
 
 AT.setSetting = (id, name, value) => {
   const st = AT.toolState(id), s = AT.getTool(id).settings.find((x) => x.id === name);
-  if (value === undefined) delete st.settings[name]; else st.settings[name] = value;
+  if (AT.settingHolds(s, value)) st.settings[name] = value; else delete st.settings[name];
   AT.log(id, `Changed “${s.name}” to ${AT.settingRows(AT.getTool(id), app.eng, st.settings).find((x) => x.id === name).value}.`);
   AT.changed(id, { rerun: true });
 };
@@ -6371,10 +6475,10 @@ const setupTab = (tool, st) => {
     if (s.type === 'select') return ui.pick({ id, value: v, options: s.options, disabled: locked, onsave: save });
     if (s.type === 'yes') return ui.choices({ id, label: s.name, value: v ? 'yes' : 'no', options: [['yes', 'Yes'], ['no', 'No']], disabled: locked, onsave: (x) => save(x === 'yes') });
     if (s.type === 'lines') return ui.area({ id, rows: Math.min(8, Math.max(3, AT.lines(v).length + 1)), value: v, disabled: locked, onsave: () => {}, onleave: () => save(document.getElementById(id).value) });
-    if (s.type === 'seed') return h('div', { class: 'at-row' }, ui.input({ id, type: 'number', value: v, disabled: locked, onsave: save }), !locked && ui.button('Pick a new one', { id: `${id}-new`, onclick: async () => { if (!st.result || await ui.confirm({ title: 'Pick a new sample?', text: 'This changes which items are selected. Results you’ve typed for items that drop out are kept but not used.', yes: 'Pick a new sample' })) save(AT.newSeed()); } }));
-    return ui.input({ id, type: s.type === 'text' ? 'text' : s.type, value: v, disabled: locked, help: s.help, onsave: save });
+    if (s.type === 'seed') return h('div', { class: 'at-row' }, ui.input({ id, type: 'number', value: v, disabled: locked, check: (x) => AT.settingProblem(s, x), onsave: save }), !locked && ui.button('Pick a new one', { id: `${id}-new`, onclick: async () => { if (!st.result || await ui.confirm({ title: 'Pick a new sample?', text: 'This changes which items are selected. Results you’ve typed for items that drop out are kept but not used.', yes: 'Pick a new sample' })) save(AT.newSeed()); } }));
+    return ui.input({ id, type: s.type, value: v, disabled: locked, help: s.help, check: (x) => AT.settingProblem(s, x), onsave: save });
   };
-  return h('div', { class: 'at-columns' }, ui.card('Settings', { id: 'settings', sub: 'Changes apply the next time you run the checks. Each one is recorded in the workpaper.' }, h('div', { class: 'at-form' }, tool.settings.map((s) => {
+  return h('div', { class: 'at-columns' }, ui.card('Settings', { id: 'settings', sub: 'Changes apply the next time you run the checks. Each one is recorded in the workpaper. Clear a box to put its starting value back.' }, h('div', { class: 'at-form' }, tool.settings.map((s) => {
     const id = `set-${tool.id}-${s.id}`, row = rows.find((r) => r.id === s.id);
     return h('div', { class: `vf-field${s.type === 'lines' || (s.type === 'text' && String(now[s.id] ?? '').length > 40) ? ' at-wide' : ''}` }, h('label', { class: 'vf-field__label', for: id }, s.name), control(s, id, (v) => AT.setSetting(tool.id, s.id, v)), s.help && h('div', { class: 'vf-field__msg', id: `${id}-help` }, s.help),
       row.changed && s.type !== 'seed' && h('div', { class: 'vf-field__msg' }, h('span', { class: 'at-changed' }, `Changed from ${row.start}`), !locked && ui.linkButton('Put it back', () => AT.setSetting(tool.id, s.id, undefined), { id: `${id}-back` })));

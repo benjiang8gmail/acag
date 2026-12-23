@@ -47,7 +47,7 @@ AT.tool({
     const list = data.contracts, m = (v) => AT.fmt.money(v), z = (v) => v ?? 0, k = { same: 1, add: 1.1, less: 1 / 1.1 }[set.gst], bal = set.balance, soon = AT.addMonths(bal, 12), rows = [];
     const off = (a, b) => Math.abs(a - b) > Math.max(set.tolerance, Math.abs(b) * set.pct), label = (c) => (c.name ? `${c.id} · ${c.name}` : c.id), at = (c) => ({ at: ['contracts', c._line] });
     for (const r of ['calc', 'missing', 'over', 'twice']) out.ran(r, list.length);
-    if (has('contracts', 'end')) out.ran('ended', list.length); else out.skip('ended', 'Needs end dates');
+    if (has('contracts', 'end')) out.ran('ended', list.filter((c) => c.end).length); else out.skip('ended', 'Needs end dates');
     const banded = has('contracts', 'y1');
     if (banded) out.ran('bands', list.length); else out.skip('bands', 'Needs the time bands');
     const seen = new Set();

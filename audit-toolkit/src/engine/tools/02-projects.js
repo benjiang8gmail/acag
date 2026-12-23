@@ -44,7 +44,7 @@ AT.tool({
     { id: 'late', name: 'Months past planned completion', type: 'number', value: 3 },
     { id: 'over', name: 'Over budget by more than', type: 'pct', value: 0.1 },
     { id: 'tolerance', name: 'Tolerance per project', type: 'money', value: 10 },
-    { id: 'life', name: 'Useful life where none is given (years)', type: 'number', value: 40, help: 'Used only to estimate depreciation missed on finished projects.' },
+    { id: 'life', name: 'Useful life where none is given (years)', type: 'number', value: 40, min: 1, max: 200, help: 'Used only to estimate depreciation missed on finished projects.' },
     { id: 'finished', name: 'Status words that mean finished', type: 'text', value: 'Complete, Completed, Practical completion, In service, In use, Operational, Closed, Finalised' },
     { id: 'stopped', name: 'Status words that mean stopped', type: 'text', value: 'Cancelled, Abandoned, On hold, Deferred, Suspended, Not proceeding' },
     { id: 'expense', name: 'Words that suggest an operating cost', type: 'text', value: 'training, feasibility, repairs, repair, maintenance, relocation, travel, catering, advertising, subscription, cloud, SaaS, software as a service, licence fee, overhead, penalty, demolition' },
@@ -91,7 +91,7 @@ AT.tool({
         if (!AT.near(n0(p.spend), total, tol)) out.flag('spend', label(p), `The listing shows ${m(n0(p.spend))} spent this year. The transactions add to ${m(total)}.`, n0(p.spend) - total, at(p));
       }
       for (const [id, costs] of byProject) if (!ids.has(id)) out.flag('orphan', id, `${AT.plural(costs.length, 'transaction')} worth ${m(AT.sum(costs, (c) => c.amount))}, but the project isn’t in the listing.`, AT.sum(costs, (c) => c.amount), at(costs[0], 'costs'));
-      out.ran('cutoff', data.costs.length);
+      out.ran('cutoff', data.costs.filter((c) => c.date).length);
       for (const c of data.costs) if (c.date && (c.date < from || c.date > bal)) out.flag('cutoff', c.project, `${c.text ? AT.quote(c.text) : 'A transaction with no description'} is dated ${AT.fmt.date(c.date)}, outside ${AT.fmt.date(from)} to ${AT.fmt.date(bal)}.`, c.amount, at(c, 'costs'));
       out.ran('expense', data.costs.length);
       for (const [id, costs] of byProject) {
@@ -132,7 +132,7 @@ AT.tool({
     }
     out.ran('others', list.length);
     if (has('projects', 'spend') || has('costs')) out.ran('idle', list.length); else out.skip('idle', 'Needs spending or transactions');
-    if (has('projects', 'due')) out.ran('late', list.length); else out.skip('late', 'Needs planned completion dates');
+    if (has('projects', 'due')) out.ran('late', list.filter((p) => p.due).length); else out.skip('late', 'Needs planned completion dates');
     if (has('projects', 'budget')) out.ran('over', list.filter((p) => p.budget > 0).length); else out.skip('over', 'Needs approved budgets');
 
     out.metric('Projects tested', list.length);

@@ -80,8 +80,11 @@ AT.crc32 = (bytes) => {
   return (crc ^ 0xffffffff) >>> 0;
 };
 
+const DAMAGED = 'This file is damaged. Open it in Office, save a new copy and try again.', TOO_BIG = 'This file is too large for the app to unpack. Save the sheet as CSV and choose that instead.';
+
 /** The parts of a ZIP file: Map of name to { method, data }. */
-AT.unzip = (input) => {
+AT.unzip = (input) => { try { return partsOf(input); } catch (e) { throw e instanceof RangeError ? new Error(DAMAGED) : e; } };
+const partsOf = (input) => {
   const u8 = input instanceof Uint8Array ? input : new Uint8Array(input);
   if (u8[0] === 0xd0 && u8[1] === 0xcf) throw new Error('This is an older Office file (.xls or .doc) or a password-protected one. Open it in Office, save an unprotected .xlsx or .docx copy, and choose that.');
   const view = new DataView(u8.buffer, u8.byteOffset, u8.byteLength);
@@ -90,12 +93,12 @@ AT.unzip = (input) => {
   if (end < 0) throw new Error('This isn’t an Excel or Word file the app can read. Try saving it again as .xlsx, .docx or .csv.');
   const count = view.getUint16(end + 10, true), parts = new Map();
   let p = view.getUint32(end + 16, true);
-  if (count === 0xffff || p === 0xffffffff) throw new Error('This file is too large for the app to unpack. Save the sheet as CSV and choose that instead.');
+  if (count === 0xffff || p === 0xffffffff) throw new Error(TOO_BIG);
   for (let k = 0; k < count; k++) {
-    if (view.getUint32(p, true) !== 0x02014b50) throw new Error('This file is damaged. Open it in Office, save a new copy and try again.');
+    if (view.getUint32(p, true) !== 0x02014b50) throw new Error(DAMAGED);
     const flags = view.getUint16(p + 8, true), nameLen = view.getUint16(p + 28, true);
     const local = view.getUint32(p + 42, true), name = fromUtf8.decode(u8.subarray(p + 46, p + 46 + nameLen));
-    if (view.getUint32(local, true) !== 0x04034b50) throw new Error('This file is damaged. Open it in Office, save a new copy and try again.');
+    if (view.getUint32(local, true) !== 0x04034b50) throw new Error(DAMAGED);
     const start = local + 30 + view.getUint16(local + 26, true) + view.getUint16(local + 28, true);
     parts.set(name.replace(/^\//, ''), { method: view.getUint16(p + 10, true), locked: (flags & 1) === 1, data: u8.subarray(start, start + view.getUint32(p + 20, true)) });
     p += 46 + nameLen + view.getUint16(p + 30, true) + view.getUint16(p + 32, true);
@@ -105,10 +108,29 @@ AT.unzip = (input) => {
 
 const throughStream = async (bytes, stream) => new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(stream)).arrayBuffer());
 
+/** Unpack one part, stopping if it grows past what the app can hold. A small file can be built to unpack to many gigabytes. */
+AT.MAX_PART = 400e6;
+const unpack = async (bytes) => {
+  const reader = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader(), chunks = [];
+  let size = 0;
+  for (;;) {
+    let step;
+    try { step = await reader.read(); } catch { throw new Error(DAMAGED); }
+    if (step.done) break;
+    size += step.value.length;
+    if (size > AT.MAX_PART) { reader.cancel().catch(() => {}); throw new Error(TOO_BIG); }
+    chunks.push(step.value);
+  }
+  const out = new Uint8Array(size);
+  let at = 0;
+  for (const c of chunks) { out.set(c, at); at += c.length; }
+  return out;
+};
+
 const partText = async (part) => {
   if (part.locked) throw new Error('This file is password-protected. Save an unprotected copy and try again.');
   if (part.method !== 0 && part.method !== 8) throw new Error('This file is compressed in a way the app can’t read. Save a new copy from Office and try again.');
-  return fromUtf8.decode(part.method === 0 ? part.data : await throughStream(part.data, new DecompressionStream('deflate-raw')));
+  return fromUtf8.decode(part.method === 0 ? part.data : await unpack(part.data));
 };
 
 /** Build a ZIP file from [{ name, data }]. */
@@ -160,6 +182,9 @@ const isDateFormat = (code) => {
   const bare = code.replace(/"[^"]*"/g, '').replace(/\\./g, '').replace(/_./g, '').replace(/\[[^\]]*\]/g, '');
   return /[dy]/i.test(bare) || (/m/i.test(bare) && /h/i.test(bare));
 };
+const isPercentFormat = (code) => Boolean(code) && code.replace(/"[^"]*"/g, '').replace(/\\./g, '').includes('%');
+/** The most rows and columns an Excel sheet can have. */
+const MAX_ROWS = 1048576, MAX_COLUMNS = 16384;
 const runsText = (xml) => { let out = ''; for (const m of xml.replace(/<rPh\b[\s\S]*?<\/rPh>/g, '').matchAll(/<t\b[^>]*?(?:\/>|>([\s\S]*?)<\/t>)/g)) out += m[1] ? unescapeXml(m[1]) : ''; return out; };
 const columnIndex = (ref) => { let c = 0; for (let i = 0; i < ref.length; i++) { const k = ref.charCodeAt(i); if (k < 65 || k > 90) break; c = c * 26 + k - 64; } return c - 1; };
 AT.columnName = (i) => { let s = ''; for (i += 1; i > 0; i = Math.floor((i - 1) / 26)) s = String.fromCharCode(65 + (i - 1) % 26) + s; return s; };
@@ -180,23 +205,24 @@ AT.openWorkbook = async (bytes) => {
   let strings = [];
   const ss = parts.get('xl/sharedStrings.xml');
   if (ss) strings = Array.from(plainTags(await partText(ss), 'sst').matchAll(/<si\b[^>]*?(?:\/>|>([\s\S]*?)<\/si>)/g), (m) => (m[1] ? runsText(m[1]) : ''));
-  const dateStyles = new Set(), st = parts.get('xl/styles.xml');
+  const dateStyles = new Set(), percentStyles = new Set(), st = parts.get('xl/styles.xml');
   if (st) {
     const xml = plainTags(await partText(st), 'styleSheet'), custom = {};
     for (const m of xml.matchAll(/<numFmt\b([^>]*?)\/?>/g)) custom[attr(m[1], 'numFmtId')] = attr(m[1], 'formatCode');
     const xfs = /<cellXfs\b[^>]*>([\s\S]*?)<\/cellXfs>/.exec(xml);
     let i = 0;
-    if (xfs) for (const m of xfs[1].matchAll(/<xf\b([^>]*?)(?:\/>|>)/g)) { const id = Number(attr(m[1], 'numFmtId') || 0); if (custom[id] ? isDateFormat(custom[id]) : DATE_FORMATS.has(id)) dateStyles.add(String(i)); i++; }
+    if (xfs) for (const m of xfs[1].matchAll(/<xf\b([^>]*?)(?:\/>|>)/g)) { const id = Number(attr(m[1], 'numFmtId') || 0); if (custom[id] ? isDateFormat(custom[id]) : DATE_FORMATS.has(id)) dateStyles.add(String(i)); else if (custom[id] ? isPercentFormat(custom[id]) : id === 9 || id === 10) percentStyles.add(String(i)); i++; }
   }
 
   const readSheet = async (index = 0) => {
     const sheet = sheets[index], part = sheet && parts.get(sheet.path);
     if (!part) throw new Error('That sheet is missing from the file. Save a new copy from Excel and try again.');
-    const xml = plainTags(await partText(part), 'worksheet'), rows = [], notes = [];
+    const xml = plainTags(await partText(part), 'worksheet'), rows = [], notes = [], none = [];
     let hiddenRows = 0, uncalculated = 0, errors = 0, next = 0;
     const cellRe = /<c\b([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g;
     for (const rm of xml.matchAll(/<row\b([^>]*?)(?:\/>|>([\s\S]*?)<\/row>)/g)) {
       const r = /(?:^|\s)r="(\d+)"/.exec(rm[1]), at = r ? Number(r[1]) - 1 : next;
+      if (!(at < MAX_ROWS)) throw new Error(DAMAGED);
       next = at + 1;
       const row = [];
       if (rm[2]) {
@@ -205,6 +231,7 @@ AT.openWorkbook = async (bytes) => {
         for (const cm of rm[2].matchAll(cellRe)) {
           const ref = /(?:^|\s)r="([A-Z]+)/.exec(cm[1]), type = (/(?:^|\s)t="(\w+)"/.exec(cm[1]) || [])[1] || 'n', inner = cm[2] || '';
           if (ref) col = columnIndex(ref[1]);
+          if (col >= MAX_COLUMNS) throw new Error(DAMAGED);
           const v = (/<v\b[^>]*>([\s\S]*?)<\/v>/.exec(inner) || [])[1];
           let value = '';
           if (type === 'inlineStr') value = runsText(inner);
@@ -216,17 +243,20 @@ AT.openWorkbook = async (bytes) => {
           else if (type === 'd') value = unescapeXml(v);
           else {
             const num = Number(v), s = (/(?:^|\s)s="(\d+)"/.exec(cm[1]) || [])[1];
-            value = Number.isFinite(num) ? (s != null && dateStyles.has(s) ? AT.fromSerial(num, date1904) || num : num) : unescapeXml(v);
+            // 150% is stored as 1.5. Keep the sign, so it can't be taken for 1.5%.
+            value = !Number.isFinite(num) ? unescapeXml(v) : s == null ? num : dateStyles.has(s) ? AT.fromSerial(num, date1904) || num : percentStyles.has(s) ? `${AT.round(num * 100, 8)}%` : num;
           }
           while (row.length < col) row.push('');
           row[col++] = value;
         }
       }
-      while (rows.length < at) rows.push([]);
+      while (rows.length < at) rows.push(none);
       rows[at] = row;
     }
+    // A sheet can hold one stray cell far below its data, so blank rows share one list.
+    while (rows.length && rows[rows.length - 1].every((c) => c === '')) rows.pop();
     const width = rows.reduce((a, r) => Math.max(a, r.length), 0);
-    for (const r of rows) while (r.length < width) r.push('');
+    for (const r of [none, ...rows]) while (r.length < width) r.push('');
     if (hiddenRows) notes.push(`${AT.plural(hiddenRows, 'hidden row')} in this sheet ${hiddenRows === 1 ? 'is' : 'are'} included.`);
     if (uncalculated) notes.push(`${AT.plural(uncalculated, 'formula cell')} ${uncalculated === 1 ? 'has' : 'have'} no saved result, so the app reads ${uncalculated === 1 ? 'it' : 'them'} as blank. Open the file in Excel, save it and choose it again.`);
     if (errors) notes.push(`${AT.plural(errors, 'cell')} ${errors === 1 ? 'holds' : 'hold'} an Excel error such as #REF! or #N/A.`);
@@ -305,6 +335,7 @@ AT.readDocx = async (bytes) => {
   let tracked = 0;
   const walk = (xml, where) => {
     const stack = [];          // open tables: { rows, row, cell }
+    const outside = [];        // paragraphs that hold the text box being read
     let text = '', inText = false, skip = 0, para = false, field = 0, style = '';
     for (const m of xml.matchAll(/<(\/?)([\w:]+)([^>]*?)(\/?)>|([^<]+)/g)) {
       if (m[5] != null) { if (inText && !skip) text += unescapeXml(m[5]); continue; }
@@ -322,10 +353,11 @@ AT.readDocx = async (bytes) => {
         case 'noBreakHyphen': if (!skip) text += '-'; break;
         case 'pStyle': style = attr(m[3], 'val') || ''; break;
         case 'p':
-          if (!close && !empty) { para = true; text = ''; style = ''; break; }
+          if (!close && !empty) { if (para) outside.push({ text, style }); para = true; text = ''; style = ''; break; }
           if (top && top.cell) top.cell.text += (top.cell.text ? '\n' : '') + (empty ? '' : text);
           else if (!empty && text.trim()) blocks.push({ type: 'p', text: text.trim(), ...(where ? { where } : {}), ...(/heading|title/i.test(style) ? { heading: true } : {}) });
-          text = ''; para = false;
+          if (empty) break;
+          para = outside.length > 0; ({ text, style } = outside.pop() ?? { text: '', style: '' });
           break;
         case 'tbl':
           if (!close) stack.push({ rows: [], row: null, cell: null });
@@ -386,23 +418,40 @@ AT.readTextDocument = (text) => {
   return { blocks: blocks.map(({ tabs, ...b }) => (b.type === 'table' && !tabs ? { ...b, rows: lineUp(b.rows) } : b)), notes: [] };
 };
 
-/** Read a workbook as a document: each sheet is a heading and a table. */
+/** A heading above a column of figures: Note, 2026, 30 June 2026, 2025–26, $'000 or Total. */
+const COLUMN_HEAD = /^(?:notes?|actual|budget|total|variance|%|\(?\$?(?:.?000s?|m|million)?\)?|(?:(?:30 june|31 december|june|december)\s+)?(?:19|20)\d\d(?:\s*[–/-]\s*\d\d)?(?:\s+\$?.?(?:000|m))?)$/i;
+/** The start of a note, such as Note 9.4 Contingent assets. */
+const NOTE_HEAD = /^(?:note\s+\d|\d+(?:\.\d+)+\s+[A-Z])/;
+
+/**
+ * Read a workbook as a document. Each sheet starts with its name as a heading.
+ * One sheet can hold several tables, so after a blank row a new one starts
+ * where the next row is column headings such as Note, 2026 and 2025, or words
+ * with nothing in the first column.
+ */
 AT.workbookToDocument = async (bytes) => {
   const book = await AT.openWorkbook(bytes), blocks = [], notes = [];
   for (let i = 0; i < book.sheets.length; i++) {
     if (book.sheets[i].hidden) { notes.push(`The hidden sheet “${book.sheets[i].name}” was left out.`); continue; }
     const { rows, notes: n } = await book.readSheet(i);
     notes.push(...n.map((x) => `${book.sheets[i].name}: ${x}`));
-    const used = rows.filter((r) => r.some((c) => String(c).trim() !== ''));
-    if (!used.length) continue;
+    const words = (c) => Number.isNaN(AT.parseNumber(c)), lines = rows.map((r) => {
+      const cells = r.map((c) => String(c).trim()).filter(Boolean), known = (c) => COLUMN_HEAD.test(c);
+      return { r, cells, blank: !cells.length, text: cells.length === 1 && words(cells[0]) && !known(cells[0]), heads: cells.length > 0 && (cells.every(known) || (cells.length > 1 && !String(r[0]).trim() && cells.every((c) => known(c) || words(c)))) };
+    });
+    if (lines.every((l) => l.blank)) continue;
     blocks.push({ type: 'p', text: book.sheets[i].name, heading: true });
-    let table = null;
-    for (const r of used) {
-      const filled = r.filter((c) => String(c).trim() !== '');
-      const numbers = filled.filter((c) => typeof c === 'number' || (/\d/.test(c) && !Number.isNaN(AT.parseNumber(c)))).length;
+    /** Are the next cells, after any titles, column headings? */
+    const headsNext = (at) => { for (let k = at; k < Math.min(lines.length, at + 8); k++) if (!lines[k].blank && !lines[k].text) return lines[k].heads; return false; };
+    let table = null, gap = true;
+    for (const [k, l] of lines.entries()) {
+      if (l.blank) { gap = true; continue; }
+      if (table && gap && (l.heads || (l.text && (l.cells[0].length > 100 || NOTE_HEAD.test(l.cells[0]) || headsNext(k))))) table = null;
+      gap = false;
       // A line of text on its own before any figures is a heading, not a table row.
-      if (filled.length === 1 && !numbers && !table) { blocks.push({ type: 'p', text: String(filled[0]).trim() }); continue; }
+      if (l.text && !table) { blocks.push({ type: 'p', text: l.cells[0] }); gap = true; continue; }
       if (!table) { table = { type: 'table', rows: [] }; blocks.push(table); }
+      const { r } = l;
       table.rows.push(r.map((c) => (typeof c === 'number' ? String(AT.round(c, 6)) : String(c).trim())));
     }
   }
@@ -413,7 +462,8 @@ AT.workbookToDocument = async (bytes) => {
 
 /** Read a JSON list of records (or an object holding one) as a table. */
 AT.jsonToTable = (text) => {
-  let data = JSON.parse(text);
+  let data;
+  try { data = JSON.parse(text); } catch { throw new Error('This JSON file is damaged or cut short.'); }
   if (!Array.isArray(data) && data && typeof data === 'object') data = Object.values(data).find((v) => Array.isArray(v) && v.length && typeof v[0] === 'object');
   if (!Array.isArray(data) || !data.length || typeof data[0] !== 'object') throw new Error('This JSON file has no list of records in it.');
   const header = [...new Set(data.slice(0, 200).flatMap((r) => Object.keys(r ?? {})))];

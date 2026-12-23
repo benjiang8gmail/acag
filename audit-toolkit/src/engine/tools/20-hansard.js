@@ -37,23 +37,26 @@ AT.tool({
     const names = AT.lines(set.names), list = data.speeches.filter((s) => s.date), topics = AT.lines(set.topics).map((l) => { const i = l.indexOf(':'); return i < 0 ? { name: l, words: [l] } : { name: l.slice(0, i).trim(), words: AT.list(l.slice(i + 1)) }; });
     if (!names.length) return { error: 'Add at least one name to look for in the settings.' };
     const from = AT.yearStart(set.balance), start = AT.addDays(set.balance, 1), end = set.signoff, dates = list.map((s) => s.date).sort(), first = dates[0], last = dates[dates.length - 1], hits = [], tally = topics.map((t) => ({ label: t.name, value: 0 }));
-    out.ran('after', list.filter((s) => s.date >= start && s.date <= end).length); out.ran('other', list.filter((s) => s.date >= start && s.date <= end).length); out.ran('during', list.filter((s) => s.date >= from && s.date < start).length); out.ran('cover', list.length);
+    // A speech with no date could be from after year end, so it is searched as if it was.
+    const undated = data.speeches.length - list.length, later = list.filter((s) => s.date >= start && s.date <= end).length + undated;
+    if (undated) out.note(`${AT.plural(undated, 'speech', 'speeches')} ${undated === 1 ? 'has' : 'have'} no date the app can read. ${undated === 1 ? 'It was' : 'They were'} searched as if made after the balance date.`);
+    out.ran('after', later); out.ran('other', later); out.ran('during', list.filter((s) => s.date >= from && s.date < start).length); out.ran('cover', list.length);
     if (last && end && last < end) out.flag('cover', 'End of the file', `The latest speech is from ${AT.fmt.date(last)}. The audit report date is ${AT.fmt.date(end)}, ${AT.plural(AT.daysBetween(last, end), 'day')} later.`, null);
     if (first && first > start) out.flag('cover', 'Start of the file', `The earliest speech is from ${AT.fmt.date(first)}. The period starts on ${AT.fmt.date(start)}.`, null);
-    for (const s of list) {
-      if (s.date < from || s.date > end) continue;
+    for (const s of data.speeches) {
+      if (s.date && (s.date < from || s.date > end)) continue;
       const whole = `${s.title ?? ''} ${s.text}`, found = AT.findPhrases(whole, names);
       if (!found.length) continue;
-      const inText = AT.findPhrases(s.text, names), on = topics.map((t, i) => ({ t, i, found: AT.findPhrases(whole, t.words) })).filter((x) => x.found.length), marks = [...new Set([...names, ...on.flatMap((x) => x.found.map((f) => f.phrase))])], late = s.date >= start;
+      const inText = AT.findPhrases(s.text, names), on = topics.map((t, i) => ({ t, i, found: AT.findPhrases(whole, t.words) })).filter((x) => x.found.length), marks = [...new Set([...names, ...on.flatMap((x) => x.found.map((f) => f.phrase))])], late = !s.date || s.date >= start;
       on.forEach((x) => { if (late) tally[x.i].value++; });
-      const near = inText[0]?.index ?? 0, clip = s.text.slice(Math.max(0, near - 90), near + 200), ref = [AT.fmt.date(s.date), s.speaker || s.title || s.id].filter(Boolean).join(' · ');
+      const near = inText[0]?.index ?? 0, clip = s.text.slice(Math.max(0, near - 90), near + 200), ref = [s.date ? AT.fmt.date(s.date) : 'No date', s.speaker || s.title || s.id].filter(Boolean).join(' · ');
       hits.push({ date: s.date, house: s.house, title: s.title, speaker: s.speaker, topics: on.map((x) => x.t.name).join(', ') || 'None', link: s.link });
       const more = { at: ['speeches', s._line], passage: s.text, marks, link: /^https?:\/\//i.test(s.link ?? '') ? s.link : undefined, kind: 'event' };
       if (late || on.length) out.flag(late ? (on.length ? 'after' : 'other') : 'during', ref, `${s.title ? `${AT.quote(s.title, 90)}. ` : ''}${on.length ? `Topics: ${on.map((x) => AT.midSentence(x.t.name)).join(', ')}. ` : ''}${AT.quote(clip, 260)}`, null, more);
     }
-    out.metric('Speeches searched', list.length, 'count', first ? `${AT.fmt.date(first)} to ${AT.fmt.date(last)}` : ''); out.metric('Name the agency', hits.length); out.metric('After the balance date', hits.filter((h) => h.date >= start).length);
+    out.metric('Speeches searched', data.speeches.length, 'count', first ? `${AT.fmt.date(first)} to ${AT.fmt.date(last)}` : ''); out.metric('Name the agency', hits.length); out.metric('After the balance date', hits.filter((h) => !h.date || h.date >= start).length);
     out.chart('topics', 'Speeches after the balance date, by topic', tally, { kind: 'count', ordered: true });
-    out.table('hits', 'Every speech that names the agency', [{ id: 'date', name: 'Date', type: 'date' }, ...(has('speeches', 'house') ? [{ id: 'house', name: 'House' }] : []), { id: 'title', name: 'Debate' }, { id: 'speaker', name: 'Speaker' }, { id: 'topics', name: 'Topics' }], hits.sort((a, b) => b.date.localeCompare(a.date)), { sheet: 'Speeches', empty: 'No speech in the file names the agency.' });
+    out.table('hits', 'Every speech that names the agency', [{ id: 'date', name: 'Date', type: 'date' }, ...(has('speeches', 'house') ? [{ id: 'house', name: 'House' }] : []), { id: 'title', name: 'Debate' }, { id: 'speaker', name: 'Speaker' }, { id: 'topics', name: 'Topics' }], hits.sort((a, b) => (b.date ?? '9').localeCompare(a.date ?? '9')), { sheet: 'Speeches', empty: 'No speech in the file names the agency.' });
   },
 
   sample() {

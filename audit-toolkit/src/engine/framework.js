@@ -41,12 +41,24 @@ AT.SIZES = {
 
 // ----------------------------------------------------- settings of a tool
 
-/** A tool's settings: the defaults, which can follow the engagement, with the user's changes on top. */
-AT.settingsOf = (tool, eng, changes = {}) => {
-  const out = {};
-  for (const s of tool.settings ?? []) out[s.id] = changes[s.id] !== undefined ? changes[s.id] : typeof s.value === 'function' ? s.value(eng) : s.value;
-  return out;
+const RANGES = { money: [0, 1e15], number: [0, 1e6], pct: [0, 10], seed: [0, 4294967295] };
+
+/** What is wrong with a value for a setting, in words, or '' when the tool can use it. */
+AT.settingProblem = (s, v) => {
+  if (s.check) return s.check(v);
+  if (!RANGES[s.type]) return '';
+  const lo = s.min ?? RANGES[s.type][0], hi = s.max ?? RANGES[s.type][1], show = (x) => (s.type === 'pct' ? AT.fmt.rate(x) : s.type === 'money' ? AT.fmt.money(x) : AT.fmt.number(x));
+  if (typeof v !== 'number' || !Number.isFinite(v)) return 'Enter a number.';
+  if (s.type === 'seed' && !Number.isInteger(v)) return 'Enter a whole number.';
+  if (v < lo || v > hi) return v < lo && s.max == null && s.type !== 'seed' ? `Enter ${show(lo)} or more.` : `Enter a number from ${show(lo)} to ${show(hi)}.`;
+  return '';
 };
+
+/** Can a tool use this change? A cleared box, or a value from a file that is out of range, can't be used. */
+AT.settingHolds = (s, v) => v !== undefined && (s.type === 'text' || s.type === 'lines' || (v !== null && v !== '')) && !AT.settingProblem(s, v);
+
+/** A tool's settings: the starting values, which can follow the engagement, with the user's changes on top. */
+AT.settingsOf = (tool, eng, changes = {}) => Object.fromEntries((tool.settings ?? []).map((s) => [s.id, AT.settingHolds(s, changes[s.id]) ? changes[s.id] : typeof s.value === 'function' ? s.value(eng) : s.value]));
 
 // --------------------------------------------------------------- columns
 
@@ -117,7 +129,7 @@ AT.readRecords = (input, source, options = {}) => {
     }
     if (c.type === 'pct') {
       const plain = body.map((r) => r[at]).filter((v) => !/%/.test(String(v))).map(AT.parseNumber).filter((v) => Number.isFinite(v) && v !== 0);
-      if (plain.some((v) => Math.abs(v) > 1)) { scale[c.id] = true; notes.push(`“${header[at]}” is read as percentages: 5.5 means 5.5%.`); }
+      if (plain.some((v) => Math.abs(v) > 1)) { scale[c.id] = true; notes.push(`“${header[at]}” is read as percentages: 5.5 means 5.5%.`); } else if (plain.length) notes.push(`“${header[at]}” is read as decimals: 0.055 means 5.5%.`);
     }
   }
   let blank = 0, total = null;
@@ -131,12 +143,12 @@ AT.readRecords = (input, source, options = {}) => {
       let out = null;
       if (c.type === 'money' || c.type === 'number' || c.type === 'pct') {
         out = AT.parseNumber(v);
-        if (Number.isNaN(out)) { bad.push({ line, column: c.name, value: String(v), why: 'is not a number' }); out = null; } else if (out != null && scale[c.id] && !/%/.test(String(v))) out = AT.round(out / 100, 12);
+        if (Number.isNaN(out)) { bad.push({ line, column: c.name, value: String(v), why: 'Not a number' }); out = null; } else if (out != null && scale[c.id] && !/%/.test(String(v))) out = AT.round(out / 100, 12);
       } else if (c.type === 'date' || c.type === 'datetime') {
         const known = (seenDates[c.id] ??= new Map());
         out = known.get(v);
         if (out === undefined) { out = AT.parseDate(v, order[c.id], c.type === 'datetime'); if (known.size < 50000) known.set(v, out); }
-        if (out === false) { bad.push({ line, column: c.name, value: String(v), why: 'is not a date' }); out = null; }
+        if (out === false) { bad.push({ line, column: c.name, value: String(v), why: 'Not a date' }); out = null; }
       } else if (c.type === 'id') out = AT.key(v);
       else if (c.type === 'yes') out = /^(?:y|yes|true|1|x)$/i.test(String(v ?? '').trim()) ? true : /^(?:n|no|false|0)$/i.test(String(v ?? '').trim()) ? false : null;
       else out = String(v ?? '').trim();
@@ -151,7 +163,7 @@ AT.readRecords = (input, source, options = {}) => {
       return;
     }
     problems.push(...bad);
-    for (const c of used) if (c.required && !c.blankOk && (rec[c.id] == null || rec[c.id] === '') && !bad.some((b) => b.column === c.name)) problems.push({ line, column: c.name, value: '', why: 'is blank' });
+    for (const c of used) if (c.required && !c.blankOk && (rec[c.id] == null || rec[c.id] === '') && !bad.some((b) => b.column === c.name)) problems.push({ line, column: c.name, value: '', why: 'Blank' });
     if (options.keepRaw) rec._raw = raw;
     records.push(rec);
   });
@@ -202,7 +214,7 @@ const resultBuilder = (tool, eng) => {
       r.exceptions.push({ key: n > 1 ? `${base}|${n}` : base, rule, ref: String(ref), detail, amount: value, size: AT.sizeOf(value, eng), area: tool.rules[rule].area ?? tool.area ?? '', ...more });
     },
     /** A table: columns are { id, name, type, dp }, rows are plain objects. */
-    table: (id, title, columns, rows, more = {}) => r.tables.push({ id, title, columns, rows, ...more }),
+    table: (id, title, columns, rows, more = {}) => r.tables.push({ id, title, columns: columns.map((c) => ({ type: 'text', ...c })), rows, ...more }),
     /** A bar chart: data is [{ label, value, note }]. */
     chart: (id, title, data, more = {}) => r.charts.push({ id, title, data, ...more }),
     note: (text) => r.notes.push(text),
@@ -239,6 +251,7 @@ AT.run = (tool, state, eng) => {
   const stop = tool.run(ctx, out);
   if (stop?.error) return { error: stop.error };
   const r = out.result;
+  for (const x of Object.values(r.rules)) if (x.state === 'skipped' && !x.reason) x.reason = 'The files have nothing for this test. If you expected some, check the matched columns';
   r.exceptions.sort((a, b) => AT.SIZES[a.size].rank - AT.SIZES[b.size].rank || Math.abs(b.amount ?? 0) - Math.abs(a.amount ?? 0));
   for (const [id, x] of Object.entries(r.rules)) if (x.more) r.notes.push(`“${tool.rules[id].name}” found ${AT.fmt.count(x.found)} items. The first ${AT.fmt.count(MAX_SHOWN)} are listed; the count and amount cover them all.`);
   r.sources = Object.fromEntries(Object.entries(sources).map(([id, s]) => [id, { notes: s.notes ?? [], problems: (s.problems ?? []).slice(0, 500), problemCount: s.problems?.length ?? 0, records: typeof s.records === 'number' ? s.records : null, total: s.total ?? null, ...(s.skipped ? { skipped: s.skipped } : {}) }]));

@@ -193,6 +193,25 @@ flow('waits for a whole date before using it', async (p) => {
   assert.match(await text(p, '#tools'), /Signed, now out of date/, 'signed work is marked when the dates change');
 });
 
+flow('checks each setting, records a change and puts it back', async (p) => {
+  await go(p, 'pay-setup'); const box = p.locator('#set-pay-discount'), type = async (v) => { await box.fill(v); await box.press('Tab'); };
+  const shows = (value, { error = '', changed = false } = {}) => p.waitForFunction(([v, e, c]) => {
+    const el = document.getElementById('set-pay-discount'), said = document.getElementById('set-pay-discount-error');
+    return el?.value === v && (e ? el.getAttribute('aria-invalid') === 'true' && said.textContent.includes(e) : el.getAttribute('aria-invalid') !== 'true') && document.getElementById('settings').innerText.includes('Changed from 4.844%') === c;
+  }, [value, error, changed]);
+  await shows('4.844');
+  // A value the tool can't use stays in the box with a message, and isn't used.
+  await type('250'); await shows('250', { error: 'from −50% to 100%' });
+  await type('five'); await shows('five', { error: 'Enter a percentage' });
+  await type('3.5%'); await shows('3.5', { changed: true });
+  // The results no longer match the settings, and after a new run the workpaper gives the rate used.
+  await p.click('#tab-results'); await p.locator('#main :text("These results are out of date.")').waitFor();
+  await p.locator('#main button:has-text("Run")').first().click(); await calm(p); await go(p, 'pay-paper'); await p.locator('#main :text("3.5%")').first().waitFor();
+  // Clearing a box, or choosing "Put it back", returns to the starting value.
+  await go(p, 'pay-setup'); await shows('3.5', { changed: true }); await type(''); await shows('4.844');
+  await type('3'); await shows('3', { changed: true }); await p.click('#set-pay-discount-back'); await shows('4.844');
+});
+
 flow('warns before unsaved work is lost', async (p) => {
   await newEngagement(p); await p.click('#open'); assert.match(await text(p, 'dialog'), /changes that aren’t saved/); await p.click('#confirm-no'); await p.waitForFunction(() => !document.querySelector('dialog'));
   await go(p, 'engagement'); await p.click('#eng-sample'); await p.click('#confirm-yes'); await ready(p); assert.equal(await p.locator('.at-banner').count(), 1);

@@ -37,7 +37,7 @@ AT.tool({
   ],
   settings: [
     { id: 'date', name: 'Valuation date', type: 'date', value: (e) => e.balance },
-    { id: 'discount', name: 'Discount rate', type: 'pct', value: 0.045, help: 'Used where the file has no rate of its own.' },
+    { id: 'discount', name: 'Discount rate', type: 'pct', value: 0.045, min: -0.5, max: 1, help: 'Used where the file has no rate of its own.' },
     { id: 'timing', name: 'When cash flows happen', type: 'select', value: 'end', options: [['end', 'End of each year'], ['mid', 'Middle of each year']], help: 'Only for files with years instead of dates.' },
     { id: 'tolerance', name: 'Tolerance per line', type: 'money', value: 10 },
     { id: 'gap', name: 'Assumption can differ from the published rate by', type: 'pct', value: 0.05 },
@@ -71,7 +71,7 @@ AT.tool({
         if (Math.abs(diff) <= set.tolerance) continue;
         const near = (v) => Math.abs(f.pv - v) <= Math.max(1, Math.abs(v) * 0.0002);
         const why = near(f.amount) ? ' It wasn’t discounted at all.' : near(value(f, 0, t - 0.5)) ? ' It matches a cash flow half a year earlier.' : near(value(f, 0, t + 0.5)) ? ' It matches a cash flow half a year later.' : near(value(f, 0, t - 1)) ? ' It was discounted for one year too few.' : near(value(f, 0, t + 1)) ? ' It was discounted for one year too many.' : '';
-        out.flag('pv', label, `The model shows ${m(f.pv)}. ${m(f.amount)} over ${AT.fmt.number(AT.round(t, 2))} years at ${AT.fmt.pct(f.rate ?? set.discount, 2)} is ${m(want)}.${why}`, diff, at(f, 'flows'));
+        out.flag('pv', label, `The model shows ${m(f.pv)}. ${m(f.amount)} over ${AT.fmt.number(AT.round(t, 2))} years at ${AT.fmt.rate(f.rate ?? set.discount)} is ${m(want)}.${why}`, diff, at(f, 'flows'));
       }
       if (undated) out.note(`${AT.plural(undated, 'cash flow')} had no date or year, so ${undated === 1 ? 'it was' : 'they were'} left out.`);
       if (!has('flows', 'pv')) out.skip('pv', 'Needs the present values from the model');
@@ -88,8 +88,8 @@ AT.tool({
       for (const d of data.debts) {
         const label = d.band ? `${d.group} · ${d.band}` : d.group, want = AT.round(z(d.balance) * z(d.rate));
         total += want;
-        if (d.allow != null && Math.abs(d.allow - want) > set.tolerance) out.flag('allow', label, `The model shows ${m(d.allow)}. ${m(z(d.balance))} × ${AT.fmt.pct(z(d.rate), 2)} is ${m(want)}.`, d.allow - want, at(d, 'debts'));
-        if (d.past != null && d.past > z(d.rate) + 0.00005 && z(d.balance) * (d.past - z(d.rate)) > set.tolerance) out.flag('past2', label, `The model uses ${AT.fmt.pct(z(d.rate), 2)}. Past losses were ${AT.fmt.pct(d.past, 2)}, worth ${m(d.balance * (d.past - z(d.rate)))} more.`, -d.balance * (d.past - z(d.rate)), at(d, 'debts'));
+        if (d.allow != null && Math.abs(d.allow - want) > set.tolerance) out.flag('allow', label, `The model shows ${m(d.allow)}. ${m(z(d.balance))} × ${AT.fmt.rate(z(d.rate))} is ${m(want)}.`, d.allow - want, at(d, 'debts'));
+        if (d.past != null && d.past > z(d.rate) + 0.00005 && z(d.balance) * (d.past - z(d.rate)) > set.tolerance) out.flag('past2', label, `The model uses ${AT.fmt.rate(z(d.rate))}. Past losses were ${AT.fmt.rate(d.past)}, worth ${m(d.balance * (d.past - z(d.rate)))} more.`, -d.balance * (d.past - z(d.rate)), at(d, 'debts'));
       }
       out.metric('Loss allowance, rebuilt', total, 'money', has('debts', 'allow') ? `Model shows ${AT.fmt.money(AT.sum(data.debts, (d) => d.allow))}` : '');
     } else for (const r of ['allow', 'past2']) out.skip(r, 'Needs debts by age');

@@ -56,6 +56,7 @@ AT.tool({
     const at = (r, input) => ({ at: [input, r._line] }), text = (v) => String(v ?? '').trim(), loose = (k) => k.replace(/^0+(?=\w)/, '');
     const oldBy = AT.group(data.old, (r) => r.key), newBy = AT.group(data.new, (r) => r.key), looseNew = new Map([...newBy.keys()].map((k) => [loose(k), k])), used = new Set(), tally = new Map();
     const note = (column, rule, amount) => { const k = `${column}|${rule}`, t = tally.get(k) ?? { column, rule, count: 0, amount: 0 }; t.count++; t.amount += Math.abs(amount ?? 0); tally.set(k, t); };
+    const compared = { number: 0, date: 0, text: 0, code: 0 };
     let soft = 0, fields = 0;
     out.ran('missing', oldBy.size); out.ran('repeat', newBy.size); out.ran('extra', newBy.size);
     const kinds = new Set(cols.map((c) => c.kind));
@@ -68,7 +69,7 @@ AT.tool({
       const a = olds[0], b = news[0];
       for (const c of cols) {
         const x = a._raw[c.i], y = b._raw[c.j], tx = text(x), ty = text(y);
-        fields++;
+        fields++; compared[c.kind]++;
         if (tx === ty) continue;
         const flag = (rule, detail, amount = null) => { out.flag(rule, `${key} · ${c.name}`, detail, amount, at(b, 'new')); note(c.name, rule, amount); };
         const nx = AT.parseNumber(x), ny = AT.parseNumber(y);
@@ -83,7 +84,7 @@ AT.tool({
         if (c.kind === 'text' && /^0\d+$/.test(tx) && ty === tx.replace(/^0+/, '')) { flag('zeros', `Was ${tx}, now ${ty}.`); continue; }
         if (Number.isFinite(nx) && Number.isFinite(ny)) {
           if (AT.near(nx, ny, set.tolerance - 0.005)) continue;
-          if (nx !== 0 && AT.near(nx, -ny, 0)) { flag('sign', `Was ${AT.fmt.number(nx)}, now ${AT.fmt.number(ny)}.`, ny - nx); continue; }
+          if (c.kind === 'number' && nx !== 0 && AT.near(nx, -ny, 0)) { flag('sign', `Was ${AT.fmt.number(nx)}, now ${AT.fmt.number(ny)}.`, ny - nx); continue; }
           if (c.kind === 'number') { const why = AT.explainDifference(ny, nx); flag('amount', `Was ${AT.fmt.number(nx)}, now ${AT.fmt.number(ny)}.${why ? ` ${why}` : ''}`, ny - nx); continue; }
         }
         if (AT.norm(tx) === AT.norm(ty)) { soft++; continue; }
@@ -92,12 +93,12 @@ AT.tool({
       }
     }
     for (const [k, news] of newBy) if (!used.has(k)) { out.flag('extra', k, `In the new system${news[0].amount != null ? ` with ${AT.fmt.money(news[0].amount, 2)}` : ''}, not in the old one.`, news[0].amount, at(news[0], 'new')); note('Whole record', 'extra', news[0].amount); }
-    const pairs = used.size;
-    if (kinds.has('number')) { out.ran('amount', pairs); out.ran('sign', pairs); } else for (const r of ['amount', 'sign']) out.skip(r, 'No column of amounts is in both files');
-    if (kinds.has('date')) out.ran('dates', pairs); else out.skip('dates', 'No date column is in both files');
-    if (kinds.has('text')) for (const r of ['cut', 'other']) out.ran(r, pairs); else for (const r of ['cut', 'other']) out.skip(r, 'No text column is in both files');
-    out.ran('zeros', pairs);
-    if (kinds.has('code')) out.ran('code', pairs); else out.skip('code', has('codes') ? `No column called “${set.mapped}” is in both files` : 'Needs a code mapping');
+    if (kinds.has('number')) { out.ran('amount', compared.number); out.ran('sign', compared.number); } else for (const r of ['amount', 'sign']) out.skip(r, 'No column of amounts is in both files');
+    if (kinds.has('date')) out.ran('dates', compared.date); else out.skip('dates', 'No date column is in both files');
+    if (kinds.has('text')) out.ran('cut', compared.text); else out.skip('cut', 'No text column is in both files');
+    if (kinds.has('text') || kinds.has('number')) out.ran('other', compared.text + compared.number); else out.skip('other', 'No other column is in both files');
+    out.ran('zeros', used.size + compared.text);
+    if (kinds.has('code')) out.ran('code', compared.code); else out.skip('code', has('codes') ? `No column called “${set.mapped}” is in both files` : 'Needs a code mapping');
     if (unpaired.length) out.note(`These columns are only in the old extract, so they weren’t compared: ${unpaired.join(', ')}.`);
     if (soft) out.note(`${AT.plural(soft, 'field')} differed only in capitals, spacing or punctuation. They aren’t listed.`);
 

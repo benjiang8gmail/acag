@@ -54,16 +54,16 @@ AT.tool({
   ],
   settings: [
     { id: 'balance', name: 'Balance date', type: 'date', value: (e) => e.balance },
-    { id: 'divisor', name: 'Fortnights in a year', type: 'number', value: 26.0893, help: 'The divisor Victorian public sector payrolls use. Change it if the agreement uses another.' },
+    { id: 'divisor', name: 'Fortnights in a year', type: 'number', value: 26.0893, min: 1, max: 366, help: 'The divisor Victorian public sector payrolls use. Change it if the agreement uses another.' },
     { id: 'tolerance', name: 'Tolerance per pay', type: 'money', value: 1 },
-    { id: 'super', name: 'Super rate', type: 'pct', value: 0.12, help: '12% from 1 July 2025.' },
+    { id: 'super', name: 'Super rate', type: 'pct', value: 0.12, max: 1, help: '12% from 1 July 2025.' },
     { id: 'superOn', name: 'Super is worked out on', type: 'select', value: 'base', options: [['base', 'Base pay'], ['gross', 'Gross pay']] },
     { id: 'oncost', name: 'On-costs added to leave', type: 'pct', value: 0.15, help: 'Super, WorkCover and payroll tax if it applies.' },
-    { id: 'growth', name: 'Wage growth', type: 'pct', value: 0.0415, help: 'Use the rate the state or agency set for this balance date.' },
-    { id: 'discount', name: 'Discount rate', type: 'pct', value: 0.04844, help: 'Use the rate the state or agency set for this balance date.' },
-    { id: 'vest', name: 'Years until long service leave vests', type: 'number', value: 7 },
-    { id: 'taken', name: 'Average years until vested leave is taken', type: 'number', value: 4 },
-    { id: 'chance', name: 'Chance of staying until it vests', type: 'text', value: '20%, 30%, 40%, 55%, 70%, 80%, 90%', help: 'For people with 0, 1, 2, 3, 4, 5 and 6 full years of service. Replace with the agency’s own rates.' },
+    { id: 'growth', name: 'Wage growth', type: 'pct', value: 0.0415, min: -0.5, max: 1, help: 'Use the rate the state or agency set for this balance date.' },
+    { id: 'discount', name: 'Discount rate', type: 'pct', value: 0.04844, min: -0.5, max: 1, help: 'Use the rate the state or agency set for this balance date.' },
+    { id: 'vest', name: 'Years until long service leave vests', type: 'number', value: 7, max: 50 },
+    { id: 'taken', name: 'Average years until vested leave is taken', type: 'number', value: 4, max: 50 },
+    { id: 'chance', name: 'Chance of staying until it vests', type: 'text', value: '20%, 30%, 40%, 55%, 70%, 80%, 90%', check: (v) => (AT.list(v).length && AT.list(v).every((c) => AT.parseNumber(c) >= 0 && AT.parseNumber(c) <= 100) ? '' : 'Enter percentages with commas between them, such as 20%, 30%.'), help: 'For people with 0, 1, 2, 3, 4, 5 and 6 full years of service. Replace with the agency’s own rates.' },
     { id: 'leaveTolerance', name: 'Tolerance for leave, per person', type: 'money', value: 500 },
   ],
   rules: {
@@ -125,7 +125,8 @@ AT.tool({
     } else for (const r of ['rate', 'grade']) out.skip(r, 'Needs classifications and agreement pay rates');
 
     if (staff) {
-      out.ran('ghost', people.size); out.ran('left', pay.length); out.ran('early', pay.length);
+      const dated = pay.filter((p) => p.date && staff.has(p.person)).length;
+      out.ran('ghost', people.size); out.ran('left', dated); out.ran('early', dated);
       for (const [id, list] of people) {
         const s = staff.get(id);
         if (!s) { out.flag('ghost', id, `Paid ${AT.plural(list.length, 'time')}, from ${AT.fmt.date(list[0].date)} to ${AT.fmt.date(list[list.length - 1].date)}.`, AT.sum(list, (p) => p.gross ?? p.base), at(list[0])); continue; }
@@ -142,7 +143,7 @@ AT.tool({
       out.ran('super', people.size);
       for (const [id, list] of people) {
         const on = AT.sum(list, (p) => (set.superOn === 'gross' ? p.gross ?? p.base : p.base)), got = AT.sum(list, (p) => p.super), want = AT.round(on * set.super);
-        if (Math.abs(got - want) > Math.max(set.tolerance * list.length, 1)) out.flag('super', label(id), `Super of ${m(got)} is ${AT.fmt.pct(on ? got / on : 0, 2)} of ${set.superOn} pay. At ${AT.fmt.pct(set.super, 2)} it is ${m(want)}.`, got - want, at(list[0]));
+        if (Math.abs(got - want) > Math.max(set.tolerance * list.length, 1)) out.flag('super', label(id), `Super of ${m(got)} is ${AT.fmt.pct(on ? got / on : 0, 2)} of ${set.superOn} pay. At ${AT.fmt.rate(set.super)} it is ${m(want)}.`, got - want, at(list[0]));
       }
     } else out.skip('super', 'Needs super amounts');
     if (has('pay', 'bank')) {

@@ -85,10 +85,13 @@ AT.service = () => {
   };
 };
 
+/** What to tell the user about an error. The app's own messages are plain errors; anything else is a fault in the app. */
+AT.sayError = (e) => (e?.constructor === Error ? e.message : `The app couldn’t finish that. Check the file and settings, then try again. (${e?.message || 'No details'})`);
+
 /** The worker's side: answer each call with a value or a message to show. */
 AT.serveWorker = (scope) => {
   const service = AT.service();
   scope.onmessage = async ({ data: { n, name, args } }) => {
-    try { scope.postMessage({ n, value: await service[name](args) }); } catch (e) { scope.postMessage({ n, error: e?.message ?? 'Something went wrong.' }); }
+    try { scope.postMessage({ n, value: await service[name](args) }); } catch (e) { scope.postMessage({ n, error: AT.sayError(e) }); }
   };
 };

@@ -100,7 +100,7 @@ const settingText = (s, v) => {
   if (s.type === 'select') return s.options.find(([id]) => id === v)?.[1] ?? String(v);
   if (s.type === 'yes') return v ? 'Yes' : 'No';
   if (s.type === 'money') return AT.fmt.money(v, v % 1 ? 2 : 0);
-  if (s.type === 'pct') return AT.fmt.pct(v, AT.round(v * 100, 4) % 1 ? 2 : 0);
+  if (s.type === 'pct') return AT.fmt.rate(v);
   if (s.type === 'date') return AT.fmt.date(v);
   if (s.type === 'number') return AT.fmt.number(v);
   return AT.lines(v).join('; ');
@@ -109,7 +109,7 @@ const settingText = (s, v) => {
 /** The settings a tool ran with: { name, value, start, changed }. */
 AT.settingRows = (tool, eng, changes) => {
   const now = AT.settingsOf(tool, eng, changes), start = AT.settingsOf(tool, eng);
-  return (tool.settings ?? []).map((s) => ({ id: s.id, name: s.name, value: settingText(s, now[s.id]), start: settingText(s, start[s.id]), changed: changes[s.id] !== undefined && settingText(s, now[s.id]) !== settingText(s, start[s.id]) }));
+  return (tool.settings ?? []).map((s) => ({ id: s.id, name: s.name, value: settingText(s, now[s.id]), start: settingText(s, start[s.id]), changed: AT.settingHolds(s, changes[s.id]) && settingText(s, now[s.id]) !== settingText(s, start[s.id]) }));
 };
 
 /** The workpaper as plain sections of text, lists and tables. */
@@ -125,7 +125,7 @@ AT.paperSections = (tool, st, eng) => {
     }) });
   out.push({ id: 'settings', title: 'Settings used', columns: [{ name: 'Setting' }, { name: 'Value' }, { name: 'Starting value' }], rows: AT.settingRows(tool, eng, st.settings).map((s) => [s.name, s.value, s.changed ? s.start : 'Not changed']) });
   out.push({ id: 'tests', title: 'Tests', columns: [{ name: 'Test' }, { name: 'How it works', under: true }, { name: 'Tested', type: 'count' }, { name: 'Found', type: 'count' }, { name: 'Amount ($)', type: 'money' }, { name: 'Result' }],
-    rows: Object.entries(tool.rules).map(([id, rule]) => { const x = r.rules[id]; return [rule.name, rule.how, x.state === 'skipped' ? null : x.tested, x.state === 'skipped' ? null : x.found, x.amount || null, x.state === 'skipped' ? `Not run. ${x.reason || 'Not needed for this data'}.`.replace(/\.\.$/, '.') : AT.RULE_STATES[x.state]]; }) });
+    rows: Object.entries(tool.rules).map(([id, rule]) => { const x = r.rules[id]; return [rule.name, rule.how, x.state === 'skipped' ? null : x.tested, x.state === 'skipped' ? null : x.found, x.amount || null, x.state === 'skipped' ? `Not run. ${x.reason}.` : AT.RULE_STATES[x.state]]; }) });
   out.push({ id: 'figures', title: 'Key figures', columns: [{ name: 'Figure' }, { name: 'Value' }, { name: 'Note' }], rows: r.metrics.map((m) => [m.label, AT.show(m.value, m.kind), m.note || '—']) });
   if (r.notes.length) out.push({ id: 'notes', title: 'Notes from the checks', items: r.notes });
   const by = (status) => r.exceptions.filter((x) => AT.responseOf(st, x).status === status), errors = by('error').map((x) => AT.responseOf(st, x));

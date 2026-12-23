@@ -71,16 +71,15 @@ AT.tool({
     } else for (const r of ['authority', 'type', 'limit', 'split']) out.skip(r, 'Needs the delegations list and approvers');
 
     if (has('payments', 'requester') && has('payments', 'approver')) { out.ran('self', list.length); for (const p of list) if (p.approver && p.approver === p.requester) out.flag('self', who(p), `${p.approver} requested and approved ${m(p.amount)}.`, p.amount, at(p)); } else out.skip('self', 'Needs requesters and approvers');
-    if (has('payments', 'approved')) { out.ran('late', list.length); for (const p of list) if (p.approved && p.paid && p.approved > p.paid) out.flag('late', who(p), `Paid ${AT.fmt.date(p.paid)}, approved ${AT.fmt.date(p.approved)}, ${AT.plural(AT.daysBetween(p.paid, p.approved), 'day')} later.`, p.amount, at(p)); } else out.skip('late', 'Needs approval dates');
+    if (has('payments', 'approved')) { const x = list.filter((p) => p.approved && p.paid); out.ran('late', x.length); for (const p of x) if (p.approved > p.paid) out.flag('late', who(p), `Paid ${AT.fmt.date(p.paid)}, approved ${AT.fmt.date(p.approved)}, ${AT.plural(AT.daysBetween(p.paid, p.approved), 'day')} later.`, p.amount, at(p)); } else out.skip('late', 'Needs approval dates');
     if (has('payments', 'ordered') && has('payments', 'invoiced')) { const x = list.filter((p) => p.ordered && p.invoiced); out.ran('order', x.length); for (const p of x) if (p.ordered > p.invoiced) out.flag('order', who(p), `Invoiced ${AT.fmt.date(p.invoiced)}, ordered ${AT.fmt.date(p.ordered)}.`, p.amount, at(p)); } else out.skip('order', 'Needs order and invoice dates');
     if (has('payments', 'order')) { const x = list.filter((p) => p.amount >= set.orderFrom); out.ran('noorder', x.length); for (const p of x) if (!p.order) out.flag('noorder', who(p), `${m(p.amount)} paid ${AT.fmt.date(p.paid)} without an order number.`, p.amount, at(p)); } else out.skip('noorder', 'Needs order numbers');
 
-    const supplier = (p) => p.supplier || AT.norm(p.name);
+    const supplier = (p) => p.supplier || AT.norm(p.name), day = (p) => p.invoiced || p.paid;
     if (limits.size) {
-      const groups = AT.group(list.filter((p) => limits.has(p) && p.amount < limits.get(p) && p.amount >= limits.get(p) * set.splitShare && supplier(p)), (p) => `${supplier(p)}|${p.approver}`);
+      const groups = AT.group(list.filter((p) => limits.has(p) && p.amount < limits.get(p) && p.amount >= limits.get(p) * set.splitShare && supplier(p) && day(p)), (p) => `${supplier(p)}|${p.approver}`);
       out.ran('split', groups.size);
       for (const g of groups.values()) {
-        const day = (p) => p.invoiced || p.paid;
         g.sort((a, b) => day(a).localeCompare(day(b)));
         for (let i = 0; i < g.length;) { let j = i; while (j + 1 < g.length && AT.daysBetween(day(g[i]), day(g[j + 1])) <= set.splitDays) j++; const run = g.slice(i, j + 1), total = AT.sum(run, (p) => p.amount); if (run.length > 1 && total > limits.get(run[0])) out.flag('split', run.map((p) => p.id).join(' and '), `${run.length} invoices from ${run[0].name || run[0].supplier} between ${AT.fmt.date(day(run[0]))} and ${AT.fmt.date(day(run[run.length - 1]))}, ${m(total)} in total. ${run[0].approver} can approve ${m(limits.get(run[0]))}.`, total, at(run[0])); i = j + 1; }
       }
